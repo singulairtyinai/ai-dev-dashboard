@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-01T08:17:30+00:00",
+ "updated": "2026-12-01T10:17:38+00:00",
  "items": [
+  {
+   "title": "Microsoft AI chief reveals when AI development should stop",
+   "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+   "published": "2026-12-01T10:00:09+00:00",
+   "preview": "AI companies should stop developing models they can't reliably control, Microsoft AI CEO Mustafa Suleyman said in an interview for \"The Axios Show.\" Why it matters: Suleyman joined other top AI leaders in calling for…",
+   "id": "c7af5c238617",
+   "source": "axios-technology",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+   "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+   "published": "2026-12-01T07:23:55+00:00",
+   "preview": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000…",
+   "id": "88ea0293447d",
+   "source": "marktechpost",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
   {
    "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
    "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
@@ -9,6 +29,16 @@
    "id": "02382aef34b0",
    "source": "marktechpost",
    "fetched": "2026-12-01T06:58:40+00:00",
+   "countries": []
+  },
+  {
+   "title": "Toward a safer future: the Artificial Analysis Safety Index",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+   "published": "2026-12-01T00:00:00+00:00",
+   "preview": "",
+   "id": "d96938e43428",
+   "source": "artificial-analysis",
+   "fetched": "2026-12-01T10:17:38+00:00",
    "countries": []
   },
   {
@@ -157,6 +187,48 @@
    "countries": []
   },
   {
+   "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+   "url": "https://arxiv.org/abs/2611.41884v1",
+   "published": "2026-11-30T18:52:48+00:00",
+   "preview": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition…",
+   "id": "f9ab915b1451",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": [
+    "France"
+   ]
+  },
+  {
+   "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+   "url": "https://arxiv.org/abs/2611.41883v1",
+   "published": "2026-11-30T18:52:13+00:00",
+   "preview": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read…",
+   "id": "96f472f90fa5",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
+   "url": "https://arxiv.org/abs/2611.41880v1",
+   "published": "2026-11-30T18:51:09+00:00",
+   "preview": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000…",
+   "id": "8dcfcb89e233",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+   "url": "https://arxiv.org/abs/2611.41874v1",
+   "published": "2026-11-30T18:49:24+00:00",
+   "preview": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates…",
+   "id": "58b404f0bf37",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
    "url": "https://arxiv.org/abs/2611.41871v1",
    "published": "2026-11-30T18:48:37+00:00",
@@ -164,6 +236,16 @@
    "id": "99a7b1fa168c",
    "source": "arxiv-cs-ai",
    "fetched": "2026-12-01T08:17:30+00:00",
+   "countries": []
+  },
+  {
+   "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "url": "https://arxiv.org/abs/2611.41870v1",
+   "published": "2026-11-30T18:48:34+00:00",
+   "preview": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one…",
+   "id": "8ad31022c217",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
    "countries": []
   },
   {
@@ -184,6 +266,26 @@
    "id": "c7313b0268e1",
    "source": "arxiv-cs-ai",
    "fetched": "2026-12-01T08:17:30+00:00",
+   "countries": []
+  },
+  {
+   "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+   "url": "https://arxiv.org/abs/2611.41856v1",
+   "published": "2026-11-30T18:42:30+00:00",
+   "preview": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of…",
+   "id": "63b38284bae0",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+   "url": "https://arxiv.org/abs/2611.41839v1",
+   "published": "2026-11-30T18:35:55+00:00",
+   "preview": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection…",
+   "id": "bfa70a6a5af5",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
    "countries": []
   },
   {
@@ -237,6 +339,26 @@
    "countries": []
   },
   {
+   "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
+   "url": "https://arxiv.org/abs/2611.41813v1",
+   "published": "2026-11-30T18:25:55+00:00",
+   "preview": "Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before…",
+   "id": "10bbd8cd4838",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "Prism Tables: Improving Time-Memory Tradeoffs for Function Inversion",
+   "url": "https://arxiv.org/abs/2611.41810v1",
+   "published": "2026-11-30T18:24:39+00:00",
+   "preview": "We introduce prism tables, which improve the time-memory tradeoff for inverting a function $f\\colon[N]\\to[N]$ by a factor of $\\log N$. For a random function, it gives $TM^2=O(N^2/\\log N)$, the first asymptotic…",
+   "id": "ee83eccd5586",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
    "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
    "url": "https://arxiv.org/abs/2611.41809v1",
    "published": "2026-11-30T18:24:26+00:00",
@@ -279,6 +401,36 @@
    "countries": []
   },
   {
+   "title": "Verifying $\\varepsilon$-Differential Privacy Bit by Bit",
+   "url": "https://arxiv.org/abs/2611.41787v1",
+   "published": "2026-11-30T18:17:31+00:00",
+   "preview": "We propose a symbolic execution method for verifying $\\varepsilon$-differential privacy of randomized programs that use IEEE 754 floating-point arithmetic. In contrast to existing approaches, which reason over the real…",
+   "id": "af256a990f34",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "LLMs Leak Secrets Through Unrelated Outputs",
+   "url": "https://arxiv.org/abs/2611.41785v1",
+   "published": "2026-11-30T18:16:34+00:00",
+   "preview": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token…",
+   "id": "8d00a713bc40",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
+   "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+   "url": "https://arxiv.org/abs/2611.41768v1",
+   "published": "2026-11-30T18:06:47+00:00",
+   "preview": "When a tool updates a record, leaving a field out can keep it unchanged or reset it to a default. LeaveItOutBench tests how large language models (LLMs) handle omitted fields, empty or falsy values, explicit null and…",
+   "id": "142075dfa25e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
+  },
+  {
    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
    "published": "2026-11-30T18:02:03+00:00",
@@ -286,6 +438,16 @@
    "id": "a62b95fca48f",
    "source": "wired-ai",
    "fetched": "2026-11-30T18:18:03+00:00",
+   "countries": []
+  },
+  {
+   "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
+   "url": "https://arxiv.org/abs/2611.41747v1",
+   "published": "2026-11-30T17:54:09+00:00",
+   "preview": "Large language models (LLMs) increasingly act through tools, enabling them to retrieve information and interact with external systems. Reliable tool use requires LLMs to recognize when none of the available tools can…",
+   "id": "9f2cd33afe13",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-01T10:17:38+00:00",
    "countries": []
   },
   {
@@ -299,6 +461,16 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
+   "url": "https://arxiv.org/abs/2611.41714v1",
+   "published": "2026-11-30T17:40:50+00:00",
+   "preview": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent…",
+   "id": "9659d19f3166",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-01T10:17:38+00:00",
+   "countries": []
   },
   {
    "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
@@ -1427,76 +1599,6 @@
    "countries": []
   },
   {
-   "title": "PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models",
-   "url": "https://arxiv.org/abs/2611.39813v1",
-   "published": "2026-11-29T16:07:07+00:00",
-   "preview": "Trustworthy serving of open-weight language models requires balancing truthfulness, safety, and confidence calibration. Weight-space merging navigates these trade-offs without retraining by interpolating a base…",
-   "id": "bd90a0b92a3b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.39795v1",
-   "published": "2026-11-29T15:51:22+00:00",
-   "preview": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex…",
-   "id": "af20f64299ee",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
-   "url": "https://arxiv.org/abs/2611.39784v1",
-   "published": "2026-11-29T15:47:10+00:00",
-   "preview": "Foundation agents are increasingly deployed as persistent personal assistants that serve the same user across many sessions, yet their policies typically remain frozen after deployment. Corrections, latent preferences,…",
-   "id": "0a76f8fcdb1e",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Multi-Agent System for Orchestrating Retrieval and Multimodal Reasoning in Cloud Environments",
-   "url": "https://arxiv.org/abs/2611.39755v1",
-   "published": "2026-11-29T15:15:19+00:00",
-   "preview": "Intelligent reasoning services in cloud environments increasingly support knowledge-intensive tasks such as multimodal generation and fact-checking. While large language models have greatly improved individual reasoning…",
-   "id": "a8eee6245fb6",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "On the Sample Complexity of Language Generation in the Limit with Noise, Prompts, and Feedback",
-   "url": "https://arxiv.org/abs/2611.39753v1",
-   "published": "2026-11-29T15:14:23+00:00",
-   "preview": "Language generation in the limit is a learning paradigm in which a learner observes an infinite stream of strings from an unknown target language, chosen from a countable collection, and must eventually produce strings…",
-   "id": "72f7e94441de",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "SpatialProbe: Diagnosing Internal 3D Representations of Vision-Language Models for Fine-Grained Spatial Reasoning",
-   "url": "https://arxiv.org/abs/2611.39740v1",
-   "published": "2026-11-29T15:00:11+00:00",
-   "preview": "Current vision-language models (VLMs) achieve strong spatial understanding of what they see, yet fall far behind humans in fine-grained spatial reasoning, which requires imagining beyond what is seen. Inspired by the…",
-   "id": "855d0540594f",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
-   "url": "https://arxiv.org/abs/2611.39723v1",
-   "published": "2026-11-29T14:46:20+00:00",
-   "preview": "Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like…",
-   "id": "3598cb949842",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
    "title": "Katie Harbath on the 'Collision' of Tech and Democracy",
    "url": "https://techpolicy.press/katie-harbath-on-the-collision-of-tech-and-democracy",
    "published": "2026-11-29T14:00:00+00:00",
@@ -1706,76 +1808,6 @@
    "id": "e3c3518f3100",
    "source": "arxiv-cs-cr",
    "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "A Systematic Security Analysis of Traffic Signal Controllers",
-   "url": "https://arxiv.org/abs/2611.38403v1",
-   "published": "2026-11-28T01:02:26+00:00",
-   "preview": "Traffic signal controllers translate detector observations, engineering parameters, and supervisory commands into signal indications governing vehicle and pedestrian movements. We conduct a systematic security analysis…",
-   "id": "af045d8a2336",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates",
-   "url": "https://arxiv.org/abs/2611.38350v1",
-   "published": "2026-11-27T23:06:17+00:00",
-   "preview": "Recent work on weight-space programming showed that a language model can repair another model by writing a sparse patch directly into its weights. In the released example, the patch changed only 0.016% of the parameters…",
-   "id": "cb06265cd0e0",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Selective Capability Removal in Open-Weight Models",
-   "url": "https://arxiv.org/abs/2611.38283v1",
-   "published": "2026-11-27T21:05:05+00:00",
-   "preview": "We tested whether existing post-hoc unlearning and parameter-localization methods can selectively remove a capability from an open-weight model, withstand fine-tuning and abliteration attacks, and leave neighboring…",
-   "id": "11105b35b0fd",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Structure Matters: Differentially Private Spectral Statistics for ECG Time Series",
-   "url": "https://arxiv.org/abs/2611.38274v1",
-   "published": "2026-11-27T20:51:46+00:00",
-   "preview": "Releasing high-dimensional spectral summaries under differential privacy (DP) introduces large error when every coordinate is perturbed. We ask whether frequency structure helps beyond dimension reduction. We release…",
-   "id": "5451e97ae10f",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Prompt Injection in Aviation NOTAM Assessment: Relayed Authority, Expert Adjudication and Coded Field Defences",
-   "url": "https://arxiv.org/abs/2611.38261v1",
-   "published": "2026-11-27T20:31:21+00:00",
-   "preview": "Language models are being proposed for assessing aviation NOTAMs, which carry coded fields (the Q line) and a free text field (Item E). Text planted in Item E can steer a model while every coded field stays valid. We…",
-   "id": "90cb8d84cd54",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Can We Share Speech Data With Differential Privacy?",
-   "url": "https://arxiv.org/abs/2611.38236v1",
-   "published": "2026-11-27T19:53:10+00:00",
-   "preview": "We study whether speech can be shared with formal privacy guarantees. We present speaker anonymization mechanisms with local differential privacy, acting on the speaker embedding of a zero-shot TTS system: one adds…",
-   "id": "201ecb4df231",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-01T04:18:10+00:00",
-   "countries": []
-  },
-  {
-   "title": "Learning Privately from Graphs: Privacy Amplification via Structured Subsampling",
-   "url": "https://arxiv.org/abs/2611.37840v1",
-   "published": "2026-11-27T18:02:54+00:00",
-   "preview": "Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions, models must aggregate information across neighborhoods of multiple nodes, but this…",
-   "id": "6d85a5c18296",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-11-30T08:18:04+00:00",
    "countries": []
   },
   {
@@ -2390,16 +2422,6 @@
    "countries": []
   },
   {
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "published": "2026-11-25T00:00:00+00:00",
-   "preview": "",
-   "id": "d8d6777ecf09",
-   "source": "hugging-face-blog",
-   "fetched": "2026-11-25T18:18:23+00:00",
-   "countries": []
-  },
-  {
    "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
    "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
    "published": "2026-11-25T00:00:00+00:00",
@@ -2407,6 +2429,16 @@
    "id": "d30492bd6b56",
    "source": "artificial-analysis",
    "fetched": "2026-11-25T20:18:21+00:00",
+   "countries": []
+  },
+  {
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "published": "2026-11-25T00:00:00+00:00",
+   "preview": "",
+   "id": "d8d6777ecf09",
+   "source": "hugging-face-blog",
+   "fetched": "2026-11-25T18:18:23+00:00",
    "countries": []
   },
   {
@@ -3948,6 +3980,16 @@
    ]
   },
   {
+   "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+   "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
+   "published": "2026-11-20T00:00:00+00:00",
+   "preview": "",
+   "id": "4ed936ba5e63",
+   "source": "artificial-analysis",
+   "fetched": "2026-11-20T21:51:45+00:00",
+   "countries": []
+  },
+  {
    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
    "url": "https://huggingface.co/blog/inkling2mini",
    "published": "2026-11-20T00:00:00+00:00",
@@ -3984,16 +4026,6 @@
    "preview": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
    "id": "f4784c304003",
    "source": "openai-news",
-   "fetched": "2026-11-20T21:51:45+00:00",
-   "countries": []
-  },
-  {
-   "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
-   "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
-   "published": "2026-11-20T00:00:00+00:00",
-   "preview": "",
-   "id": "4ed936ba5e63",
-   "source": "artificial-analysis",
    "fetched": "2026-11-20T21:51:45+00:00",
    "countries": []
   },
@@ -4899,6 +4931,16 @@
    ]
   },
   {
+   "title": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+   "published": "2026-11-18T00:00:00+00:00",
+   "preview": "",
+   "id": "f66b9cb4f8f5",
+   "source": "artificial-analysis",
+   "fetched": "2026-11-19T00:18:36+00:00",
+   "countries": []
+  },
+  {
    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
    "url": "https://huggingface.co/blog/rumble-2-flash",
    "published": "2026-11-18T00:00:00+00:00",
@@ -4946,16 +4988,6 @@
    "id": "e683d40fba10",
    "source": "openai-news",
    "fetched": "2026-11-18T18:17:45+00:00",
-   "countries": []
-  },
-  {
-   "title": "Google continues to accelerate its release cadence with Gemini 4 Neon",
-   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
-   "published": "2026-11-18T00:00:00+00:00",
-   "preview": "",
-   "id": "f66b9cb4f8f5",
-   "source": "artificial-analysis",
-   "fetched": "2026-11-19T00:18:36+00:00",
    "countries": []
   },
   {
@@ -5128,16 +5160,6 @@
    "preview": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
    "id": "549a77347d5e",
    "source": "openai-news",
-   "fetched": "2026-11-17T18:17:59+00:00",
-   "countries": []
-  },
-  {
-   "title": "Jensen Huang says he'd be \"honored\" to return as Nvidia CEO",
-   "url": "https://www.axios.com/2026/11/17/jensen-huang-nvidia-ceo-return-earnings",
-   "published": "2026-11-17T17:06:41+00:00",
-   "preview": "Jensen Huang acknowledged in a statement that he'd be willing to return to Nvidia as CEO. Why it matters: A push to reinstate Huang began almost as soon as he exited the company, but Nvidia's board said it isn't…",
-   "id": "70054ab46727",
-   "source": "axios-technology",
    "fetched": "2026-11-17T18:17:59+00:00",
    "countries": []
   },
@@ -5350,6 +5372,16 @@
    "countries": []
   },
   {
+   "title": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+   "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+   "published": "2026-11-17T00:00:00+00:00",
+   "preview": "",
+   "id": "e9eb84ae1298",
+   "source": "artificial-analysis",
+   "fetched": "2026-11-17T20:19:39+00:00",
+   "countries": []
+  },
+  {
    "title": "Strengthening NATO and allied cyber defenses with AI",
    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
    "published": "2026-11-17T00:00:00+00:00",
@@ -5379,16 +5411,6 @@
    "id": "0604bc2b50fc",
    "source": "openai-news",
    "fetched": "2026-11-17T18:17:59+00:00",
-   "countries": []
-  },
-  {
-   "title": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
-   "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
-   "published": "2026-11-17T00:00:00+00:00",
-   "preview": "",
-   "id": "e9eb84ae1298",
-   "source": "artificial-analysis",
-   "fetched": "2026-11-17T20:19:39+00:00",
    "countries": []
   },
   {
@@ -5639,16 +5661,6 @@
    "countries": [
     "United Kingdom"
    ]
-  },
-  {
-   "title": "Alibaba Releases Qwen4-Max: 2.4T MoE, 71B Active, 1M Context",
-   "url": "https://www.marktechpost.com/2026/11/16/alibaba-qwen4-max-release/",
-   "published": "2026-11-16T09:44:17+00:00",
-   "preview": "Alibaba released Qwen4-Max, a proprietary 2.4T-parameter MoE model with 71B active parameters, native vision and a 1M-token context. It costs $1.5/M input tokens and cuts Work360 cost per task by 62%. The post Alibaba…",
-   "id": "8d1001f25250",
-   "source": "marktechpost",
-   "fetched": "2026-11-16T10:18:42+00:00",
-   "countries": []
   },
   {
    "title": "How Revolut raises ambition without lowering the bar",
@@ -6625,6 +6637,16 @@
    "countries": []
   },
   {
+   "title": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files",
+   "url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
+   "published": "2026-11-10T00:00:00+00:00",
+   "preview": "",
+   "id": "e4986eb6b67a",
+   "source": "artificial-analysis",
+   "fetched": "2026-11-10T20:18:57+00:00",
+   "countries": []
+  },
+  {
    "title": "Decision Models in Hugging Face",
    "url": "https://huggingface.co/blog/decision",
    "published": "2026-11-10T00:00:00+00:00",
@@ -6642,16 +6664,6 @@
    "id": "724fae925148",
    "source": "hugging-face-blog",
    "fetched": "2026-11-10T18:17:50+00:00",
-   "countries": []
-  },
-  {
-   "title": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files",
-   "url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
-   "published": "2026-11-10T00:00:00+00:00",
-   "preview": "",
-   "id": "e4986eb6b67a",
-   "source": "artificial-analysis",
-   "fetched": "2026-11-10T20:18:57+00:00",
    "countries": []
   },
   {
@@ -7241,16 +7253,6 @@
    ]
   },
   {
-   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-   "published": "2026-11-06T00:00:00+00:00",
-   "preview": "",
-   "id": "82196d4ece0a",
-   "source": "hugging-face-blog",
-   "fetched": "2026-11-06T10:18:46+00:00",
-   "countries": []
-  },
-  {
    "title": "VIALS-AA: different paths to scientific image reasoning",
    "url": "https://artificialanalysis.ai/articles/vials-aa",
    "published": "2026-11-06T00:00:00+00:00",
@@ -7258,6 +7260,16 @@
    "id": "24d8c7b58277",
    "source": "artificial-analysis",
    "fetched": "2026-11-06T12:20:53+00:00",
+   "countries": []
+  },
+  {
+   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "published": "2026-11-06T00:00:00+00:00",
+   "preview": "",
+   "id": "82196d4ece0a",
+   "source": "hugging-face-blog",
+   "fetched": "2026-11-06T10:18:46+00:00",
    "countries": []
   },
   {
@@ -7386,16 +7398,6 @@
    "countries": []
   },
   {
-   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-   "url": "https://huggingface.co/blog/phonon-tts",
-   "published": "2026-11-05T00:00:00+00:00",
-   "preview": "",
-   "id": "89209ab642b1",
-   "source": "hugging-face-blog",
-   "fetched": "2026-11-05T12:19:03+00:00",
-   "countries": []
-  },
-  {
    "title": "Nanbeige has released Nanbeige4.3-33B scoring 20 on the Intelligence Index",
    "url": "https://artificialanalysis.ai/articles/nanbeige-has-released-nanbeige4-3-33b-scoring-20-on-the-intelligence-index",
    "published": "2026-11-05T00:00:00+00:00",
@@ -7416,6 +7418,16 @@
    "countries": [
     "China"
    ]
+  },
+  {
+   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "published": "2026-11-05T00:00:00+00:00",
+   "preview": "",
+   "id": "89209ab642b1",
+   "source": "hugging-face-blog",
+   "fetched": "2026-11-05T12:19:03+00:00",
+   "countries": []
   },
   {
    "title": "NOM4D program demonstrates automated in-space assembly",
@@ -13101,16 +13113,6 @@
    "published": "2026-09-22T00:00:00+00:00",
    "preview": "",
    "id": "47e282dcbada",
-   "source": "artificial-analysis",
-   "fetched": "2026-09-27T16:42:52+00:00",
-   "countries": []
-  },
-  {
-   "title": "Claude Opus 5.5 takes the top spot on the Artificial Analysis Intelligence Index",
-   "url": "https://artificialanalysis.ai/articles/claude-opus-5-5",
-   "published": "2026-09-22T00:00:00+00:00",
-   "preview": "",
-   "id": "3fdfce3b985e",
    "source": "artificial-analysis",
    "fetched": "2026-09-27T16:42:52+00:00",
    "countries": []
