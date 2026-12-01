@@ -1,40 +1,74 @@
 {
- "generated_at": "2026-11-27T05:55:00+00:00",
+ "generated_at": "2026-12-01T05:55:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "SIPRI warned of regulatory-capture risks in military AI policy as ControlAI highlighted warnings that humanity may not control AI on its 'default path,' while the UK's financial watchdog complained Meta refused joint testing of its Muse AI agent.",
+ "headline": "An AI-assisted error nearly led US forces to board a Chinese ship during hostilities with Iran, as Anthropic found its AI hasn't broken encryption but may pose a post-quantum threat, and Jensen Huang faced a Capitol Hill briefing with Democrats excluded.",
  "points": [
   {
-   "text": "SIPRI examined industry engagement in military AI policy, warning of the risk of regulatory capture in multilateral policy processes and suggesting how states can mitigate it.",
-   "cats": ["peace"],
-   "item_ids": ["4174c29bc4d3"]
+   "text": "War on the Rocks reported that in spring 2026, during hostilities with Iran, an erroneous AI-assisted intelligence assessment brought US forces close to boarding a Chinese ship in the Middle East.",
+   "cats": ["mil", "geo"],
+   "item_ids": ["5d0ce8e83ad2"]
   },
   {
-   "text": "ControlAI highlighted warnings, including from Meta's AI chief, that it is hard to imagine humanity can maintain control over AI if development stays on the 'default path,' even as AI helps solve one of mathematics' hardest open problems.",
+   "text": "Anthropic's 'Cryptography Incident Review Group' found its AI has not broken current encryption standards, but its forthcoming research could pose a threat to systems that power post-quantum cryptography.",
    "cats": ["risk"],
-   "item_ids": ["d9b02b0bd331"]
+   "item_ids": ["aee7a0c119df", "a62b95fca48f", "707585796694"]
   },
   {
-   "text": "The UK's Financial Conduct Authority complained that Meta refused a request to jointly test its Muse AI agent ahead of its UK rollout, warning of 'another force of attack' from agents.",
-   "cats": ["gov"],
-   "item_ids": ["40603fc3c1ac"]
+   "text": "Anthropic CEO Dario Amodei delayed pretraining of the company's next model until at least January and called for AI guardrails and speed limits on development.",
+   "cats": ["risk"],
+   "item_ids": ["df571ea7b6e3", "ef39c2b96a14", "bce8acca81d3"]
   },
   {
-   "text": "A coalition of 42 state attorneys general moved to stop Character.AI from selling users' chat data as the company navigates bankruptcy proceedings.",
-   "cats": ["gov", "risk"],
-   "item_ids": ["c0f2de19f056"]
+   "text": "UNIDIR and Malaysia's National Cyber Security Agency convened a joint workshop on AI and cybersecurity in Putrajaya.",
+   "cats": ["peace"],
+   "item_ids": ["85675a641fc1"]
+  },
+  {
+   "text": "House Democrats fumed after Republicans excluded the Intelligence Committee from a closed-door briefing with reinstated Nvidia CEO Jensen Huang, who faces congressional scrutiny over chip exports this week.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["f3ef52dd58b4", "8506a0bbe841"]
+  },
+  {
+   "text": "Jensen Huang announced Nvidia will 'enhance' its compliance and training processes meant to stop banned countries from accessing its most advanced AI chips.",
+   "cats": ["geo", "hw"],
+   "item_ids": ["5061806588bf"]
+  },
+  {
+   "text": "The FBI launched a new program to help businesses, local governments, and utilities defend against intensifying AI-driven cyberattacks.",
+   "cats": ["risk", "gov"],
+   "item_ids": ["df45a4331b2f"]
+  },
+  {
+   "text": "EFF outlined what a bill prohibiting weaponized police drones and robots must do, following the 'killer robots' debate at the UN's Conference on Certain Conventional Weapons.",
+   "cats": ["peace", "gov"],
+   "item_ids": ["448a67684062"]
   }
  ],
  "categories": {
-  "peace": [
-   "SIPRI warned of regulatory-capture risks in military AI policy."
+  "mil": [
+   "War on the Rocks reported a near miss where an AI-assisted error nearly led US forces to board a Chinese ship."
+  ],
+  "geo": [
+   "War on the Rocks reported an AI-assisted error during hostilities with Iran.",
+   "Democrats fumed after the Intelligence Committee was excluded from Huang's briefing.",
+   "Jensen Huang said Nvidia will toughen AI export-control compliance."
   ],
   "risk": [
-   "ControlAI highlighted warnings about AI's 'default path' risking loss of control.",
-   "42 state AGs moved to stop Character.AI from selling users' chat data."
+   "Anthropic's AI hasn't broken encryption but may threaten post-quantum systems.",
+   "Anthropic's CEO delayed training and called for AI guardrails.",
+   "The FBI launched a program to fight AI-driven cyberattacks."
+  ],
+  "peace": [
+   "UNIDIR and Malaysia convened a joint workshop on AI and cybersecurity.",
+   "EFF outlined requirements for a bill banning weaponized police drones, following UN CCW debate."
   ],
   "gov": [
-   "The UK's financial watchdog complained Meta refused joint testing of Muse.",
-   "42 state AGs moved to stop Character.AI from selling users' chat data."
+   "Democrats fumed after the Intelligence Committee was excluded from Huang's briefing.",
+   "The FBI launched a program to fight AI-driven cyberattacks.",
+   "EFF outlined requirements for a bill banning weaponized police drones."
+  ],
+  "hw": [
+   "Jensen Huang said Nvidia will toughen AI export-control compliance."
   ]
  }
 }
