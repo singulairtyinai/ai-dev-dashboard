@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-01T18:18:07+00:00",
+  "checked_at": "2026-12-01T20:18:17+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-01T18:18:07+00:00",
+  "checked_at": "2026-12-01T20:18:18+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-01T18:18:08+00:00",
+  "checked_at": "2026-12-01T20:18:18+00:00",
   "hash": "ea80617448378abea5fb8e2a2705f277b4914b21",
   "known": [
    "A discussion on digital risk",
@@ -94,7 +94,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-01T18:18:09+00:00",
+  "checked_at": "2026-12-01T20:18:19+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -108,7 +108,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-01T18:18:11+00:00",
+  "checked_at": "2026-12-01T20:18:21+00:00",
   "hash": "556f0de6d14dfb95ea67095029f99573072e1f84",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -125,7 +125,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-01T18:18:10+00:00",
+  "checked_at": "2026-12-01T20:18:20+00:00",
   "hash": "6fc4bd3f0407ac15800f64834f9f6e0ad3db92e5",
   "known": [
    "Appropriators Slash Trump’s $17B Golden Dome Request in Draft Bill",
@@ -157,8 +157,8 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-01T18:18:13+00:00",
-  "hash": "396a446d8aa189eef4a8c521f9a082b8c9658a53",
+  "checked_at": "2026-12-01T20:18:23+00:00",
+  "hash": "23deeb4fc5d189eecc825c6ab4c43e8a2ca9e587",
   "known": [
    "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
    "ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair",
@@ -166,6 +166,7 @@
    "Adversarial Procedural Modeling: Learning Programs for Building Interiors",
    "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
    "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+   "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
    "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
    "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
    "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
@@ -231,6 +232,7 @@
    "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
    "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
    "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+   "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
    "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
    "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
    "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
@@ -238,6 +240,7 @@
    "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
    "Sapienza University of Rome",
    "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+   "Searching Ultra-Long Videos with Decision Models",
    "Semantic Detour Flow: Pixel Diffusion that Decides Semantics First",
    "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
    "Shanghai Jiao Tong University",
@@ -257,6 +260,7 @@
    "Ulsan National Institute of Science and Technology",
    "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
    "University of Colorado Anschutz Medical Campus",
+   "University of North Carolina at Chapel Hill",
    "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
    "Vision in the Era of Agents: Toward Recursive Self-Improvement",
    "What Compact MoE Models Reveal About Coding Harnesses",
@@ -268,32 +272,28 @@
    "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
    "by AK and the research community"
   ],
-  "changed_at": "2026-12-01T18:18:13+00:00",
+  "changed_at": "2026-12-01T20:18:23+00:00",
   "added": [
    {
-    "text": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+    "text": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+    "text": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+    "text": "Searching Ultra-Long Videos with Decision Models",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-    "url": "https://huggingface.co/papers"
-   },
-   {
-    "text": "Mila – Quebec Artificial Intelligence Institute",
-    "url": "https://huggingface.co/MilaQuebec"
+    "text": "University of North Carolina at Chapel Hill",
+    "url": "https://huggingface.co/UNC-ChapelHill"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-01T18:18:15+00:00",
+  "checked_at": "2026-12-01T20:18:26+00:00",
   "hash": "1ec7f86ef12f2d55c903ad897fd1f6335876ffcb",
   "known": [
    "AI and human rights for youth",
@@ -323,7 +323,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-01T18:18:16+00:00",
+  "checked_at": "2026-12-01T20:18:27+00:00",
   "hash": "32bcec7919cd292e390905fc9caefab41e39efb5",
   "known": [
    "2024 UN Conference on Space Law and Policy",
@@ -421,7 +421,7 @@
   "added": []
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-01T18:18:16+00:00",
+  "checked_at": "2026-12-01T20:18:26+00:00",
   "hash": "573124b3f9aada6176110b4aef7e417f077baee4",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
