@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-01T02:18:40+00:00",
+  "checked_at": "2026-12-01T04:18:10+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-01T02:18:41+00:00",
+  "checked_at": "2026-12-01T04:18:11+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,13 +59,13 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-01T02:18:42+00:00",
-  "hash": "024fc713c0898146d492c269ebfec78b4ca968db",
+  "checked_at": "2026-12-01T04:18:11+00:00",
+  "hash": "f0822813d6125043322c76a0d371c83b9f179ce4",
   "known": [
    "A discussion on digital risk",
    "AI Legal Ethics and Responsibilities Tracker",
-   "After the midterms part 1: Congress and other federal trends",
    "After the midterms part 2: Are the state floodgates opening?",
+   "Age-based Online Safety Regulation Tracker",
    "Building digital trust: How John Deere governs AI, cybersecurity and digital risk",
    "Close the agent governance gap: Control access, track outcomes",
    "Comply with India’s privacy law by leveraging EU and US compliance programs",
@@ -85,16 +85,16 @@
    "What CalPrivacy wants to see in 2027: A conversation with Executive Director Tom Kemp and Captain Compliance",
    "Your website scan flagged a privacy risk. Now what?"
   ],
-  "changed_at": "2026-11-30T18:18:05+00:00",
+  "changed_at": "2026-12-01T04:18:11+00:00",
   "added": [
    {
-    "text": "A discussion on digital risk",
-    "url": "https://iapp.org/resources/article/a-discussion-on-digital-risk"
+    "text": "Age-based Online Safety Regulation Tracker",
+    "url": "https://iapp.org/resources/article/age-online-safety-regulation-tracker"
    }
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-01T02:18:42+00:00",
+  "checked_at": "2026-12-01T04:18:12+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -108,7 +108,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-01T02:18:44+00:00",
+  "checked_at": "2026-12-01T04:18:14+00:00",
   "hash": "556f0de6d14dfb95ea67095029f99573072e1f84",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -125,7 +125,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-01T02:18:43+00:00",
+  "checked_at": "2026-12-01T04:18:13+00:00",
   "hash": "6fc4bd3f0407ac15800f64834f9f6e0ad3db92e5",
   "known": [
    "Appropriators Slash Trump’s $17B Golden Dome Request in Draft Bill",
@@ -157,115 +157,53 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-01T02:18:45+00:00",
-  "hash": "52e0bd8d2bc8c411770487b3a509310f1f215dba",
+  "checked_at": "2026-12-01T04:18:14+00:00",
+  "hash": "c203dd1442e401c24b06e072eb9a162044057146",
   "known": [
-   "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
-   "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
-   "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
-   "Agent Learning from Single-Feedback Deployment Experience",
-   "AliceAI-Foundation-80B-A3B-Base",
-   "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-   "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-   "Bathys: Advancing Deep Search Agents",
-   "Ben-Gurion University of the Negev",
-   "Chinese Academic of Science Institute of Automation",
-   "Chinese University of Hong Kong, Shenzhen",
-   "CoSMo: A Compact Spectral Space of Body Motion in Video",
-   "Computer Vision and Learning Group, ETH Zürich",
-   "DMTP: A Better First Token for Block Drafting via MTP",
-   "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
-   "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
-   "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
-   "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
-   "EnRealWorld: 4D World Creation as Agentic Engineering",
-   "Endogenous and Exogenous Memory for World Action Models",
-   "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
-   "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-   "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-   "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
-   "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
-   "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
-   "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
-   "HABI-12K: A Synthetic Indoor World Dataset",
-   "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
-   "Iris Content Guard: Conversation Review at Scale",
-   "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-   "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
-   "LEAP: Lean as Policy for Verifiable Robot Control",
-   "Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning",
-   "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
-   "Learning to Persist in Visual Search",
-   "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-   "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-   "MaLiang: Painting Playable Game Worlds from Numbers",
-   "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-   "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
-   "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
-   "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
-   "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
-   "Metric 4D Modeling for Embodied Perception",
-   "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-   "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-   "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-   "National Research Council Canada",
-   "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
-   "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
-   "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
-   "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-   "REE: A Scientific Research Entrance Exam for AI Agents",
-   "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
-   "Reconsolidatable Streaming 3D Reconstruction",
-   "ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
-   "Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification",
-   "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-   "RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation",
-   "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
-   "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
-   "Shanghai Innovation Institute",
-   "Shanghai Jiao Tong University",
-   "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
-   "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
-   "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
-   "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
-   "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
-   "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
-   "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-   "Technical University of Munich",
-   "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
-   "The Chinese University of Hong Kong",
-   "The College of William & Mary",
-   "The Hong Kong Polytechnic University",
-   "University of Illinois at Urbana-Champaign",
-   "University of North Carolina at Chapel Hill",
-   "VASP: Visual-anchored Agent for Scientific Poster Generation",
-   "Verifying Visual Claims Step by Step for On-Policy Distillation",
-   "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
-   "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-   "Visual Cognitive Systems Laboratory",
-   "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-   "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
-   "by AK and the research community",
-   "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents"
+   "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+   "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
+   "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+   "Mundo: Towards Customizable World Models",
+   "Native Scalable Memory Models with Transformers",
+   "Osler: Open Medical Decision Models and MedDecide-Bench",
+   "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
+   "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
+   "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+   "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+   "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+   "by AK and the research community"
   ],
-  "changed_at": "2026-12-01T02:18:45+00:00",
+  "changed_at": "2026-12-01T04:18:14+00:00",
   "added": [
    {
-    "text": "EnRealWorld: 4D World Creation as Agentic Engineering",
+    "text": "Skill-Venus: Towards Agent-Oriented Skill Search",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Metric 4D Modeling for Embodied Perception",
+    "text": "Mundo: Towards Customizable World Models",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning",
+    "text": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-01T02:18:49+00:00",
+  "checked_at": "2026-12-01T04:18:17+00:00",
   "hash": "1ec7f86ef12f2d55c903ad897fd1f6335876ffcb",
   "known": [
    "AI and human rights for youth",
@@ -295,7 +233,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-01T02:18:50+00:00",
+  "checked_at": "2026-12-01T04:18:18+00:00",
   "hash": "32bcec7919cd292e390905fc9caefab41e39efb5",
   "known": [
    "2024 UN Conference on Space Law and Policy",
@@ -393,7 +331,7 @@
   "added": []
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-01T02:18:49+00:00",
+  "checked_at": "2026-12-01T04:18:16+00:00",
   "hash": "573124b3f9aada6176110b4aef7e417f077baee4",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
