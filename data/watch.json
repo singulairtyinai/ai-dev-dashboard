@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-02T06:18:41+00:00",
+  "checked_at": "2026-12-02T08:18:36+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-02T06:18:42+00:00",
+  "checked_at": "2026-12-02T08:18:37+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-02T06:18:42+00:00",
+  "checked_at": "2026-12-02T08:18:38+00:00",
   "hash": "ea80617448378abea5fb8e2a2705f277b4914b21",
   "known": [
    "A discussion on digital risk",
@@ -94,7 +94,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-02T06:18:42+00:00",
+  "checked_at": "2026-12-02T08:18:38+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -108,7 +108,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-02T06:18:44+00:00",
+  "checked_at": "2026-12-02T08:18:40+00:00",
   "hash": "556f0de6d14dfb95ea67095029f99573072e1f84",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -125,7 +125,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-02T06:18:44+00:00",
+  "checked_at": "2026-12-02T08:18:39+00:00",
   "hash": "6fc4bd3f0407ac15800f64834f9f6e0ad3db92e5",
   "known": [
    "Appropriators Slash Trump’s $17B Golden Dome Request in Draft Bill",
@@ -157,20 +157,27 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-02T06:18:45+00:00",
-  "hash": "32a54b1f6af19e3fcdc2fc23f93063d0a63a1754",
+  "checked_at": "2026-12-02T08:18:40+00:00",
+  "hash": "8b26be8f533d66d156578cefccdaa3f856475092",
   "known": [
+   "A Simple Yet Effective Agent for Open-World Aerial Object Search",
+   "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
    "Can VLMs Reason When to Stop for Human Safety?",
    "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
    "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
    "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
    "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
    "Endogenous Forgetting in RL Post-Training",
    "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
    "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware",
+   "Freehand: The Bitter Lesson Comes to Agent Harnesses",
    "GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning",
    "GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References",
+   "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
    "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+   "Instinct-Reranker: From Ranking to Decisions in Retrieval",
    "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
    "LeanWAM: Lean Imagination for Efficient World Action Model Training",
    "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
@@ -179,21 +186,33 @@
    "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
    "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
    "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+   "Multilingual-Multimodal-NLP",
+   "Nanyang Technological University",
    "National University of Singapore",
+   "National Yang Ming Chiao Tung University",
+   "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
    "One Offset, Many Models: A Weight-Space Audit of Decision Models",
    "PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations",
+   "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
    "ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation",
    "Rattan: Growing Meshes with Structured Discrete Flows",
+   "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
    "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+   "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
    "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
    "SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance",
    "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+   "Spectral World Renderer: Unified 3D Hyperspectral Unmixing",
    "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+   "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
    "The Chinese University of Hong Kong",
    "Tracking over a Thousand Objects with Frozen SAM",
    "University of Illinois at Urbana-Champaign",
    "University of Maryland College Park",
    "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+   "VeriScope: Measuring Verification-Ready Verilog Artifacts",
    "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
    "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
    "World As a Program: Programmable Spatial Reasoning for Multimodal LLMs",
@@ -202,20 +221,36 @@
    "Zero-Data On-Policy Self-Evolution of Large Language Models",
    "by AK and the research community"
   ],
-  "changed_at": "2026-12-02T06:18:45+00:00",
+  "changed_at": "2026-12-02T08:18:40+00:00",
   "added": [
    {
-    "text": "Rattan: Growing Meshes with Structured Discrete Flows",
+    "text": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Can VLMs Reason When to Stop for Human Safety?",
+    "text": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-02T06:18:48+00:00",
+  "checked_at": "2026-12-02T08:18:44+00:00",
   "hash": "1ec7f86ef12f2d55c903ad897fd1f6335876ffcb",
   "known": [
    "AI and human rights for youth",
@@ -245,7 +280,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-02T06:18:48+00:00",
+  "checked_at": "2026-12-02T08:18:46+00:00",
   "hash": "32bcec7919cd292e390905fc9caefab41e39efb5",
   "known": [
    "2024 UN Conference on Space Law and Policy",
@@ -343,7 +378,7 @@
   "added": []
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-02T06:18:47+00:00",
+  "checked_at": "2026-12-02T08:18:45+00:00",
   "hash": "573124b3f9aada6176110b4aef7e417f077baee4",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
