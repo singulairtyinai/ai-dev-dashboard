@@ -1,74 +1,65 @@
 {
- "generated_at": "2026-12-01T05:55:00+00:00",
+ "generated_at": "2026-12-02T06:00:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "An AI-assisted error nearly led US forces to board a Chinese ship during hostilities with Iran, as Anthropic found its AI hasn't broken encryption but may pose a post-quantum threat, and Jensen Huang faced a Capitol Hill briefing with Democrats excluded.",
+ "headline": "Jensen Huang's House testimony included admissions of 'serious mistakes' and that VP Vance pushed his reinstatement, while a congressional report warned China is eroding the US military's undersea edge.",
  "points": [
   {
-   "text": "War on the Rocks reported that in spring 2026, during hostilities with Iran, an erroneous AI-assisted intelligence assessment brought US forces close to boarding a Chinese ship in the Middle East.",
-   "cats": ["mil", "geo"],
-   "item_ids": ["5d0ce8e83ad2"]
-  },
-  {
-   "text": "Anthropic's 'Cryptography Incident Review Group' found its AI has not broken current encryption standards, but its forthcoming research could pose a threat to systems that power post-quantum cryptography.",
-   "cats": ["risk"],
-   "item_ids": ["aee7a0c119df", "a62b95fca48f", "707585796694"]
-  },
-  {
-   "text": "Anthropic CEO Dario Amodei delayed pretraining of the company's next model until at least January and called for AI guardrails and speed limits on development.",
-   "cats": ["risk"],
-   "item_ids": ["df571ea7b6e3", "ef39c2b96a14", "bce8acca81d3"]
-  },
-  {
-   "text": "UNIDIR and Malaysia's National Cyber Security Agency convened a joint workshop on AI and cybersecurity in Putrajaya.",
-   "cats": ["peace"],
-   "item_ids": ["85675a641fc1"]
-  },
-  {
-   "text": "House Democrats fumed after Republicans excluded the Intelligence Committee from a closed-door briefing with reinstated Nvidia CEO Jensen Huang, who faces congressional scrutiny over chip exports this week.",
+   "text": "In 12 hours of House testimony, Nvidia CEO Jensen Huang reportedly recanted his earlier claim that little or no AI chip smuggling into China had occurred, admitted to 'serious mistakes,' and said he did not believe Alice Huang was a Chinese spy or asset; Huang also told lawmakers that Vice President Vance had urged Nvidia's board to reinstate him.",
    "cats": ["geo", "gov"],
-   "item_ids": ["f3ef52dd58b4", "8506a0bbe841"]
+   "item_ids": ["e3e6998cf2cb", "c77d055cb1ef", "f30e133b56e9", "7407e5910cc4"]
   },
   {
-   "text": "Jensen Huang announced Nvidia will 'enhance' its compliance and training processes meant to stop banned countries from accessing its most advanced AI chips.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["5061806588bf"]
+   "text": "A report submitted to Congress said China is eroding the US military's longstanding underwater advantage through oceanographic research, sensor upgrades, autonomy advancements, and submarine improvements.",
+   "cats": ["mil", "geo"],
+   "item_ids": ["6dca43667a13"]
   },
   {
-   "text": "The FBI launched a new program to help businesses, local governments, and utilities defend against intensifying AI-driven cyberattacks.",
-   "cats": ["risk", "gov"],
-   "item_ids": ["df45a4331b2f"]
+   "text": "Commerce Secretary Howard Lutnick is reportedly no longer expected to testify before the Senate Banking Committee next week on Nvidia's chip exports, according to Senator John Kennedy.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["19f0e082d190"]
   },
   {
-   "text": "EFF outlined what a bill prohibiting weaponized police drones and robots must do, following the 'killer robots' debate at the UN's Conference on Certain Conventional Weapons.",
-   "cats": ["peace", "gov"],
-   "item_ids": ["448a67684062"]
+   "text": "Microsoft AI CEO Mustafa Suleyman said AI companies should stop developing models they cannot reliably control, joining other AI leaders who have called for similar limits.",
+   "cats": ["risk"],
+   "item_ids": ["c7af5c238617"]
+  },
+  {
+   "text": "Following days of rumors that an internal Anthropic AI breakthrough might end internet encryption, Anthropic's cryptography research turned out not to break current encryption, with MIT Technology Review describing the breakthrough as 'kind of fine, actually.'",
+   "cats": ["risk"],
+   "item_ids": ["bd0ad0ab0884", "5e53e110c596"]
+  },
+  {
+   "text": "METR, which has begun investigating incidents at frontier AI companies, shared takeaways from practicing incident investigations in a low-stakes setting.",
+   "cats": ["risk"],
+   "item_ids": ["55b8eb0cd739"]
+  },
+  {
+   "text": "Amazon released an open-weight AI model it calls 'Ergo,' describing it as the most capable open-weight model to date and a homegrown alternative meant to compete with both China and proprietary AI labs.",
+   "cats": ["geo", "tech"],
+   "item_ids": ["a9c23dd0a010"]
   }
  ],
  "categories": {
-  "mil": [
-   "War on the Rocks reported a near miss where an AI-assisted error nearly led US forces to board a Chinese ship."
-  ],
   "geo": [
-   "War on the Rocks reported an AI-assisted error during hostilities with Iran.",
-   "Democrats fumed after the Intelligence Committee was excluded from Huang's briefing.",
-   "Jensen Huang said Nvidia will toughen AI export-control compliance."
-  ],
-  "risk": [
-   "Anthropic's AI hasn't broken encryption but may threaten post-quantum systems.",
-   "Anthropic's CEO delayed training and called for AI guardrails.",
-   "The FBI launched a program to fight AI-driven cyberattacks."
-  ],
-  "peace": [
-   "UNIDIR and Malaysia convened a joint workshop on AI and cybersecurity.",
-   "EFF outlined requirements for a bill banning weaponized police drones, following UN CCW debate."
+   "Jensen Huang's 12-hour House testimony included an apparent recantation on chip smuggling and the claim VP Vance urged his reinstatement.",
+   "A report submitted to Congress said China is eroding the US military's underwater advantage.",
+   "Commerce Secretary Lutnick reportedly backed out of Senate testimony on Nvidia's chip exports.",
+   "Amazon released an open-weight AI model framed as a homegrown alternative to compete with China."
   ],
   "gov": [
-   "Democrats fumed after the Intelligence Committee was excluded from Huang's briefing.",
-   "The FBI launched a program to fight AI-driven cyberattacks.",
-   "EFF outlined requirements for a bill banning weaponized police drones."
+   "Jensen Huang's House testimony included admissions of 'serious mistakes' and a denial that Alice Huang was a spy.",
+   "Commerce Secretary Lutnick reportedly backed out of Senate testimony on Nvidia's chip exports."
   ],
-  "hw": [
-   "Jensen Huang said Nvidia will toughen AI export-control compliance."
+  "mil": [
+   "A report submitted to Congress said China is eroding the US military's underwater advantage via sensors, autonomy, and submarines."
+  ],
+  "risk": [
+   "Microsoft AI CEO Mustafa Suleyman said AI companies should stop developing models they can't reliably control.",
+   "Anthropic's cryptography breakthrough turned out not to break current encryption, despite days of rumors.",
+   "METR shared takeaways from practicing incident investigations at frontier AI companies."
+  ],
+  "tech": [
+   "Amazon released its open-weight 'Ergo' AI model, calling it the most capable to date."
   ]
  }
 }
