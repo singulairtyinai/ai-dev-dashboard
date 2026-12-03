@@ -1,65 +1,75 @@
 {
- "generated_at": "2026-12-02T06:00:00+00:00",
+ "generated_at": "2026-12-03T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Jensen Huang's House testimony included admissions of 'serious mistakes' and that VP Vance pushed his reinstatement, while a congressional report warned China is eroding the US military's undersea edge.",
+ "headline": "The NSA urged an immediate shift to post-quantum encryption after private AI-company warnings, as a House Foreign Affairs Committee chair alleged the Nvidia China scandal reaches into the Trump administration and Lutnick's Senate testimony was delayed and closed to the public.",
  "points": [
   {
-   "text": "In 12 hours of House testimony, Nvidia CEO Jensen Huang reportedly recanted his earlier claim that little or no AI chip smuggling into China had occurred, admitted to 'serious mistakes,' and said he did not believe Alice Huang was a Chinese spy or asset; Huang also told lawmakers that Vice President Vance had urged Nvidia's board to reinstate him.",
+   "text": "The NSA called for an immediate upgrade to post-quantum encryption for National Security Systems after frontier AI companies privately disclosed discoveries that put existing encryption at risk, while trying to reassure the public that AI poses no 'immediate threat.' Anthropic separately issued a joint statement on the transition to post-quantum cryptography.",
+   "cats": ["risk", "mil"],
+   "item_ids": ["361b3d96a7c2", "c78589f33c92", "276e5717eafe"]
+  },
+  {
+   "text": "House Foreign Affairs Committee chair Brian Mast told Axios the Nvidia China scandal is much larger and deeper than CEO Jensen Huang's affair, and reaches into the Trump administration.",
    "cats": ["geo", "gov"],
-   "item_ids": ["e3e6998cf2cb", "c77d055cb1ef", "f30e133b56e9", "7407e5910cc4"]
+   "item_ids": ["7270c211d0aa"]
   },
   {
-   "text": "A report submitted to Congress said China is eroding the US military's longstanding underwater advantage through oceanographic research, sensor upgrades, autonomy advancements, and submarine improvements.",
-   "cats": ["mil", "geo"],
-   "item_ids": ["6dca43667a13"]
-  },
-  {
-   "text": "Commerce Secretary Howard Lutnick is reportedly no longer expected to testify before the Senate Banking Committee next week on Nvidia's chip exports, according to Senator John Kennedy.",
+   "text": "Commerce Secretary Howard Lutnick's Senate testimony on the Nvidia scandal has been rescheduled a week later and will now be held behind closed doors, the Senate Banking Committee confirmed.",
    "cats": ["geo", "gov"],
-   "item_ids": ["19f0e082d190"]
+   "item_ids": ["925573797a3c"]
   },
   {
-   "text": "Microsoft AI CEO Mustafa Suleyman said AI companies should stop developing models they cannot reliably control, joining other AI leaders who have called for similar limits.",
+   "text": "Leading AI companies are again warning that their own creations could slip beyond human control, according to Axios, as commentators reacted to Anthropic CEO Dario Amodei's follow-up 'Pacing the Frontier' essay and a proposal to limit pre-training perplexity as a pacing measure.",
    "cats": ["risk"],
-   "item_ids": ["c7af5c238617"]
+   "item_ids": ["6c8843510fd5", "f6aae4d449e0", "485a4cf8ae11"]
   },
   {
-   "text": "Following days of rumors that an internal Anthropic AI breakthrough might end internet encryption, Anthropic's cryptography research turned out not to break current encryption, with MIT Technology Review describing the breakthrough as 'kind of fine, actually.'",
-   "cats": ["risk"],
-   "item_ids": ["bd0ad0ab0884", "5e53e110c596"]
+   "text": "Sen. Bernie Sanders plans to declare AI a national emergency on the Senate floor and call for immediate action, according to prepared remarks.",
+   "cats": ["gov"],
+   "item_ids": ["7e2ef3ac1f88"]
   },
   {
-   "text": "METR, which has begun investigating incidents at frontier AI companies, shared takeaways from practicing incident investigations in a low-stakes setting.",
-   "cats": ["risk"],
-   "item_ids": ["55b8eb0cd739"]
+   "text": "SIPRI and RUSI co-hosted a roundtable on securing Europe's ICT supply chains from high-risk vendors, while SIPRI separately hosted a workshop on nuclear deterrence debates among non-nuclear-weapon states.",
+   "cats": ["peace"],
+   "item_ids": ["d666fecfa294", "8863c304179c"]
   },
   {
-   "text": "Amazon released an open-weight AI model it calls 'Ergo,' describing it as the most capable open-weight model to date and a homegrown alternative meant to compete with both China and proprietary AI labs.",
-   "cats": ["geo", "tech"],
-   "item_ids": ["a9c23dd0a010"]
+   "text": "A human rights complaint filed with the United Nations estimates OpenAI could be responsible for a medium-size country's level of emissions by 2030.",
+   "cats": ["multi", "risk"],
+   "item_ids": ["a5fd687388c6"]
+  },
+  {
+   "text": "Sellers in Indonesia are reportedly being paid about $1 to open Claude accounts on behalf of Chinese users, circumventing Anthropic's ban on access to Claude from China.",
+   "cats": ["geo", "risk"],
+   "item_ids": ["ffd9f83c2f9f"]
   }
  ],
  "categories": {
-  "geo": [
-   "Jensen Huang's 12-hour House testimony included an apparent recantation on chip smuggling and the claim VP Vance urged his reinstatement.",
-   "A report submitted to Congress said China is eroding the US military's underwater advantage.",
-   "Commerce Secretary Lutnick reportedly backed out of Senate testimony on Nvidia's chip exports.",
-   "Amazon released an open-weight AI model framed as a homegrown alternative to compete with China."
-  ],
-  "gov": [
-   "Jensen Huang's House testimony included admissions of 'serious mistakes' and a denial that Alice Huang was a spy.",
-   "Commerce Secretary Lutnick reportedly backed out of Senate testimony on Nvidia's chip exports."
+  "risk": [
+   "The NSA urged an immediate shift to post-quantum encryption, citing private warnings from frontier AI companies; Anthropic issued a joint statement on the transition.",
+   "AI companies are again warning their creations could slip beyond human control, amid reactions to Amodei's second pacing essay.",
+   "A UN human rights complaint estimates OpenAI's emissions could rival a medium-size country's by 2030.",
+   "Sellers in Indonesia are reportedly being paid to open Claude accounts for Chinese users, circumventing Anthropic's China ban."
   ],
   "mil": [
-   "A report submitted to Congress said China is eroding the US military's underwater advantage via sensors, autonomy, and submarines."
+   "The NSA called for an immediate shift to post-quantum encryption for National Security Systems."
   ],
-  "risk": [
-   "Microsoft AI CEO Mustafa Suleyman said AI companies should stop developing models they can't reliably control.",
-   "Anthropic's cryptography breakthrough turned out not to break current encryption, despite days of rumors.",
-   "METR shared takeaways from practicing incident investigations at frontier AI companies."
+  "geo": [
+   "A House Foreign Affairs Committee chair alleged the Nvidia China scandal reaches into the Trump administration.",
+   "Lutnick's Senate testimony on the Nvidia scandal was rescheduled and will now be closed-door.",
+   "Sellers in Indonesia are reportedly being paid to open Claude accounts for Chinese users, circumventing Anthropic's China ban."
   ],
-  "tech": [
-   "Amazon released its open-weight 'Ergo' AI model, calling it the most capable to date."
+  "gov": [
+   "A House Foreign Affairs Committee chair alleged the Nvidia scandal reaches into the Trump administration.",
+   "Lutnick's Senate testimony on the Nvidia scandal was rescheduled and will now be closed-door.",
+   "Sen. Bernie Sanders plans to declare AI a national emergency on the Senate floor."
+  ],
+  "peace": [
+   "SIPRI and RUSI hosted a roundtable on securing Europe's ICT supply chains from high-risk vendors.",
+   "SIPRI hosted a workshop on nuclear deterrence debates among non-nuclear-weapon states."
+  ],
+  "multi": [
+   "A UN human rights complaint estimates OpenAI's emissions could rival a medium-size country's by 2030."
   ]
  }
 }
