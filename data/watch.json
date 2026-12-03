@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-03T08:18:49+00:00",
+  "checked_at": "2026-12-03T10:18:20+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-03T08:18:50+00:00",
+  "checked_at": "2026-12-03T10:18:21+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-03T08:18:50+00:00",
+  "checked_at": "2026-12-03T10:18:22+00:00",
   "hash": "d71400b1c02f9a0055cb16dc2d0b9a4d5601bf8d",
   "known": [
    "A discussion on digital risk",
@@ -94,7 +94,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-03T08:18:51+00:00",
+  "checked_at": "2026-12-03T10:18:22+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -108,7 +108,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-03T08:18:53+00:00",
+  "checked_at": "2026-12-03T10:18:24+00:00",
   "hash": "556f0de6d14dfb95ea67095029f99573072e1f84",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -125,7 +125,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-03T08:18:52+00:00",
+  "checked_at": "2026-12-03T10:18:24+00:00",
   "hash": "6fc4bd3f0407ac15800f64834f9f6e0ad3db92e5",
   "known": [
    "Appropriators Slash Trump’s $17B Golden Dome Request in Draft Bill",
@@ -157,8 +157,8 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-03T08:18:54+00:00",
-  "hash": "949c74cbf3a57cda15b15e7c90d265fa8d6938e1",
+  "checked_at": "2026-12-03T10:18:24+00:00",
+  "hash": "472e3fcfa160c78eef24bcd9585359f9e9d3f408",
   "known": [
    "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
    "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
@@ -176,6 +176,7 @@
    "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
    "Exceeding Structural Pruning for Diffusion Transformers without Training",
    "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+   "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
    "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
    "JeVLM: System 1.5 Made Easy for VLMs",
    "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
@@ -185,14 +186,19 @@
    "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
    "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
    "PROPS: Can Visual Generators Keep the Current Look of a Prop?",
+   "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
    "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+   "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
    "Pattern Recognition of Battery Material Dynamics in Global Trade Data",
+   "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
    "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor",
    "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+   "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
    "Rover: Interaction-Preserving Video Reshooting",
    "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
    "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
    "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "Shanghai Jiao Tong University SAI",
    "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
    "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
    "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
@@ -212,20 +218,36 @@
    "by AK and the research community",
    "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding"
   ],
-  "changed_at": "2026-12-03T08:18:54+00:00",
+  "changed_at": "2026-12-03T10:18:24+00:00",
   "added": [
    {
-    "text": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+    "text": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+    "text": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Shanghai Jiao Tong University SAI",
+    "url": "https://huggingface.co/Shanghai-Jiao-Tong-University-SAI"
+   },
+   {
+    "text": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-03T08:18:58+00:00",
+  "checked_at": "2026-12-03T10:18:28+00:00",
   "hash": "9b62e98c74984e64a1f1c036cd0e74fb713241fa",
   "known": [
    "AI and human rights for youth",
@@ -255,7 +277,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-03T08:18:59+00:00",
+  "checked_at": "2026-12-03T10:18:29+00:00",
   "hash": "4d41565b0ea21fd3d934c197aafedbd7004c1bb5",
   "known": [
    "33rd UN/IAF Workshop on Space Economy Opportunities for Emerging Nations: Advancing Socio-Economic Resilience through Space Technologies and Applications",
@@ -306,7 +328,7 @@
   ]
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-03T08:18:57+00:00",
+  "checked_at": "2026-12-03T10:18:29+00:00",
   "hash": "5d724c78c7c3b0e51937470585cb016b4b3c9719",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
@@ -331,7 +353,7 @@
   ]
  },
  "lmarena": {
-  "checked_at": "2026-12-03T08:18:56+00:00",
+  "checked_at": "2026-12-03T10:18:27+00:00",
   "hash": "8d3d0dc34cdf53a1be3f0ee53aea92f70e784f59",
   "known": [
    "Build a website Create a site or an app from a prompt",
