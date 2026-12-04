@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-04T00:18:03+00:00",
+ "updated": "2026-12-04T02:18:37+00:00",
  "items": [
+  {
+   "title": "Bill Gates warns major cyberattacks could become a weekly reality",
+   "url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
+   "published": "2026-12-04T02:04:25+00:00",
+   "preview": "Microsoft co-founder Bill Gates expects significant cyberattacks to make headlines every week in the coming years, he said Thursday during Axios' AI+ Summit in San Francisco. The big picture: Gates, long one of…",
+   "id": "39288658d00c",
+   "source": "axios-technology",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04T00:00:00+00:00",
+   "preview": "",
+   "id": "dbb2285f26a4",
+   "source": "hugging-face-blog",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
   {
    "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
    "url": "https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai",
@@ -439,6 +459,46 @@
    "countries": []
   },
   {
+   "title": "CROSS-TRACE: Cost-Sensitive Linkage Auditing for Heterogeneous Security Alerts under Uncertain Evidence",
+   "url": "https://arxiv.org/abs/2612.04900v1",
+   "published": "2026-12-03T03:22:32+00:00",
+   "preview": "Two security monitors may report alarms without recording whether they refer to the same event. We study the cost of checking those links before deciding whether the monitors' combined benign false-alarm rate meets a…",
+   "id": "bdaae127db7d",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics",
+   "url": "https://arxiv.org/abs/2612.04853v1",
+   "published": "2026-12-03T02:35:13+00:00",
+   "preview": "Large language models (LLMs) can reproduce digital-forensic artifacts while generating conclusions that exceed their evidentiary support. We characterize such changes in evidentiary status as \\emph{epistemic drift},…",
+   "id": "fbeada70b42c",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+   "url": "https://arxiv.org/abs/2612.04847v1",
+   "published": "2026-12-03T02:31:05+00:00",
+   "preview": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation…",
+   "id": "d8208fb15a90",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+   "url": "https://arxiv.org/abs/2612.04826v1",
+   "published": "2026-12-03T02:04:51+00:00",
+   "preview": "AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments, against a…",
+   "id": "4f468fd8afca",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
    "title": "Exclusive: Top Republican alleges larger Nvidia China scandal",
    "url": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
    "published": "2026-12-03T01:28:59+00:00",
@@ -463,6 +523,16 @@
    ]
   },
   {
+   "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
+   "url": "https://arxiv.org/abs/2612.04756v1",
+   "published": "2026-12-03T00:08:24+00:00",
+   "preview": "Stochastic quantum neural networks (QNNs) couple finite circuit measurements with random gate masks, so adversarial evaluation must resolve both measurement precision and stochastic-support coverage. We study this…",
+   "id": "fe95a2845b67",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
    "published": "2026-12-03T00:00:00+00:00",
@@ -473,6 +543,26 @@
    "countries": [
     "United Nations"
    ]
+  },
+  {
+   "title": "PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation",
+   "url": "https://arxiv.org/abs/2612.04733v1",
+   "published": "2026-12-02T23:09:02+00:00",
+   "preview": "Vehicular and location-based services rely heavily on trajectory and location data analytics (e.g., ride matching, navigation, and collision avoidance). However, the underlying data is highly privacy-sensitive. Secure…",
+   "id": "ca4c6cf03877",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "FlowNet: A Verifiable, Population-Scale Liquid-Democracy Tally over an $O(n)$ Byzantine-Fault-Tolerant Core",
+   "url": "https://arxiv.org/abs/2612.04690v1",
+   "published": "2026-12-02T22:19:25+00:00",
+   "preview": "Liquid democracy lets each voter delegate their vote transitively, through a chain of trusted peers. Running such a vote at population scale on Byzantine-fault-tolerant (BFT) infrastructure raises the question of…",
+   "id": "f6299bb0a5f0",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
   },
   {
    "title": "Recruiting Community's Top Performers Recognized at Pentagon",
@@ -487,6 +577,16 @@
    ]
   },
   {
+   "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+   "url": "https://arxiv.org/abs/2612.04649v1",
+   "published": "2026-12-02T21:30:17+00:00",
+   "preview": "Indirect prompt injections pose a security risk due to their ability to enter an agent's context and propagate between agents, resulting in unauthorized tool calls. We argue that presence, propagation, and execution…",
+   "id": "6780d1f6f7c0",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
    "title": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
    "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
    "published": "2026-12-02T21:30:00+00:00",
@@ -494,6 +594,26 @@
    "id": "c78589f33c92",
    "source": "breaking-defense",
    "fetched": "2026-12-02T22:19:04+00:00",
+   "countries": []
+  },
+  {
+   "title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+   "url": "https://arxiv.org/abs/2612.04641v1",
+   "published": "2026-12-02T21:17:36+00:00",
+   "preview": "Large language models (LLMs) enable attackers to rapidly generate and adapt exploit payloads in response to defensive updates, outpacing manual web application firewall (WAF) rule maintenance. Evaluating automated…",
+   "id": "f255f2ac9213",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Private and Fast Distributed MIS",
+   "url": "https://arxiv.org/abs/2612.04637v1",
+   "published": "2026-12-02T21:13:08+00:00",
+   "preview": "We study distributed network algorithms that guarantee privacy. We focus on the Maximal Independent Set (MIS) problem, one of the fundamental problems in the area. For the distributed MIS problem, each node starts with…",
+   "id": "b5e2765a6394",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
    "countries": []
   },
   {
@@ -514,6 +634,16 @@
    "id": "f6aae4d449e0",
    "source": "don-t-worry-about-the-vase-zvi",
    "fetched": "2026-12-02T22:19:04+00:00",
+   "countries": []
+  },
+  {
+   "title": "Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them",
+   "url": "https://arxiv.org/abs/2612.04580v1",
+   "published": "2026-12-02T20:01:50+00:00",
+   "preview": "Security benchmarks for AI agents report how often attacks succeed, and graders decide whether each attack worked. We ask whether those verdicts survive independent evidence of the attacker's intended effect, and…",
+   "id": "f95965f5f961",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
    "countries": []
   },
   {
@@ -549,6 +679,16 @@
    ]
   },
   {
+   "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+   "url": "https://arxiv.org/abs/2612.04567v1",
+   "published": "2026-12-02T19:48:18+00:00",
+   "preview": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the query itself but…",
+   "id": "5c39f615e551",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
+   "countries": []
+  },
+  {
    "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
    "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
    "published": "2026-12-02T19:38:13+00:00",
@@ -556,6 +696,16 @@
    "id": "5587135a0d71",
    "source": "wired-ai",
    "fetched": "2026-12-02T20:18:14+00:00",
+   "countries": []
+  },
+  {
+   "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+   "url": "https://arxiv.org/abs/2612.04546v1",
+   "published": "2026-12-02T19:30:05+00:00",
+   "preview": "Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, requires examining code from multiple security perspectives, which…",
+   "id": "5176ad236a5f",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-04T02:18:37+00:00",
    "countries": []
   },
   {
@@ -2132,28 +2282,6 @@
    "countries": []
   },
   {
-   "title": "How Not to Anonymize Search Logs",
-   "url": "https://arxiv.org/abs/2612.02344v1",
-   "published": "2026-12-01T18:07:10+00:00",
-   "preview": "Article 6(11) of the European Union's Digital Markets Act (DMA) requires designated search engines to share user data including ranking, query, click, and view data with eligible online search engines, and requires that…",
-   "id": "050e12195672",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "title": "Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification",
-   "url": "https://arxiv.org/abs/2612.02340v1",
-   "published": "2026-12-01T18:05:39+00:00",
-   "preview": "Autonomous-agent security certifications increasingly inform deployment decisions. However, deployed agents publish a security charter and act on beliefs no certification mechanism tests, spanning administrator…",
-   "id": "dc62878d7b4a",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
    "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
    "url": "https://arxiv.org/abs/2612.02332v1",
    "published": "2026-12-01T18:01:24+00:00",
@@ -2216,69 +2344,6 @@
    "countries": []
   },
   {
-   "title": "Cognitive-Biometric Recognition from Language Usage: A Feasibility Study",
-   "url": "https://arxiv.org/abs/2612.02279v1",
-   "published": "2026-12-01T17:33:56+00:00",
-   "preview": "We propose a novel cognitive biometrics modality based on written language-usage of an individual. This is a feasibility study using Internet-scale blogs, with tens of thousands of authors to create a cognitive…",
-   "id": "ea8143cdc3f9",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
-   "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
-   "url": "https://arxiv.org/abs/2612.02259v1",
-   "published": "2026-12-01T17:25:19+00:00",
-   "preview": "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning. Privacy audits of tabular synthetic data, however,…",
-   "id": "e04441a323db",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
-   "title": "Two-Photon Communication and Mediated Parity Agreement with Remote Optical Couplers",
-   "url": "https://arxiv.org/abs/2612.02252v1",
-   "published": "2026-12-01T17:19:49+00:00",
-   "preview": "A reader sends one photon into each input of a remotely controlled two-port coupler and measures both returning modes. Selecting complete reflection or balanced mixing encodes one classical bit in the split or bunched…",
-   "id": "7acae6fda06e",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
-   "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-   "url": "https://arxiv.org/abs/2612.02245v1",
-   "published": "2026-12-01T17:14:56+00:00",
-   "preview": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service providers, or VASPs, in Brazil and the United States. It argues that, in the face of…",
-   "id": "59d71f68583a",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": [
-    "United States",
-    "Brazil"
-   ]
-  },
-  {
-   "title": "A Loop-Back Quantum Lottery with Private Selection of Winning Outcomes",
-   "url": "https://arxiv.org/abs/2612.02205v1",
-   "published": "2026-12-01T16:53:29+00:00",
-   "preview": "We propose an in-person quantum lottery in which participants secretly choose which readings will count as a win before visiting a Loop-Back station. The station measures light returned by a passive optical token and…",
-   "id": "346388c60a38",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
-   "title": "PRIME: A Modular Approach for Private Synthetic Data",
-   "url": "https://arxiv.org/abs/2612.02183v1",
-   "published": "2026-12-01T16:38:43+00:00",
-   "preview": "Generating differentially private (DP) synthetic tabular data remains a challenge, particularly when leveraging state-of-the-art query-answering mechanisms like ResidualPlanner or AIM+GReM. These mechanisms offer high…",
-   "id": "547e7c52e407",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "url": "https://openai.com/index/openai-aws-reinvent-2026",
    "published": "2026-12-01T16:30:00+00:00",
@@ -2306,16 +2371,6 @@
    "id": "2eefef561347",
    "source": "wired-ai",
    "fetched": "2026-12-01T16:18:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "Local Background Fitting for Reference-Based Localization of Generative Image Edits",
-   "url": "https://arxiv.org/abs/2612.02112v1",
-   "published": "2026-12-01T16:01:16+00:00",
-   "preview": "Generative image editing can alter textures and colors outside the intended edit region. These changes make it difficult to localize an edit even when the original image is available. We propose ReferenceContrast, which…",
-   "id": "397b129787a3",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
    "countries": []
   },
   {
@@ -2372,16 +2427,6 @@
    "countries": []
   },
   {
-   "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
-   "url": "https://arxiv.org/abs/2612.01987v1",
-   "published": "2026-12-01T15:04:21+00:00",
-   "preview": "An autonomous defender can isolate a device on an industrial network while the physical process continues to operate at an unintended setpoint. Testing such interventions on an operating plant can disrupt production.…",
-   "id": "193e42794696",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
    "title": "Building the next cognitive network",
    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
    "published": "2026-12-01T15:00:00+00:00",
@@ -2399,36 +2444,6 @@
    "id": "a628224de142",
    "source": "the-verge-ai",
    "fetched": "2026-12-01T16:18:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR",
-   "url": "https://arxiv.org/abs/2612.01969v1",
-   "published": "2026-12-01T14:54:47+00:00",
-   "preview": "Artificial intelligence is increasingly embedded within Security Information and Event Management (SIEM) and Security Orchestration, Automation and Response (SOAR) systems deployed in security operations centres.…",
-   "id": "fbb97415accd",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
-   "title": "Closing the Stage Boundary: Inter-Stage Handoff Repair Reduces Over-Refusal in LLM Intention Analysis",
-   "url": "https://arxiv.org/abs/2612.01915v1",
-   "published": "2026-12-01T14:33:42+00:00",
-   "preview": "Collaborative large language model (LLM) workflows use two-stage Intention Analysis (IA) defenses--screening safety intent under a non-answering rule before responding--yet exaggerated refusals stall legitimate tasks.…",
-   "id": "a5d0f72922da",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
-   "countries": []
-  },
-  {
-   "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
-   "url": "https://arxiv.org/abs/2612.01883v1",
-   "published": "2026-12-01T14:20:23+00:00",
-   "preview": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark…",
-   "id": "7822a7d8108e",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-02T16:19:06+00:00",
    "countries": []
   },
   {
@@ -4485,16 +4500,6 @@
    "countries": [
     "United States"
    ]
-  },
-  {
-   "title": "A red bra, an Nvidia flag and Trump's iconic rally pose: \"Sex sells\"",
-   "url": "https://www.axios.com/2026/11/23/trump-jensen-huang-nvidia-sex-sells-meme",
-   "published": "2026-11-23T17:46:41+00:00",
-   "preview": "President Trump posted a doctored image of newly reinstated Nvidia CEO Jensen Huang holding a red bra in front of a Nvidia flag, posing as Trump after his viral assassination attempt at a rally in Pennsylvania in 2024.…",
-   "id": "b06266b2f8c3",
-   "source": "axios-technology",
-   "fetched": "2026-11-23T18:18:15+00:00",
-   "countries": []
   },
   {
    "title": "The UK Should Back a Bellingcat for AI Incidents",
@@ -7246,16 +7251,6 @@
    "id": "3229de0d9192",
    "source": "hugging-face-blog",
    "fetched": "2026-11-10T16:19:49+00:00",
-   "countries": []
-  },
-  {
-   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-   "published": "2026-11-10T00:00:00+00:00",
-   "preview": "",
-   "id": "724fae925148",
-   "source": "hugging-face-blog",
-   "fetched": "2026-11-10T18:17:50+00:00",
    "countries": []
   },
   {
