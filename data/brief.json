@@ -1,69 +1,72 @@
 {
- "generated_at": "2026-12-04T06:05:00+00:00",
+ "generated_at": "2026-12-05T06:00:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Eight tech giants and federal agencies urged an immediate shift to post-quantum encryption after private AI warnings, sending Bitcoin to a two-year low, as Jensen Huang testified he continued his affair with a suspected Chinese spy after Nvidia cut off her company.",
+ "headline": "Republicans are reportedly turning on Trump over Nvidia's China ties, with GOP allies fearing impeachment and rising appetite to remove Commerce Secretary Lutnick, as SemiAnalysis called GPU smuggling to China 'undeniable' and SIPRI warned of nuclear escalation risks from military AI.",
  "points": [
   {
-   "text": "Eight tech giants — Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle — joined federal agencies in urging organizations to immediately upgrade to post-quantum encryption, citing private AI-driven discoveries that threaten current encryption; Bitcoin prices fell to a two-year low in the aftermath.",
-   "cats": ["risk"],
-   "item_ids": ["64411de9eb20", "73df32e1d004", "dd6541651691", "79ba6ee54a20"]
-  },
-  {
-   "text": "The UK's AI Security Institute warned that AI could advance faster than humanity's ability to control it, as UK Prime Minister Andy Burnham said humans must remain in control of AI.",
-   "cats": ["risk", "gov"],
-   "item_ids": ["9388328a6b67"]
-  },
-  {
-   "text": "Jensen Huang told Congress he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company, and said it was 'possible' chips were diverted to China; new reporting said more entanglements have emerged during his week of testimony.",
+   "text": "Republicans are reportedly turning on President Trump over Nvidia and China, with some GOP allies privately fearing impeachment over his defense of the company.",
    "cats": ["geo", "gov"],
-   "item_ids": ["b42810dc26ea", "376037a3eed9", "d574763301c7"]
+   "item_ids": ["ff11c0dad244"]
   },
   {
-   "text": "The Nvidia scandal is seen as a moment for Sen. Elizabeth Warren as she prepares to take over the Senate Banking Committee next year.",
+   "text": "GOP appetite to remove Commerce Secretary Howard Lutnick is rising in the Senate, with Lutnick's handling of the Nvidia scandal feeding Republican willingness to help Democrats impeach him.",
    "cats": ["gov"],
-   "item_ids": ["367915574e25"]
+   "item_ids": ["d60f07fe8cbd"]
   },
   {
-   "text": "Rep.-elect Scott Wiener said the incoming Congress should take 'very strong action' on AI within its first 100 days.",
-   "cats": ["gov"],
-   "item_ids": ["23331104728d"]
+   "text": "After Jensen Huang's two-day grilling before the Senate Banking Committee, Trump told reporters he is sticking by Huang 'for now.'",
+   "cats": ["geo", "gov"],
+   "item_ids": ["4e02ed2490cf"]
   },
   {
-   "text": "Bill Gates said he expects significant AI-driven cyberattacks to make headlines every week in the coming years.",
+   "text": "SemiAnalysis reported that GPU smuggling to China is now 'undeniable,' citing the implications of the BIS Interim Final Rule, more export-control legislation on the way (RASA, MATCH), and China's response.",
+   "cats": ["geo", "hw"],
+   "item_ids": ["956bebdadf09"]
+  },
+  {
+   "text": "SIPRI published analysis on reducing the risk of nuclear escalation in the age of military artificial intelligence.",
+   "cats": ["peace", "mil"],
+   "item_ids": ["06138b943ed5"]
+  },
+  {
+   "text": "A newsletter roundup said Anthropic has delayed training its next model and proposed new AI laws, OpenAI proposed limits on how intelligent AI may become, and the UK's AI Security Institute found AI systems are becoming harder to monitor.",
    "cats": ["risk"],
-   "item_ids": ["39288658d00c"]
+   "item_ids": ["93ee88d896a1"]
   },
   {
-   "text": "A human rights complaint filed with the UN Human Rights Council alleges OpenAI is failing to prevent human rights harms caused by its data centers' climate impact.",
-   "cats": ["multi", "risk"],
-   "item_ids": ["868471174bd5"]
+   "text": "Research groups are urging the National Science Foundation to refine its international research-collaboration restrictions, after NSF dropped some of its most controversial grantmaking proposals.",
+   "cats": ["gov"],
+   "item_ids": ["98ec3e4faf72"]
   },
   {
-   "text": "SIPRI hosted a dialogue on multidomain escalation risk, with particular attention to the Euro-Atlantic region.",
-   "cats": ["peace"],
-   "item_ids": ["802ba94d72c5"]
+   "text": "DoorDash disclosed a data breach, caused by hackers using 'automated AI tools,' that exposed users' addresses and contact information.",
+   "cats": ["risk"],
+   "item_ids": ["3acae8b22898"]
   }
  ],
  "categories": {
-  "risk": [
-   "Eight tech giants and federal agencies urged immediate migration to post-quantum encryption after private AI-driven discoveries; Bitcoin fell to a two-year low.",
-   "The UK's AI Security Institute warned AI could advance faster than humanity's ability to control it.",
-   "Bill Gates said major AI-driven cyberattacks could become a weekly reality.",
-   "A UN human rights complaint alleges OpenAI's data centers cause human rights harms via climate impact."
-  ],
   "geo": [
-   "Jensen Huang told Congress he continued his affair with a suspected Chinese spy after Nvidia stopped selling her company chips, and said diversion to China was 'possible.'"
+   "Republicans are reportedly turning on Trump over Nvidia and China, with some fearing impeachment over his defense of the company.",
+   "Trump said he's sticking by Jensen Huang 'for now' after Huang's two-day Senate grilling.",
+   "SemiAnalysis said GPU smuggling to China is now 'undeniable,' citing new export-control legislation in the pipeline."
   ],
   "gov": [
-   "Jensen Huang's testimony continued, with new entanglements emerging during his week before Congress.",
-   "Sen. Elizabeth Warren is seen using the Nvidia scandal as she prepares to lead the Senate Banking Committee.",
-   "Rep.-elect Scott Wiener urged 'very strong action' on AI in the new Congress's first 100 days."
+   "Republicans are reportedly turning on Trump over Nvidia, with allies privately fearing impeachment.",
+   "GOP appetite to remove Commerce Secretary Lutnick is rising over his handling of the Nvidia scandal.",
+   "Research groups are urging NSF to refine its international research-collaboration restrictions."
+  ],
+  "hw": [
+   "SemiAnalysis said GPU smuggling to China is 'undeniable,' citing the BIS Interim Final Rule and pending legislation."
   ],
   "peace": [
-   "SIPRI hosted a dialogue on multidomain escalation risk in the Euro-Atlantic region."
+   "SIPRI published analysis on reducing nuclear escalation risk in the age of military AI."
   ],
-  "multi": [
-   "A UN Human Rights Council complaint alleges OpenAI is failing to prevent human rights harms from data-center emissions."
+  "mil": [
+   "SIPRI published analysis on reducing nuclear escalation risk in the age of military AI."
+  ],
+  "risk": [
+   "Anthropic delayed training its next model and proposed new AI laws; OpenAI proposed limits on AI intelligence; UK AISI said AI systems are getting harder to monitor.",
+   "DoorDash disclosed a data breach caused by hackers using 'automated AI tools.'"
   ]
  }
 }
