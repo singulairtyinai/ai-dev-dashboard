@@ -1,72 +1,40 @@
 {
- "generated_at": "2026-12-05T06:00:00+00:00",
+ "generated_at": "2026-12-06T06:00:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Republicans are reportedly turning on Trump over Nvidia's China ties, with GOP allies fearing impeachment and rising appetite to remove Commerce Secretary Lutnick, as SemiAnalysis called GPU smuggling to China 'undeniable' and SIPRI warned of nuclear escalation risks from military AI.",
+ "headline": "OpenAI and Anthropic confirmed they separately found weaknesses in internet cryptography but said NIST's post-quantum standards are unaffected, as the Trump administration and AI labs coordinated statements saying 'the world is not ending' to quell a week of encryption fears.",
  "points": [
   {
-   "text": "Republicans are reportedly turning on President Trump over Nvidia and China, with some GOP allies privately fearing impeachment over his defense of the company.",
-   "cats": ["geo", "gov"],
-   "item_ids": ["ff11c0dad244"]
-  },
-  {
-   "text": "GOP appetite to remove Commerce Secretary Howard Lutnick is rising in the Senate, with Lutnick's handling of the Nvidia scandal feeding Republican willingness to help Democrats impeach him.",
-   "cats": ["gov"],
-   "item_ids": ["d60f07fe8cbd"]
-  },
-  {
-   "text": "After Jensen Huang's two-day grilling before the Senate Banking Committee, Trump told reporters he is sticking by Huang 'for now.'",
-   "cats": ["geo", "gov"],
-   "item_ids": ["4e02ed2490cf"]
-  },
-  {
-   "text": "SemiAnalysis reported that GPU smuggling to China is now 'undeniable,' citing the implications of the BIS Interim Final Rule, more export-control legislation on the way (RASA, MATCH), and China's response.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["956bebdadf09"]
-  },
-  {
-   "text": "SIPRI published analysis on reducing the risk of nuclear escalation in the age of military artificial intelligence.",
-   "cats": ["peace", "mil"],
-   "item_ids": ["06138b943ed5"]
-  },
-  {
-   "text": "A newsletter roundup said Anthropic has delayed training its next model and proposed new AI laws, OpenAI proposed limits on how intelligent AI may become, and the UK's AI Security Institute found AI systems are becoming harder to monitor.",
+   "text": "OpenAI and Anthropic issued a joint statement confirming they had separately identified weaknesses in the cryptography underlying internet security, baked into the mathematics of current standards, while saying NIST's post-quantum standards are unaffected and backing faster adoption of them.",
    "cats": ["risk"],
-   "item_ids": ["93ee88d896a1"]
+   "item_ids": ["aa094c677227", "e60e38ec0b08", "819f28e69b8a", "1bf7d5b33c4f"]
   },
   {
-   "text": "Research groups are urging the National Science Foundation to refine its international research-collaboration restrictions, after NSF dropped some of its most controversial grantmaking proposals.",
-   "cats": ["gov"],
-   "item_ids": ["98ec3e4faf72"]
+   "text": "The Trump administration and AI labs coordinated statements Saturday saying 'the world is not ending,' seeking to quell a week of alarming warnings and speculation about broken encryption.",
+   "cats": ["geo", "risk"],
+   "item_ids": ["9db653cb8d4b"]
   },
   {
-   "text": "DoorDash disclosed a data breach, caused by hackers using 'automated AI tools,' that exposed users' addresses and contact information.",
+   "text": "METR published an analysis reconciling why OpenAI's perplexity data shows a capability trend break that isn't reflected in agentic capability measures like ECI and MCI.",
    "cats": ["risk"],
-   "item_ids": ["3acae8b22898"]
+   "item_ids": ["6eba32263a1c"]
+  },
+  {
+   "text": "A commentary piece argued that requiring AI developers to publish models before using them internally, a proposed pacing measure, is good industry consensus but poor public policy and politics.",
+   "cats": ["gov"],
+   "item_ids": ["67e2af76d915"]
   }
  ],
  "categories": {
+  "risk": [
+   "OpenAI and Anthropic confirmed they separately found weaknesses in internet cryptography, but said NIST's post-quantum standards are unaffected.",
+   "The Trump administration and AI labs coordinated statements saying 'the world is not ending' to quell encryption fears.",
+   "METR published an analysis reconciling a perplexity trend break with unchanged agentic capability measures."
+  ],
   "geo": [
-   "Republicans are reportedly turning on Trump over Nvidia and China, with some fearing impeachment over his defense of the company.",
-   "Trump said he's sticking by Jensen Huang 'for now' after Huang's two-day Senate grilling.",
-   "SemiAnalysis said GPU smuggling to China is now 'undeniable,' citing new export-control legislation in the pipeline."
+   "The Trump administration and AI labs coordinated statements to quell a week of encryption-related fear and speculation."
   ],
   "gov": [
-   "Republicans are reportedly turning on Trump over Nvidia, with allies privately fearing impeachment.",
-   "GOP appetite to remove Commerce Secretary Lutnick is rising over his handling of the Nvidia scandal.",
-   "Research groups are urging NSF to refine its international research-collaboration restrictions."
-  ],
-  "hw": [
-   "SemiAnalysis said GPU smuggling to China is 'undeniable,' citing the BIS Interim Final Rule and pending legislation."
-  ],
-  "peace": [
-   "SIPRI published analysis on reducing nuclear escalation risk in the age of military AI."
-  ],
-  "mil": [
-   "SIPRI published analysis on reducing nuclear escalation risk in the age of military AI."
-  ],
-  "risk": [
-   "Anthropic delayed training its next model and proposed new AI laws; OpenAI proposed limits on AI intelligence; UK AISI said AI systems are getting harder to monitor.",
-   "DoorDash disclosed a data breach caused by hackers using 'automated AI tools.'"
+   "A commentary argued that requiring AI developers to publish models before internal use is good consensus but poor policy."
   ]
  }
 }
