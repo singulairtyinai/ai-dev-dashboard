@@ -1,40 +1,35 @@
 {
- "generated_at": "2026-12-06T06:00:00+00:00",
+ "generated_at": "2026-12-07T06:00:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "OpenAI and Anthropic confirmed they separately found weaknesses in internet cryptography but said NIST's post-quantum standards are unaffected, as the Trump administration and AI labs coordinated statements saying 'the world is not ending' to quell a week of encryption fears.",
+ "headline": "Axios reported the NSA has secretly worked since summer to slow AI development amid the encryption firestorm, which triggered a $200B crypto market rout, as new research found Russian propaganda works by changing what people talk about rather than what they believe.",
  "points": [
   {
-   "text": "OpenAI and Anthropic issued a joint statement confirming they had separately identified weaknesses in the cryptography underlying internet security, baked into the mathematics of current standards, while saying NIST's post-quantum standards are unaffected and backing faster adoption of them.",
-   "cats": ["risk"],
-   "item_ids": ["aa094c677227", "e60e38ec0b08", "819f28e69b8a", "1bf7d5b33c4f"]
-  },
-  {
-   "text": "The Trump administration and AI labs coordinated statements Saturday saying 'the world is not ending,' seeking to quell a week of alarming warnings and speculation about broken encryption.",
+   "text": "Axios reported that this year's AI-driven encryption 'firestorm' has been brewing since summer in private conversations between the Trump administration and others, as the NSA secretly worked to slow down AI development.",
    "cats": ["geo", "risk"],
-   "item_ids": ["9db653cb8d4b"]
+   "item_ids": ["b8d3ffd37314"]
   },
   {
-   "text": "METR published an analysis reconciling why OpenAI's perplexity data shows a capability trend break that isn't reflected in agentic capability measures like ECI and MCI.",
+   "text": "Encryption fears tied to AI breakthroughs triggered a $200 billion cryptocurrency market rout, in what Axios described as AI's growing 'cry wolf' problem of catastrophic-sounding rumors followed by walked-back reassurances.",
    "cats": ["risk"],
-   "item_ids": ["6eba32263a1c"]
+   "item_ids": ["0b18a152be58"]
   },
   {
-   "text": "A commentary piece argued that requiring AI developers to publish models before using them internally, a proposed pacing measure, is good industry consensus but poor public policy and politics.",
-   "cats": ["gov"],
-   "item_ids": ["67e2af76d915"]
+   "text": "New research published in the Proceedings of the National Academy of Sciences found that Russian influence operations don't need to persuade people to be effective; they work by changing what people talk about rather than what they believe.",
+   "cats": ["risk", "gov"],
+   "item_ids": ["b89992d76014"]
   }
  ],
  "categories": {
   "risk": [
-   "OpenAI and Anthropic confirmed they separately found weaknesses in internet cryptography, but said NIST's post-quantum standards are unaffected.",
-   "The Trump administration and AI labs coordinated statements saying 'the world is not ending' to quell encryption fears.",
-   "METR published an analysis reconciling a perplexity trend break with unchanged agentic capability measures."
+   "Axios reported the NSA secretly worked to slow AI development amid the encryption firestorm, brewing since summer.",
+   "AI-driven encryption fears triggered a $200B crypto market rout, in a pattern Axios calls AI's growing 'cry wolf' problem.",
+   "New PNAS research found Russian influence operations work by changing what people talk about, not what they believe."
   ],
   "geo": [
-   "The Trump administration and AI labs coordinated statements to quell a week of encryption-related fear and speculation."
+   "Axios reported the NSA secretly worked to slow AI development amid private talks with the Trump administration since summer."
   ],
   "gov": [
-   "A commentary argued that requiring AI developers to publish models before internal use is good consensus but poor policy."
+   "New PNAS research found Russian propaganda doesn't need to persuade to be effective."
   ]
  }
 }
