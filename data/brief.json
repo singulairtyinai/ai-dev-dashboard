@@ -1,35 +1,47 @@
 {
- "generated_at": "2026-12-07T06:00:00+00:00",
+ "generated_at": "2026-12-08T06:00:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Axios reported the NSA has secretly worked since summer to slow AI development amid the encryption firestorm, which triggered a $200B crypto market rout, as new research found Russian propaganda works by changing what people talk about rather than what they believe.",
+ "headline": "OpenAI's chief scientist warned AI needs a 'stopping point' to avoid an arms race, as commentary said AI firms have effectively paused cryptography research amid the ongoing encryption scare and SIPRI hosted a roundtable on quantum verification for nuclear arms control.",
  "points": [
   {
-   "text": "Axios reported that this year's AI-driven encryption 'firestorm' has been brewing since summer in private conversations between the Trump administration and others, as the NSA secretly worked to slow down AI development.",
-   "cats": ["geo", "risk"],
-   "item_ids": ["b8d3ffd37314"]
-  },
-  {
-   "text": "Encryption fears tied to AI breakthroughs triggered a $200 billion cryptocurrency market rout, in what Axios described as AI's growing 'cry wolf' problem of catastrophic-sounding rumors followed by walked-back reassurances.",
+   "text": "OpenAI's chief scientist Jakub Pachocki said 'we must establish a stopping point,' naming an AI arms race as the scenario he is most concerned about.",
    "cats": ["risk"],
-   "item_ids": ["0b18a152be58"]
+   "item_ids": ["c3e2f9fc7676"]
   },
   {
-   "text": "New research published in the Proceedings of the National Academy of Sciences found that Russian influence operations don't need to persuade people to be effective; they work by changing what people talk about rather than what they believe.",
-   "cats": ["risk", "gov"],
-   "item_ids": ["b89992d76014"]
+   "text": "Commentary described the response to the AI cryptography scare as effectively pausing AI research into cryptography, continuing a pattern of cryptic announcements urging system upgrades; MIT Technology Review said the scare exposed a lasting communication problem.",
+   "cats": ["risk"],
+   "item_ids": ["a1ff9f13b48d", "7c6e87c8ffeb"]
+  },
+  {
+   "text": "SIPRI hosted an expert roundtable on quantum technologies in nuclear arms control verification.",
+   "cats": ["peace"],
+   "item_ids": ["496535a71649"]
+  },
+  {
+   "text": "War on the Rocks examined the US Navy's rebalancing between crewed and unmanned underwater platforms, as startups build autonomous vehicles that must operate without GPS or reliable communications.",
+   "cats": ["mil"],
+   "item_ids": ["9a6295455974"]
+  },
+  {
+   "text": "Scientists were divided on the Department of Energy's 'Genesis Mission,' with some praising its industry collaboration and others criticizing rapid research timelines and its impact on other DOE funding.",
+   "cats": ["gov"],
+   "item_ids": ["0ab03f078ccc"]
   }
  ],
  "categories": {
   "risk": [
-   "Axios reported the NSA secretly worked to slow AI development amid the encryption firestorm, brewing since summer.",
-   "AI-driven encryption fears triggered a $200B crypto market rout, in a pattern Axios calls AI's growing 'cry wolf' problem.",
-   "New PNAS research found Russian influence operations work by changing what people talk about, not what they believe."
+   "OpenAI's chief scientist said AI needs a 'stopping point,' citing fear of an AI arms race.",
+   "Commentary said AI firms effectively paused cryptography research amid the ongoing encryption scare, which exposed a lasting communication problem."
   ],
-  "geo": [
-   "Axios reported the NSA secretly worked to slow AI development amid private talks with the Trump administration since summer."
+  "mil": [
+   "War on the Rocks examined the Navy's shift toward unmanned, GPS-denied underwater platforms."
+  ],
+  "peace": [
+   "SIPRI hosted a roundtable on quantum technologies in nuclear arms control verification."
   ],
   "gov": [
-   "New PNAS research found Russian propaganda doesn't need to persuade to be effective."
+   "Scientists were divided over the DOE's 'Genesis Mission,' citing rushed timelines and funding impacts."
   ]
  }
 }
