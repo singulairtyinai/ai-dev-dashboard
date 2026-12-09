@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:18:07+00:00",
+ "updated": "2026-12-09T02:18:27+00:00",
  "items": [
   {
    "title": "Service Academy Spirit Teams Battle Before Army-Navy Game",
@@ -357,6 +357,66 @@
    "countries": []
   },
   {
+   "title": "Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning",
+   "url": "https://arxiv.org/abs/2612.12340v1",
+   "published": "2026-12-08T02:27:24+00:00",
+   "preview": "Linear layers account for much of the parameter count and memory traffic in large language models (LLMs). Pruning and activation sparsity methods reduce these costs, but channel-level masks can disrupt dominant singular…",
+   "id": "5bc2cb22626d",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+   "url": "https://arxiv.org/abs/2612.12306v1",
+   "published": "2026-12-08T01:37:52+00:00",
+   "preview": "Explicit reasoning improves performance on complex tasks by allocating additional computation before answering. Whether these gains extend to multimodal knowledge conflict remains unclear, because visual evidence,…",
+   "id": "67c75b9a42d9",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
+   "url": "https://arxiv.org/abs/2612.12290v1",
+   "published": "2026-12-08T01:25:04+00:00",
+   "preview": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and…",
+   "id": "9452b7629a6a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model Optimization",
+   "url": "https://arxiv.org/abs/2612.12287v1",
+   "published": "2026-12-08T01:23:34+00:00",
+   "preview": "Large language models are increasingly adapted to serve as tutor models that provide guidance to students. Existing tutor model training methods often optimize a single pedagogical objective or provide optimization…",
+   "id": "de21659a736e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "From Hating Owls to Hating People: Preference Labels Pass On a Judge's Persona but Not Its Target",
+   "url": "https://arxiv.org/abs/2612.12235v1",
+   "published": "2026-12-08T00:15:46+00:00",
+   "preview": "Preference labels are the narrowest form of supervision: the judge writes nothing, only choosing between two student answers. Yet when a likelihood-based judge sharing the student's base model labels pairs, narrowing…",
+   "id": "10215dc6e7eb",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "Coding Agents (Don't) Adhere to Process Requirements",
+   "url": "https://arxiv.org/abs/2612.12229v1",
+   "published": "2026-12-08T00:07:03+00:00",
+   "preview": "Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish…",
+   "id": "4e19aaf93526",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
    "title": "Post-quantum SSH on the Hub",
    "url": "https://huggingface.co/blog/ssh-post-quantum",
    "published": "2026-12-08T00:00:00+00:00",
@@ -387,6 +447,16 @@
    "countries": []
   },
   {
+   "title": "DepMem: Reusable Dependency Memory for Syntax-Conditioned Lexical Reconstruction",
+   "url": "https://arxiv.org/abs/2612.12212v1",
+   "published": "2026-12-07T23:35:22+00:00",
+   "preview": "Explicit graph memory turns recurring dependency relationships into a reusable resource for lexical prediction. We introduce DepMem, a persistent directed graph over training-corpus lemma--part-of-speech types, and…",
+   "id": "5cdaf751b82a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
    "title": "Pearl Harbor 85th Commemorations Include Plans to Identify 86 Unknowns",
    "url": "https://www.war.gov/News/News-Stories/Article/Article/4670460/pearl-harbor-85th-commemorations-include-plans-to-identify-86-unknowns/",
    "published": "2026-12-07T23:33:00+00:00",
@@ -399,6 +469,36 @@
    ]
   },
   {
+   "title": "Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph",
+   "url": "https://arxiv.org/abs/2612.12206v1",
+   "published": "2026-12-07T23:27:05+00:00",
+   "preview": "Finite-corpus language modeling offers an opportunity to make local generation constraints explicit rather than learn them entirely through model parameters. We integrate Token-Merged Graphs (TMGs), deterministic…",
+   "id": "84fe0454d59e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
+   "url": "https://arxiv.org/abs/2612.12195v1",
+   "published": "2026-12-07T23:11:20+00:00",
+   "preview": "Vision-language models show crosslingual disparities on visual question answering (VQA) tasks, even when the model is allowed to reason in a high-resource language like English. We find that these disparities are…",
+   "id": "a9259f7d07bf",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+   "url": "https://arxiv.org/abs/2612.12193v1",
+   "published": "2026-12-07T23:09:45+00:00",
+   "preview": "How do discourse boundaries influence which information language models retrieve from context? We study punctuation and chat-template delimiters using controlled random-token sequences and natural-language prompts.…",
+   "id": "4259f1547942",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
    "title": "Scientists Mixed on ‘New and Different’ Genesis Mission",
    "url": "https://www.aip.org/fyi/scientists-mixed-on-new-and-different-genesis-mission",
    "published": "2026-12-07T22:45:18+00:00",
@@ -406,6 +506,26 @@
    "id": "0ab03f078ccc",
    "source": "fyi-this-week-aip",
    "fetched": "2026-12-08T00:18:14+00:00",
+   "countries": []
+  },
+  {
+   "title": "Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions",
+   "url": "https://arxiv.org/abs/2612.12166v1",
+   "published": "2026-12-07T22:33:18+00:00",
+   "preview": "Descriptive speech quality assessment (SQA) bridges numerical ratings with natural-language reasoning but is severely constrained by the cost of human annotation. To overcome this scalability limit, we introduce an…",
+   "id": "d5810b213062",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.12163v1",
+   "published": "2026-12-07T22:29:49+00:00",
+   "preview": "Computer-use agents (CUAs) often execute one GUI operation per model call, repeatedly processing a new screenshot and a growing interaction history. However, a single observation can suffice to plan several consecutive…",
+   "id": "b3cb354f0453",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
    "countries": []
   },
   {
@@ -426,6 +546,36 @@
    "id": "a472c2a4d613",
    "source": "interconnects-nathan-lambert",
    "fetched": "2026-12-07T22:17:57+00:00",
+   "countries": []
+  },
+  {
+   "title": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
+   "url": "https://arxiv.org/abs/2612.12138v1",
+   "published": "2026-12-07T22:00:23+00:00",
+   "preview": "Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first…",
+   "id": "b87b404aa770",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+   "url": "https://arxiv.org/abs/2612.12131v1",
+   "published": "2026-12-07T21:49:13+00:00",
+   "preview": "Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone…",
+   "id": "4f3dc97bf94d",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
+   "countries": []
+  },
+  {
+   "title": "How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model",
+   "url": "https://arxiv.org/abs/2612.12130v1",
+   "published": "2026-12-07T21:48:05+00:00",
+   "preview": "MedGemma 2 is a medically post-trained version of Gemma 4 with an unchanged architecture. Its developer reports an 8.3-point MedQA gain over Gemma 4, and its model card names MedQA, MedMCQA and PubMedQA among its…",
+   "id": "76ef04ea73ce",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-09T02:18:27+00:00",
    "countries": []
   },
   {
@@ -1583,96 +1733,6 @@
    "countries": []
   },
   {
-   "title": "Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment",
-   "url": "https://arxiv.org/abs/2612.10286v1",
-   "published": "2026-12-07T04:00:09+00:00",
-   "preview": "Current LLM-as-a-judge systems often output a single safety verdict, which obscures separate decisions regarding policy applicability, violations, severity, and behavior. We study the effect of explicit modeling and…",
-   "id": "9c6aa9488f2e",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask",
-   "url": "https://arxiv.org/abs/2612.10285v1",
-   "published": "2026-12-07T03:59:21+00:00",
-   "preview": "Agents acting on underspecified tasks must first gather the information they lack. Current agents often fail to gather information adequately, which we hypothesize can be attributed to agents lacking a model of how…",
-   "id": "f35b269fed69",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "Towards Multidimensional Span-Level Summarization Evaluation",
-   "url": "https://arxiv.org/abs/2612.10210v1",
-   "published": "2026-12-07T02:24:05+00:00",
-   "preview": "Automatic summarization metrics typically return a single holistic score, which reveals little about where errors occur, what type they are, and how severe they are. We introduce AutoSumMQM, an LLM-based metric that…",
-   "id": "161f8e9d75e8",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
-   "url": "https://arxiv.org/abs/2612.10204v1",
-   "published": "2026-12-07T02:20:41+00:00",
-   "preview": "When constructing a training corpus, it is crucial to know in advance how many occurrences are needed for specific knowledge, such as model self-identity or developer metadata. We study this question for three atomic…",
-   "id": "2d0fb5bff61c",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning",
-   "url": "https://arxiv.org/abs/2612.10184v1",
-   "published": "2026-12-07T01:53:42+00:00",
-   "preview": "Large language models (LLMs) have advanced rapidly but still exhibit outdated knowledge, unreliable reasoning, and limited real-world interaction. Tool learning addresses these gaps by enabling models to call external…",
-   "id": "f853809825ec",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "Prefill Does Not Need the Full FFN",
-   "url": "https://arxiv.org/abs/2612.10178v1",
-   "published": "2026-12-07T01:45:06+00:00",
-   "preview": "Recent studies have shown that computation during prefill can be reduced, with several approaches focusing on skipping entire Transformer layers. In this work, we investigate prefill computation at a finer granularity…",
-   "id": "ea08370bc59f",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
-   "url": "https://arxiv.org/abs/2612.10167v1",
-   "published": "2026-12-07T01:29:06+00:00",
-   "preview": "Verifiers supply rewards, select answers, and filter the data used to train new models. Scaling reliable verification is a bottleneck for LLMs, yet practical verifiers make systematic errors. When a verifier is biased,…",
-   "id": "89e1e7c59555",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition",
-   "url": "https://arxiv.org/abs/2612.10157v1",
-   "published": "2026-12-07T01:08:11+00:00",
-   "preview": "When a speech-to-text (STT) model transcribes an air-traffic-control (ATC) clearance, the safety question for one transmission is: \"for this message, over the noise the very-high-frequency (VHF) radio channel will add,…",
-   "id": "da007c0095cf",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
-   "title": "Do Language Models Run Thought Experiments in Their Workspace?",
-   "url": "https://arxiv.org/abs/2612.10152v1",
-   "published": "2026-12-07T00:51:57+00:00",
-   "preview": "Einstein's path to relativity began with thought experiments. Our question is whether a language model silently performs thought experiments within the workspace revealed by the Jacobian lens. ``Silently'' means the…",
-   "id": "6704572ddd7c",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T06:17:39+00:00",
-   "countries": []
-  },
-  {
    "title": "Harness Adapters for All, Now!",
    "url": "https://huggingface.co/blog/harness-adapters-for-all",
    "published": "2026-12-07T00:00:00+00:00",
@@ -1889,26 +1949,6 @@
    ]
   },
   {
-   "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
-   "url": "https://arxiv.org/abs/2612.09233v1",
-   "published": "2026-12-05T23:12:39+00:00",
-   "preview": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent…",
-   "id": "ba1c5deb178b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T04:18:16+00:00",
-   "countries": []
-  },
-  {
-   "title": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
-   "url": "https://arxiv.org/abs/2612.09226v1",
-   "published": "2026-12-05T22:48:34+00:00",
-   "preview": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training,…",
-   "id": "50783f7bae4b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T04:18:16+00:00",
-   "countries": []
-  },
-  {
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
    "published": "2026-12-05T22:46:47+00:00",
@@ -1919,26 +1959,6 @@
    "countries": []
   },
   {
-   "title": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.09209v1",
-   "published": "2026-12-05T22:04:01+00:00",
-   "preview": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find…",
-   "id": "6cec7b7b6a69",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T04:18:16+00:00",
-   "countries": []
-  },
-  {
-   "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-   "url": "https://arxiv.org/abs/2612.09200v1",
-   "published": "2026-12-05T21:51:16+00:00",
-   "preview": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal…",
-   "id": "463f1cd7cff7",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T04:18:16+00:00",
-   "countries": []
-  },
-  {
    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "published": "2026-12-05T19:49:32+00:00",
@@ -1946,28 +1966,6 @@
    "id": "aa094c677227",
    "source": "the-verge-ai",
    "fetched": "2026-12-05T20:18:24+00:00",
-   "countries": []
-  },
-  {
-   "title": "Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium",
-   "url": "https://arxiv.org/abs/2612.09105v1",
-   "published": "2026-12-05T18:30:40+00:00",
-   "preview": "Bronze inscriptions are a major written source for early China, and dating them from the form of their script is a specialist skill. We ask whether glyph images date a vessel beyond what its characters already say, and…",
-   "id": "30431d06f7e1",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T04:18:16+00:00",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "title": "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models",
-   "url": "https://arxiv.org/abs/2612.09098v1",
-   "published": "2026-12-05T18:21:26+00:00",
-   "preview": "Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of text, and we discover that this property holds for…",
-   "id": "661a6fb449b2",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T04:18:16+00:00",
    "countries": []
   },
   {
