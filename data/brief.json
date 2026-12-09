@@ -1,47 +1,72 @@
 {
- "generated_at": "2026-12-08T06:00:00+00:00",
+ "generated_at": "2026-12-09T06:10:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "OpenAI's chief scientist warned AI needs a 'stopping point' to avoid an arms race, as commentary said AI firms have effectively paused cryptography research amid the ongoing encryption scare and SIPRI hosted a roundtable on quantum verification for nuclear arms control.",
+ "headline": "Microsoft's Brad Smith said humanity has 'lost control' of AI, as Anthropic moved to block Claude from cryptography-breaking research, the NSA said it's working with AI labs against foreign threats, and a congressional probe into Nvidia's China dealings deepened with a new DOJ chip-smuggling case.",
  "points": [
   {
-   "text": "OpenAI's chief scientist Jakub Pachocki said 'we must establish a stopping point,' naming an AI arms race as the scenario he is most concerned about.",
+   "text": "Microsoft President Brad Smith said 'humanity has lost control, collectively, over the AI we have created,' and called for a swift response.",
    "cats": ["risk"],
-   "item_ids": ["c3e2f9fc7676"]
+   "item_ids": ["4904b6c2b0b1"]
   },
   {
-   "text": "Commentary described the response to the AI cryptography scare as effectively pausing AI research into cryptography, continuing a pattern of cryptic announcements urging system upgrades; MIT Technology Review said the scare exposed a lasting communication problem.",
+   "text": "Anthropic updated its usage policy to block Claude from developing new or improved ways to break cryptography, citing recent AI-driven cryptography discoveries.",
    "cats": ["risk"],
-   "item_ids": ["a1ff9f13b48d", "7c6e87c8ffeb"]
+   "item_ids": ["e94cbfe69674"]
   },
   {
-   "text": "SIPRI hosted an expert roundtable on quantum technologies in nuclear arms control verification.",
-   "cats": ["peace"],
-   "item_ids": ["496535a71649"]
+   "text": "The NSA said it is collaborating with AI labs to defend against foreign intelligence threats that are actively targeting AI models, research, and personnel.",
+   "cats": ["geo", "risk"],
+   "item_ids": ["2277b9615eb0"]
   },
   {
-   "text": "War on the Rocks examined the US Navy's rebalancing between crewed and unmanned underwater platforms, as startups build autonomous vehicles that must operate without GPS or reliable communications.",
+   "text": "A congressional investigation reportedly solved a long-standing mystery about a multibillion-dollar Nvidia-China deal while raising new questions, as the DOJ said a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia AI chips to China.",
+   "cats": ["geo", "hw"],
+   "item_ids": ["828853223245", "a2c35f269a2e"]
+  },
+  {
+   "text": "House appropriators proposed a stopgap funding bill with a $2 billion boost for DoD cyber and AI programs, ahead of a Dec. 11 deadline to avert a funding lapse.",
+   "cats": ["mil", "gov"],
+   "item_ids": ["c13e6caac53a"]
+  },
+  {
+   "text": "The Army tested an AI targeting system meant to down drones during exercises in CENTCOM, after concluding it needs a way to automate 'drone defeat.'",
    "cats": ["mil"],
-   "item_ids": ["9a6295455974"]
+   "item_ids": ["2da658f736a4"]
   },
   {
-   "text": "Scientists were divided on the Department of Energy's 'Genesis Mission,' with some praising its industry collaboration and others criticizing rapid research timelines and its impact on other DOE funding.",
-   "cats": ["gov"],
-   "item_ids": ["0ab03f078ccc"]
+   "text": "California lawmakers introduced bills AB 1 and SB 27, including a 'Keeping Human Control of AI Act' aimed at slowing AI development, drawing commentary analysis.",
+   "cats": ["gov", "risk"],
+   "item_ids": ["3353c6f1f53c", "3f348fcc0422"]
+  },
+  {
+   "text": "SIPRI and the EU Non-Proliferation and Disarmament Consortium hosted an online course on weapons of mass destruction non-proliferation and disarmament.",
+   "cats": ["peace"],
+   "item_ids": ["cdbf621534f0"]
   }
  ],
  "categories": {
   "risk": [
-   "OpenAI's chief scientist said AI needs a 'stopping point,' citing fear of an AI arms race.",
-   "Commentary said AI firms effectively paused cryptography research amid the ongoing encryption scare, which exposed a lasting communication problem."
+   "Microsoft's Brad Smith said humanity has 'lost control' of AI and called for a swift response.",
+   "Anthropic updated its usage policy to block Claude from cybersecurity research that could crack encryption.",
+   "California's AB 1 and SB 27, including a 'Keeping Human Control of AI Act,' drew analysis as a possible brake on AI development."
+  ],
+  "geo": [
+   "The NSA said it's collaborating with AI labs against foreign intelligence threats targeting models, research, and people.",
+   "A congressional probe into a Nvidia-China deal deepened as DOJ linked a Chinese executive to alleged chip smuggling via Megaspeed."
+  ],
+  "hw": [
+   "A congressional probe into a multibillion-dollar Nvidia-China deal raised new questions, as DOJ linked Megaspeed to alleged chip smuggling."
   ],
   "mil": [
-   "War on the Rocks examined the Navy's shift toward unmanned, GPS-denied underwater platforms."
-  ],
-  "peace": [
-   "SIPRI hosted a roundtable on quantum technologies in nuclear arms control verification."
+   "House appropriators proposed a stopgap bill with a $2B boost for DoD cyber and AI ahead of a Dec. 11 funding deadline.",
+   "The Army tested an AI targeting system to down drones during CENTCOM exercises."
   ],
   "gov": [
-   "Scientists were divided over the DOE's 'Genesis Mission,' citing rushed timelines and funding impacts."
+   "House appropriators proposed a $2B DoD cyber/AI boost in a stopgap funding bill.",
+   "California introduced AB 1 and SB 27, including a bill to keep humans in control of AI."
+  ],
+  "peace": [
+   "SIPRI and the EU Non-Proliferation and Disarmament Consortium hosted a course on WMD non-proliferation and disarmament."
   ]
  }
 }
