@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:18:07+00:00",
+ "updated": "2026-12-10T02:17:44+00:00",
  "items": [
   {
    "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
@@ -434,6 +434,56 @@
    ]
   },
   {
+   "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+   "url": "https://arxiv.org/abs/2612.14271v1",
+   "published": "2026-12-09T03:56:44+00:00",
+   "preview": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free…",
+   "id": "25b481791785",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
+  },
+  {
+   "title": "Variance-Aware Sequence Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.14253v1",
+   "published": "2026-12-09T03:40:59+00:00",
+   "preview": "Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and…",
+   "id": "ea4bf39fd95a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
+  },
+  {
+   "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.14246v1",
+   "published": "2026-12-09T03:25:25+00:00",
+   "preview": "Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on…",
+   "id": "3071c8c8b3f1",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
+  },
+  {
+   "title": "How Many Failures Make a Problem Hard? Sampling-Aware Filter-by-Failure Benchmark Construction",
+   "url": "https://arxiv.org/abs/2612.14233v1",
+   "published": "2026-12-09T03:17:03+00:00",
+   "preview": "A common way to build a hard benchmark is to keep only problems a reference model fails. When the model samples its answers, one failure is weak evidence: on four open-weight models and up to 2,400 integer-key math…",
+   "id": "4359191fda88",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
+  },
+  {
+   "title": "From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models",
+   "url": "https://arxiv.org/abs/2612.14222v1",
+   "published": "2026-12-09T03:04:13+00:00",
+   "preview": "Masked Diffusion Language Models (MDLMs) generate text by unmasking several tokens per step, so their output quality depends on the unmasking scheduler, which decides which positions to reveal at each step. Schedulers…",
+   "id": "2c46359a301a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
+  },
+  {
    "title": "Analyzing SB 27: Keeping Human Control of AI Act",
    "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
    "published": "2026-12-09T02:37:53+00:00",
@@ -441,6 +491,26 @@
    "id": "3353c6f1f53c",
    "source": "ai-futures-project",
    "fetched": "2026-12-09T04:17:54+00:00",
+   "countries": []
+  },
+  {
+   "title": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+   "url": "https://arxiv.org/abs/2612.14144v1",
+   "published": "2026-12-09T01:14:27+00:00",
+   "preview": "Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder…",
+   "id": "13eee463de2d",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
+  },
+  {
+   "title": "Preserving Task Principles in Recursive Self-Play",
+   "url": "https://arxiv.org/abs/2612.14114v1",
+   "published": "2026-12-09T00:15:44+00:00",
+   "preview": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without…",
+   "id": "e0a51cdd70c8",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
    "countries": []
   },
   {
@@ -474,6 +544,16 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "title": "Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter",
+   "url": "https://arxiv.org/abs/2612.14092v1",
+   "published": "2026-12-08T23:34:42+00:00",
+   "preview": "Expert committees are the bottleneck of early-stage venture screening, and a large language model (LLM) can relieve them as a first-pass filter only if it judges pitches as the committee does. Nobody can tell it how.…",
+   "id": "23c0add870fb",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-10T02:17:44+00:00",
+   "countries": []
   },
   {
    "title": "RTFB: California Bills AB 1 and SB 27",
@@ -1925,26 +2005,6 @@
    "countries": []
   },
   {
-   "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
-   "url": "https://arxiv.org/abs/2612.12131v1",
-   "published": "2026-12-07T21:49:13+00:00",
-   "preview": "Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone…",
-   "id": "4f3dc97bf94d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-09T02:18:27+00:00",
-   "countries": []
-  },
-  {
-   "title": "How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model",
-   "url": "https://arxiv.org/abs/2612.12130v1",
-   "published": "2026-12-07T21:48:05+00:00",
-   "preview": "MedGemma 2 is a medically post-trained version of Gemma 4 with an unchanged architecture. Its developer reports an 8.3-point MedQA gain over Gemma 4, and its model card names MedQA, MedMCQA and PubMedQA among its…",
-   "id": "76ef04ea73ce",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-09T02:18:27+00:00",
-   "countries": []
-  },
-  {
    "title": "The Two Zelenskys, Part II",
    "url": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
    "published": "2026-12-07T19:50:43+00:00",
@@ -1963,26 +2023,6 @@
    "preview": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both…",
    "id": "de8b034178e4",
    "source": "arxiv-cs-cr",
-   "fetched": "2026-12-08T10:17:58+00:00",
-   "countries": []
-  },
-  {
-   "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
-   "url": "https://arxiv.org/abs/2612.11641v1",
-   "published": "2026-12-07T18:32:17+00:00",
-   "preview": "A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In prompts that list…",
-   "id": "aad8a955e83d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T10:17:58+00:00",
-   "countries": []
-  },
-  {
-   "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
-   "url": "https://arxiv.org/abs/2612.11636v1",
-   "published": "2026-12-07T18:30:18+00:00",
-   "preview": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate…",
-   "id": "b977ffe8a095",
-   "source": "arxiv-cs-cl",
    "fetched": "2026-12-08T10:17:58+00:00",
    "countries": []
   },
@@ -2019,26 +2059,6 @@
    "countries": []
   },
   {
-   "title": "What Learned KV-Cache Compensation Actually Repairs",
-   "url": "https://arxiv.org/abs/2612.11620v1",
-   "published": "2026-12-07T18:22:13+00:00",
-   "preview": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value.…",
-   "id": "1fe3e325eb1a",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T10:17:58+00:00",
-   "countries": []
-  },
-  {
-   "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
-   "url": "https://arxiv.org/abs/2612.11614v1",
-   "published": "2026-12-07T18:18:53+00:00",
-   "preview": "Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading. We introduce WebArena-Drift, a controlled diagnostic benchmark…",
-   "id": "58509a2a927c",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T10:17:58+00:00",
-   "countries": []
-  },
-  {
    "title": "Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256",
    "url": "https://arxiv.org/abs/2612.11613v1",
    "published": "2026-12-07T18:18:45+00:00",
@@ -2055,16 +2075,6 @@
    "preview": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from…",
    "id": "351f295d0141",
    "source": "arxiv-cs-cr",
-   "fetched": "2026-12-08T10:17:58+00:00",
-   "countries": []
-  },
-  {
-   "title": "The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read?",
-   "url": "https://arxiv.org/abs/2612.11601v1",
-   "published": "2026-12-07T18:06:21+00:00",
-   "preview": "Early literacy depends on children reading text they can sound out using what they have been taught. Text like this is called decodable. It is abundant in English but scarce in Kiswahili and many other languages used in…",
-   "id": "87fcd5bfdaf1",
-   "source": "arxiv-cs-cl",
    "fetched": "2026-12-08T10:17:58+00:00",
    "countries": []
   },
@@ -2099,16 +2109,6 @@
    "countries": [
     "United Kingdom"
    ]
-  },
-  {
-   "title": "Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?",
-   "url": "https://arxiv.org/abs/2612.11521v1",
-   "published": "2026-12-07T17:17:57+00:00",
-   "preview": "Most scientific discoveries begin with abduction -- identifying an anomaly and then formulating a hypothesis to explain it. Humans observe such anomalies most naturally through vision, as when the positron was…",
-   "id": "55b1001c5731",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-08T08:17:31+00:00",
-   "countries": []
   },
   {
    "title": "SIPRI hosts expert roundtable on quantum technologies",
@@ -16066,16 +16066,6 @@
    "preview": "Reflections on AI's writing ability and how AI models get more capable.",
    "id": "ec0d34d30f20",
    "source": "interconnects-nathan-lambert",
-   "fetched": "2026-09-26T13:31:18+00:00",
-   "countries": []
-  },
-  {
-   "title": "The lasers are coming, but don’t forget training",
-   "url": "https://www.defenseone.com/technology/2026/08/lasers-are-coming-dont-forget-training/415357/",
-   "published": "2026-08-12T01:12:47+00:00",
-   "preview": "Army space and missile defense leaders call for more emerging tech—and training—as new systems are developed.",
-   "id": "76bc47726ad3",
-   "source": "defense-one-technology",
    "fetched": "2026-09-26T13:31:18+00:00",
    "countries": []
   },
