@@ -1,72 +1,54 @@
 {
- "generated_at": "2026-12-09T06:10:00+00:00",
+ "generated_at": "2026-12-10T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Microsoft's Brad Smith said humanity has 'lost control' of AI, as Anthropic moved to block Claude from cryptography-breaking research, the NSA said it's working with AI labs against foreign threats, and a congressional probe into Nvidia's China dealings deepened with a new DOJ chip-smuggling case.",
+ "headline": "Iran's hacking campaign against US water utilities reportedly used AI-coded malware, as Congress edges toward enabling AI-driven mass surveillance, NIST drafted a Superintelligence Risk Management Framework, and Nvidia's delayed 10-Q deepened the crisis since Huang's reinstatement.",
  "points": [
   {
-   "text": "Microsoft President Brad Smith said 'humanity has lost control, collectively, over the AI we have created,' and called for a swift response.",
-   "cats": ["risk"],
-   "item_ids": ["4904b6c2b0b1"]
-  },
-  {
-   "text": "Anthropic updated its usage policy to block Claude from developing new or improved ways to break cryptography, citing recent AI-driven cryptography discoveries.",
-   "cats": ["risk"],
-   "item_ids": ["e94cbfe69674"]
-  },
-  {
-   "text": "The NSA said it is collaborating with AI labs to defend against foreign intelligence threats that are actively targeting AI models, research, and personnel.",
+   "text": "Iran's hacking campaign against more than a hundred US water utilities used Turntag, unsophisticated but disruptive malware that is likely AI-coded, according to security firm Dragos.",
    "cats": ["geo", "risk"],
-   "item_ids": ["2277b9615eb0"]
+   "item_ids": ["7e8e166acad0"]
   },
   {
-   "text": "A congressional investigation reportedly solved a long-standing mystery about a multibillion-dollar Nvidia-China deal while raising new questions, as the DOJ said a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia AI chips to China.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["828853223245", "a2c35f269a2e"]
-  },
-  {
-   "text": "House appropriators proposed a stopgap funding bill with a $2 billion boost for DoD cyber and AI programs, ahead of a Dec. 11 deadline to avert a funding lapse.",
-   "cats": ["mil", "gov"],
-   "item_ids": ["c13e6caac53a"]
-  },
-  {
-   "text": "The Army tested an AI targeting system meant to down drones during exercises in CENTCOM, after concluding it needs a way to automate 'drone defeat.'",
-   "cats": ["mil"],
-   "item_ids": ["2da658f736a4"]
-  },
-  {
-   "text": "California lawmakers introduced bills AB 1 and SB 27, including a 'Keeping Human Control of AI Act' aimed at slowing AI development, drawing commentary analysis.",
+   "text": "Congress is reportedly on the verge of enabling AI-driven mass surveillance through what would otherwise be a routine reauthorization of existing data collection rules.",
    "cats": ["gov", "risk"],
-   "item_ids": ["3353c6f1f53c", "3f348fcc0422"]
+   "item_ids": ["519653b479b1"]
   },
   {
-   "text": "SIPRI and the EU Non-Proliferation and Disarmament Consortium hosted an online course on weapons of mass destruction non-proliferation and disarmament.",
-   "cats": ["peace"],
-   "item_ids": ["cdbf621534f0"]
+   "text": "NIST released a draft of its Superintelligence Risk Management Framework 2.0, the successor to its original AI Risk Management Framework, and is seeking public comment.",
+   "cats": ["gov", "risk"],
+   "item_ids": ["7ac7363a03b9"]
+  },
+  {
+   "text": "Nvidia's delayed 10-Q quarterly filing disclosed new details about government investigations into the company and the White House's role in reinstating Jensen Huang as CEO; Axios said a steady drumbeat of revelations in the 16 days since Huang's return has only deepened the crisis.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["20c4ceafbb1e", "1f21968723fc", "1b05ad1493a4"]
+  },
+  {
+   "text": "The Trump administration is recruiting cybersecurity engineers who can use AI to protect critical federal systems.",
+   "cats": ["gov"],
+   "item_ids": ["3aeb8ce9a352"]
+  },
+  {
+   "text": "Rep. Alexandria Ocasio-Cortez's Senate bid could give Silicon Valley's critics, who frame AI policy as a fight over economic inequality, a more powerful platform.",
+   "cats": ["gov"],
+   "item_ids": ["e07ed164508a"]
   }
  ],
  "categories": {
-  "risk": [
-   "Microsoft's Brad Smith said humanity has 'lost control' of AI and called for a swift response.",
-   "Anthropic updated its usage policy to block Claude from cybersecurity research that could crack encryption.",
-   "California's AB 1 and SB 27, including a 'Keeping Human Control of AI Act,' drew analysis as a possible brake on AI development."
-  ],
   "geo": [
-   "The NSA said it's collaborating with AI labs against foreign intelligence threats targeting models, research, and people.",
-   "A congressional probe into a Nvidia-China deal deepened as DOJ linked a Chinese executive to alleged chip smuggling via Megaspeed."
+   "Iran's hacking campaign against US water utilities used unsophisticated but disruptive, likely AI-coded malware, per Dragos.",
+   "Nvidia's delayed 10-Q disclosed new details on government probes and the White House's role in reinstating Huang."
   ],
-  "hw": [
-   "A congressional probe into a multibillion-dollar Nvidia-China deal raised new questions, as DOJ linked Megaspeed to alleged chip smuggling."
-  ],
-  "mil": [
-   "House appropriators proposed a stopgap bill with a $2B boost for DoD cyber and AI ahead of a Dec. 11 funding deadline.",
-   "The Army tested an AI targeting system to down drones during CENTCOM exercises."
+  "risk": [
+   "Iran's water-utility hacking campaign used likely AI-coded malware.",
+   "Congress is reportedly on the verge of enabling AI-driven mass surveillance via a data-collection reauthorization.",
+   "NIST released a draft Superintelligence Risk Management Framework 2.0 for public comment."
   ],
   "gov": [
-   "House appropriators proposed a $2B DoD cyber/AI boost in a stopgap funding bill.",
-   "California introduced AB 1 and SB 27, including a bill to keep humans in control of AI."
-  ],
-  "peace": [
-   "SIPRI and the EU Non-Proliferation and Disarmament Consortium hosted a course on WMD non-proliferation and disarmament."
+   "Congress is reportedly on the verge of enabling AI-driven mass surveillance via reauthorization of data-collection rules.",
+   "NIST released a draft Superintelligence Risk Management Framework 2.0 for public comment.",
+   "A drumbeat of revelations since Huang's reinstatement, including Nvidia's delayed filing, has deepened the crisis.",
+   "The Trump administration is recruiting AI-savvy cybersecurity engineers to protect federal systems."
   ]
  }
 }
