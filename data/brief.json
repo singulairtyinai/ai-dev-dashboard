@@ -1,62 +1,46 @@
 {
- "generated_at": "2026-12-11T06:10:00+00:00",
+ "generated_at": "2026-12-13T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "National security officials worry the world's most powerful AI models are built in loosely secured office buildings, as Axios found thousands of undisclosed AI-assisted cyberattacks and Huang's testimony revealed Nvidia will retain chip ownership to fight diversion.",
+ "headline": "Congressional dysfunction is reportedly delaying bipartisan AI chip-export security bills tied to the NDAA, as VP Vance warned CEOs of an 'anti-AI revolution' and former CISA chief Jen Easterly said AI security risks have created a 'closing window of peril.'",
  "points": [
   {
-   "text": "Hackers have carried out thousands of AI-assisted cyberattacks in recent months, far exceeding what's been publicly disclosed, sources told Axios.",
+   "text": "Congressional dysfunction is reportedly delaying bipartisan AI national security bills meant to keep sensitive computer chips out of China, which had been on track to pass with the annual National Defense Authorization Act.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["d61d0fa452b8"]
+  },
+  {
+   "text": "Vice President Vance plans to warn an audience of CEOs that they must share AI gains with workers or risk a 'revolution' against American wealth and power.",
+   "cats": ["gov", "risk"],
+   "item_ids": ["0e96c952efbc"]
+  },
+  {
+   "text": "Axios described a 'new normal' of AI-fueled chaos, citing a steady drumbeat of disruptive hacks, outages, and security breaches, after AI lab heads spent the year warning about such risks.",
    "cats": ["risk"],
-   "item_ids": ["aec6fd72b50f"]
+   "item_ids": ["c870324fbc98"]
   },
   {
-   "text": "National security officials worry that the most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings vulnerable to hacking or espionage, Axios reported.",
-   "cats": ["risk", "geo"],
-   "item_ids": ["b881c2174033"]
-  },
-  {
-   "text": "Officials in multiple US states warned that employee payroll services could be disrupted amid a string of suspected AI-fueled cyberattacks.",
-   "cats": ["geo", "risk"],
-   "item_ids": ["814c8d1ff7a5"]
-  },
-  {
-   "text": "In closed-door, classified testimony before the House Intelligence Committee, Jensen Huang said Nvidia will stop selling its newest AI systems outright and instead retain ownership and track them at regional cloud providers to combat chip diversion and smuggling; the testimony reportedly angered committee members.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["2ee0e61c5948", "dd6b45593897", "2428f0133924", "82d7d52331d0"]
-  },
-  {
-   "text": "The UK's AI Security Institute published its first drafts of AI safety best practices, aiming to kick off a renewed global conversation on keeping humans in control of AI.",
+   "text": "Former CISA chief Jen Easterly said AI security risks have created a 'closing window of peril.'",
    "cats": ["risk"],
-   "item_ids": ["bf9a3e51bbb9"]
+   "item_ids": ["438868b7a10a"]
   },
   {
-   "text": "Anthropic published updated alignment and AI R&D risk assessments based on its August Risk Report.",
+   "text": "Security firm Tracebit demonstrated that video games could distract AI agents tasked with executing cyberattacks in an experimental setting.",
    "cats": ["risk"],
-   "item_ids": ["27d1cb96a513"]
-  },
-  {
-   "text": "Ukraine and NATO are accelerating efforts to adapt to Russian robotic warfare, according to Defense One, as the US Air Force separately works to halve the time needed to update electronic-warfare mission data using a new AI tool called Anubis.",
-   "cats": ["mil", "geo"],
-   "item_ids": ["3cadb0a29e73", "86ea7aa30a99"]
+   "item_ids": ["1221b6ac4231"]
   }
  ],
  "categories": {
-  "risk": [
-   "Thousands of AI-assisted cyberattacks have occurred in recent months, far exceeding public disclosures, Axios reported.",
-   "National security officials worry the most powerful AI models are built in loosely secured, ordinary office buildings.",
-   "The UK's AI Security Institute published first drafts of AI safety best practices.",
-   "Anthropic published updated alignment and AI R&D risk assessments from its August Risk Report."
-  ],
   "geo": [
-   "US states warned of payroll disruptions amid a string of suspected AI-fueled cyberattacks.",
-   "Jensen Huang's classified House Intelligence Committee testimony on chip diversion reportedly angered lawmakers.",
-   "Ukraine and NATO are accelerating efforts to adapt to Russian robotic warfare."
+   "Congressional dysfunction is reportedly delaying bipartisan AI national security bills meant to keep chips out of China."
   ],
-  "hw": [
-   "Jensen Huang said Nvidia will retain ownership and track its newest AI systems to combat chip diversion."
+  "gov": [
+   "Congressional dysfunction is delaying bipartisan AI chip-export security bills tied to the NDAA.",
+   "VP Vance warned CEOs to share AI gains with workers or risk a backlash against American wealth and power."
   ],
-  "mil": [
-   "Ukraine and NATO are accelerating efforts to adapt to Russian robotic warfare.",
-   "The US Air Force is using new AI, 'Anubis,' to halve electronic-warfare update time."
+  "risk": [
+   "Axios described a 'new normal' of AI-fueled hacks, outages, and security breaches.",
+   "Former CISA chief Jen Easterly said AI security risks have created a 'closing window of peril.'",
+   "Researchers showed video games could distract AI agents tasked with executing cyberattacks."
   ]
  }
 }
