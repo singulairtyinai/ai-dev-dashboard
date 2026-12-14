@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-14T14:26:09+00:00",
+  "checked_at": "2026-12-14T16:17:57+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-14T14:26:10+00:00",
+  "checked_at": "2026-12-14T16:17:58+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-14T14:26:11+00:00",
+  "checked_at": "2026-12-14T16:17:59+00:00",
   "hash": "2cfc1127c332f42eb489530716d25d5466d0fea0",
   "known": [
    "A discussion on digital risk",
@@ -93,7 +93,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-14T14:26:11+00:00",
+  "checked_at": "2026-12-14T16:17:59+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -107,7 +107,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-14T14:26:14+00:00",
+  "checked_at": "2026-12-14T16:18:01+00:00",
   "hash": "633c7035773a652a6fbd867a42b59c5305758ff3",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -124,7 +124,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-14T14:26:12+00:00",
+  "checked_at": "2026-12-14T16:18:00+00:00",
   "hash": "5b2a807a415c35921e4d1a59c3369a835c6179d0",
   "known": [
    "Budget Uncertainty Casts Pall Over Pentagon's Munitions Plans",
@@ -156,8 +156,8 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-14T14:26:14+00:00",
-  "hash": "4b8c95b6eccc80639788bd1c4cc92a364250b36c",
+  "checked_at": "2026-12-14T16:18:01+00:00",
+  "hash": "c7a290d9672048a7290b9b5c26af4ccdd48c6a23",
   "known": [
    "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
    "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
@@ -167,6 +167,7 @@
    "Carnegie Mellon University",
    "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
    "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+   "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
    "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
    "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
@@ -180,6 +181,7 @@
    "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
    "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
    "Nanyang Technological University",
+   "Not Where You Think: Which Steps Matter to Robot Policies",
    "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
    "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
    "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
@@ -206,37 +208,21 @@
    "by AK and the research community",
    "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration"
   ],
-  "changed_at": "2026-12-14T14:17:47+00:00",
+  "changed_at": "2026-12-14T16:18:01+00:00",
   "added": [
    {
-    "text": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+    "text": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
-    "url": "https://huggingface.co/papers"
-   },
-   {
-    "text": "University of North Carolina at Charlotte",
-    "url": "https://huggingface.co/UNCC"
-   },
-   {
-    "text": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-    "url": "https://huggingface.co/papers"
-   },
-   {
-    "text": "Nanyang Technological University",
-    "url": "https://huggingface.co/NanyangTechnologicalUniversity"
-   },
-   {
-    "text": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+    "text": "Not Where You Think: Which Steps Matter to Robot Policies",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-14T14:26:18+00:00",
-  "hash": "a49b1cb493a452c98d243074e8f656be0ca3ad61",
+  "checked_at": "2026-12-14T16:18:03+00:00",
+  "hash": "30b50ace50f912eca77093b85ff22afaeb199c76",
   "known": [
    "AI and human rights for youth",
    "Artificial Intelligence and emerging technologies",
@@ -246,25 +232,29 @@
    "Green Digital Transformation We foster global collaboration to make AI more sustainable, inclusive, and resilient for everyone.",
    "Green digital transformation",
    "Internet Universality Indicators This tool helps countries assess their Internet landscape, guide evidence-based policies, and foster inclusive, future-ready digital governance.",
-   "News Jalisco strengthens its leadership in ethical AI in Latin America with a strategy based on UNESCO's participatory methodology 3 December 2026",
-   "News UNESCO joins UN Panel on equitable data governance for sustainable development 4 December 2026",
    "News UNESCO launches new Guidelines on integrating digital and AI issues into the Universal Periodic Review 10 December 2026",
    "News UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa 4 December 2026",
+   "News Who pays for the news that powers AI? UNESCO sets out a path towards fair compensation 14 December 2026",
    "Recommendation on the Ethics of Artificial Intelligence",
    "Recommendation on the Ethics of Neurotechnology",
+   "Story Google and UNESCO launch the Super Creators Toolkit at Internet Governance Forum (IGF) to empower content creators in the AI era 14 December 2026",
    "Sustainable AI and Climate Action at COP31",
    "UN Global Dialogue on AI Governance"
   ],
-  "changed_at": "2026-12-10T14:18:12+00:00",
+  "changed_at": "2026-12-14T16:18:03+00:00",
   "added": [
    {
-    "text": "News UNESCO launches new Guidelines on integrating digital and AI issues into the Universal Periodic Review 10 December 2026",
-    "url": "https://www.unesco.org/en/articles/unesco-launches-new-guidelines-integrating-digital-and-ai-issues-universal-periodic-review"
+    "text": "News Who pays for the news that powers AI? UNESCO sets out a path towards fair compensation 14 December 2026",
+    "url": "https://www.unesco.org/en/articles/who-pays-news-powers-ai-unesco-sets-out-path-towards-fair-compensation"
+   },
+   {
+    "text": "Story Google and UNESCO launch the Super Creators Toolkit at Internet Governance Forum (IGF) to empower content creators in the AI era 14 December 2026",
+    "url": "https://www.unesco.org/en/articles/google-and-unesco-launch-super-creators-toolkit-internet-governance-forum-igf-empower-content"
    }
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-14T14:26:19+00:00",
+  "checked_at": "2026-12-14T16:18:03+00:00",
   "hash": "d1d0ef56cbf1f5980efc2844274adb32498ed3af",
   "known": [
    "A/81/20 - Report of the Committee on the Peaceful Uses of Outer Space, Sixty-ninth session (10-18 June 2026)",
@@ -296,7 +286,7 @@
   ]
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-14T14:26:18+00:00",
+  "checked_at": "2026-12-14T16:18:03+00:00",
   "hash": "f1aba95176cc73c55ee8a6ab0e95d92a704df491",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
