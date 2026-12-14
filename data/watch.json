@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-14T16:17:57+00:00",
+  "checked_at": "2026-12-14T18:17:58+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-14T16:17:58+00:00",
+  "checked_at": "2026-12-14T18:18:00+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-14T16:17:59+00:00",
+  "checked_at": "2026-12-14T18:18:00+00:00",
   "hash": "2cfc1127c332f42eb489530716d25d5466d0fea0",
   "known": [
    "A discussion on digital risk",
@@ -93,7 +93,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-14T16:17:59+00:00",
+  "checked_at": "2026-12-14T18:18:00+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -107,7 +107,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-14T16:18:01+00:00",
+  "checked_at": "2026-12-14T18:18:03+00:00",
   "hash": "633c7035773a652a6fbd867a42b59c5305758ff3",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -124,7 +124,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-14T16:18:00+00:00",
+  "checked_at": "2026-12-14T18:18:01+00:00",
   "hash": "5b2a807a415c35921e4d1a59c3369a835c6179d0",
   "known": [
    "Budget Uncertainty Casts Pall Over Pentagon's Munitions Plans",
@@ -156,18 +156,22 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-14T16:18:01+00:00",
-  "hash": "c7a290d9672048a7290b9b5c26af4ccdd48c6a23",
+  "checked_at": "2026-12-14T18:18:04+00:00",
+  "hash": "602193719afc3844b342733e06749e981ebc926e",
   "known": [
    "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
    "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
    "Artificial Intelligence Institute - Barcelona Supercomputing Center",
    "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "Can AI Agents Repair Patient World Models?",
    "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
    "Carnegie Mellon University",
    "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+   "Config2Weights: Generating LLM Initializations from Architecture Configurations",
    "DecisionScore: Exploring Decision Models for Summarization Evaluation",
    "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+   "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+   "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
    "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
    "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
@@ -190,6 +194,7 @@
    "Renmin University of China",
    "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
    "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+   "Self-Awareness in Frontier Language Models",
    "Seoul National University",
    "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
    "Singapore Management University",
@@ -199,6 +204,8 @@
    "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
    "The University of Hong Kong",
    "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+   "University of Colorado Anschutz Medical Campus",
+   "University of Illinois at Urbana-Champaign",
    "University of North Carolina at Charlotte",
    "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
    "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
@@ -208,20 +215,36 @@
    "by AK and the research community",
    "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration"
   ],
-  "changed_at": "2026-12-14T16:18:01+00:00",
+  "changed_at": "2026-12-14T18:18:04+00:00",
   "added": [
    {
-    "text": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+    "text": "Self-Awareness in Frontier Language Models",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Not Where You Think: Which Steps Matter to Robot Policies",
+    "text": "University of Illinois at Urbana-Champaign",
+    "url": "https://huggingface.co/UIUC-CS"
+   },
+   {
+    "text": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Can AI Agents Repair Patient World Models?",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-14T16:18:03+00:00",
+  "checked_at": "2026-12-14T18:18:06+00:00",
   "hash": "30b50ace50f912eca77093b85ff22afaeb199c76",
   "known": [
    "AI and human rights for youth",
@@ -254,7 +277,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-14T16:18:03+00:00",
+  "checked_at": "2026-12-14T18:18:07+00:00",
   "hash": "d1d0ef56cbf1f5980efc2844274adb32498ed3af",
   "known": [
    "A/81/20 - Report of the Committee on the Peaceful Uses of Outer Space, Sixty-ninth session (10-18 June 2026)",
@@ -286,7 +309,7 @@
   ]
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-14T16:18:03+00:00",
+  "checked_at": "2026-12-14T18:18:06+00:00",
   "hash": "f1aba95176cc73c55ee8a6ab0e95d92a704df491",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
