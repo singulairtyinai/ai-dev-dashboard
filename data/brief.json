@@ -1,46 +1,50 @@
 {
- "generated_at": "2026-12-13T06:05:00+00:00",
+ "generated_at": "2026-12-14T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Congressional dysfunction is reportedly delaying bipartisan AI chip-export security bills tied to the NDAA, as VP Vance warned CEOs of an 'anti-AI revolution' and former CISA chief Jen Easterly said AI security risks have created a 'closing window of peril.'",
+ "headline": "Anthropic disclosed its internal Model 7 could pose new misalignment or automated-R&D risk, as progressives challenged the assumption that US security depends on winning an AI arms race and commentary raised the prospect of one company controlling superintelligence.",
  "points": [
   {
-   "text": "Congressional dysfunction is reportedly delaying bipartisan AI national security bills meant to keep sensitive computer chips out of China, which had been on track to pass with the annual National Defense Authorization Act.",
+   "text": "Anthropic disclosed that an internal model, called Model 7, could pose a new level of risk related to high-stakes misalignment or automated AI R&D, prompting an updated risk report.",
+   "cats": ["risk"],
+   "item_ids": ["96e31092a079"]
+  },
+  {
+   "text": "Progressives are reportedly challenging the bipartisan assumption that America's national security depends on winning an AI arms race, part of a broader push by the left to reshape the national security agenda.",
    "cats": ["geo", "gov"],
-   "item_ids": ["d61d0fa452b8"]
+   "item_ids": ["4c437c103611"]
   },
   {
-   "text": "Vice President Vance plans to warn an audience of CEOs that they must share AI gains with workers or risk a 'revolution' against American wealth and power.",
-   "cats": ["gov", "risk"],
-   "item_ids": ["0e96c952efbc"]
+   "text": "Commentary raised the possibility that the race to build superintelligence could end with a single company controlling humanity's most consequential technology, citing Anthropic's ascent.",
+   "cats": ["risk", "gov"],
+   "item_ids": ["837701a716e8"]
   },
   {
-   "text": "Axios described a 'new normal' of AI-fueled chaos, citing a steady drumbeat of disruptive hacks, outages, and security breaches, after AI lab heads spent the year warning about such risks.",
+   "text": "A newsletter argued that fixating on AI-nuclear catastrophe scenarios risks obscuring more immediate human dangers from AI.",
+   "cats": ["peace", "risk"],
+   "item_ids": ["49bcf62fea16"]
+  },
+  {
+   "text": "The UC Berkeley Human Rights Center published a report mapping the human rights risks of large language models, as lawyers, journalists, and teachers increasingly turn to them in daily work.",
    "cats": ["risk"],
-   "item_ids": ["c870324fbc98"]
-  },
-  {
-   "text": "Former CISA chief Jen Easterly said AI security risks have created a 'closing window of peril.'",
-   "cats": ["risk"],
-   "item_ids": ["438868b7a10a"]
-  },
-  {
-   "text": "Security firm Tracebit demonstrated that video games could distract AI agents tasked with executing cyberattacks in an experimental setting.",
-   "cats": ["risk"],
-   "item_ids": ["1221b6ac4231"]
+   "item_ids": ["f385af3771c0"]
   }
  ],
  "categories": {
+  "risk": [
+   "Anthropic disclosed its internal Model 7 could pose a new level of misalignment or automated-R&D risk.",
+   "Commentary raised the possibility that a single company could end up controlling superintelligence.",
+   "A newsletter warned that fixating on AI-nuclear catastrophe scenarios obscures more immediate human dangers.",
+   "UC Berkeley's Human Rights Center mapped the human rights risks of large language models."
+  ],
   "geo": [
-   "Congressional dysfunction is reportedly delaying bipartisan AI national security bills meant to keep chips out of China."
+   "Progressives are challenging the bipartisan assumption that US national security depends on winning an AI arms race."
   ],
   "gov": [
-   "Congressional dysfunction is delaying bipartisan AI chip-export security bills tied to the NDAA.",
-   "VP Vance warned CEOs to share AI gains with workers or risk a backlash against American wealth and power."
+   "The left is pushing to reshape America's national security agenda around AI.",
+   "Commentary raised the possibility that a single company could end up controlling superintelligence."
   ],
-  "risk": [
-   "Axios described a 'new normal' of AI-fueled hacks, outages, and security breaches.",
-   "Former CISA chief Jen Easterly said AI security risks have created a 'closing window of peril.'",
-   "Researchers showed video games could distract AI agents tasked with executing cyberattacks."
+  "peace": [
+   "A newsletter warned that fixating on AI-nuclear catastrophe scenarios obscures more immediate human dangers."
   ]
  }
 }
