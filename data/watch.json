@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-15T08:17:38+00:00",
+  "checked_at": "2026-12-15T10:17:47+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-15T08:17:39+00:00",
+  "checked_at": "2026-12-15T10:17:48+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-15T08:17:39+00:00",
+  "checked_at": "2026-12-15T10:17:49+00:00",
   "hash": "0b5bbdf9c54886bc2875b5b17dfc5fea698b0c42",
   "known": [
    "A discussion on digital risk",
@@ -93,7 +93,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-15T08:17:40+00:00",
+  "checked_at": "2026-12-15T10:17:49+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -107,7 +107,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-15T08:17:42+00:00",
+  "checked_at": "2026-12-15T10:17:50+00:00",
   "hash": "633c7035773a652a6fbd867a42b59c5305758ff3",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -124,7 +124,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-15T08:17:41+00:00",
+  "checked_at": "2026-12-15T10:17:49+00:00",
   "hash": "e3a76eaba1f97e6ac557f8f9f6ebb13e0bac0270",
   "known": [
    "Breaking Defense Roundtable Series",
@@ -161,10 +161,11 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-15T08:17:42+00:00",
-  "hash": "6ce2cc5269e654bfe77e5789db5ac675ba2022ad",
+  "checked_at": "2026-12-15T10:17:51+00:00",
+  "hash": "fa5458cde3bfb1b45931e95a64bc38fd2b3e2ac9",
   "known": [
    "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+   "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
    "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
    "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
    "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
@@ -172,6 +173,7 @@
    "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
    "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
    "Direct Text-Driven Humanoid Control as Motion Diffusion",
+   "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
    "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
    "EraseAnything: A Unified Video Eraser for Objects and Overlays",
    "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
@@ -187,8 +189,10 @@
    "PLAN Lab @University of Illinois Urbana-Champaign",
    "PhysHow: Grounding Procedural Knowledge into Physical Experience",
    "PreMortem: Predicting the Payoff of Agentic Code Changes",
+   "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
    "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
    "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+   "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
    "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
    "Self-Shot In-Context Learning for Robot-Use Agents",
    "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
@@ -197,36 +201,28 @@
    "Valen-Decision-1.5 Technical Report",
    "by AK and the research community"
   ],
-  "changed_at": "2026-12-15T08:17:42+00:00",
+  "changed_at": "2026-12-15T10:17:51+00:00",
   "added": [
    {
-    "text": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "text": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+    "text": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+    "text": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
-    "url": "https://huggingface.co/papers"
-   },
-   {
-    "text": "The Hong Kong Polytechnic University",
-    "url": "https://huggingface.co/PolyUHK"
-   },
-   {
-    "text": "Valen-Decision-1.5 Technical Report",
+    "text": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-15T08:17:46+00:00",
+  "checked_at": "2026-12-15T10:17:53+00:00",
   "hash": "8a481a3d9d6ded60ae2b88ba4a979c3231f8dd34",
   "known": [
    "AI and human rights for youth",
@@ -255,7 +251,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-15T08:17:47+00:00",
+  "checked_at": "2026-12-15T10:17:54+00:00",
   "hash": "d1d0ef56cbf1f5980efc2844274adb32498ed3af",
   "known": [
    "A/81/20 - Report of the Committee on the Peaceful Uses of Outer Space, Sixty-ninth session (10-18 June 2026)",
@@ -287,7 +283,7 @@
   ]
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-15T08:17:46+00:00",
+  "checked_at": "2026-12-15T10:17:53+00:00",
   "hash": "f1aba95176cc73c55ee8a6ab0e95d92a704df491",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
@@ -316,7 +312,7 @@
   ]
  },
  "lmarena": {
-  "checked_at": "2026-12-15T08:17:46+00:00",
+  "checked_at": "2026-12-15T10:17:52+00:00",
   "hash": "7721c75045a484c6ceb9983b26bb866fb4f3ed6b",
   "known": [
    "About Us Learn how we're shaping the future of AI.",
