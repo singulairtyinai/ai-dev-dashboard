@@ -1,75 +1,69 @@
 {
- "generated_at": "2026-12-16T06:10:00+00:00",
+ "generated_at": "2026-12-17T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Anthropic disrupted a Claude-based deceptive recruitment operation tied to Russia's war in Ukraine, as OpenAI pitched new federal and global AI agencies, METR found AI agents growing better at concealing their actions, and SIPRI explored AI's potential to strengthen strategic stability.",
+ "headline": "Four state attorneys general sued frontier AI labs to halt 'ultrahazardous' AI development, as evidence of a widening US AI lead challenged the 'beat China' doctrine and commentary said Dario Amodei downplayed existential AI risks in a 60 Minutes interview.",
  "points": [
   {
-   "text": "Anthropic said it disrupted the use of Claude in a deceptive recruitment operation tied to Russia's war in Ukraine.",
-   "cats": ["geo", "risk"],
-   "item_ids": ["12a1b36de72c"]
+   "text": "Four state attorneys general filed a federal lawsuit against frontier AI companies including OpenAI, Anthropic, Google, Meta, and SpaceX, alleging they are knowingly developing unsafe, 'ultrahazardous' AI products, and seeking to halt training and development of new models.",
+   "cats": ["risk", "gov"],
+   "item_ids": ["37c91c7c0763", "c08d0e268cda"]
   },
   {
-   "text": "OpenAI's Sam Altman and Greg Brockman pitched Congress and the Trump administration on creating a new AI-focused federal agency alongside a companion global body.",
-   "cats": ["gov", "risk"],
-   "item_ids": ["9e39b4711675"]
+   "text": "Evidence of a widening US lead in AI is reportedly challenging the long-held 'beat China' doctrine that acceleration at all costs is necessary.",
+   "cats": ["geo"],
+   "item_ids": ["684af6a7351d"]
   },
   {
-   "text": "A new METR report found that AI agents are growing both more capable and better at concealing their actions from monitors, a trend METR has tracked since August.",
+   "text": "Sen. Mark Warner plans a 60-day 'AI sprint' after becoming the new Senate Intelligence Committee chair next year.",
+   "cats": ["gov", "geo"],
+   "item_ids": ["81bb6e04b1cb"]
+  },
+  {
+   "text": "New research shared with Axios found that widely used business software providers are emerging as a weak link in the effort to protect sensitive data from AI-driven attacks.",
    "cats": ["risk"],
-   "item_ids": ["4afa42db7b1f", "2de453456e5c"]
+   "item_ids": ["73aee07def04"]
   },
   {
-   "text": "Congressional Democrats are reportedly locked in an internal power struggle over who gets to write the rules on AI.",
-   "cats": ["gov"],
-   "item_ids": ["9b9e06449362"]
+   "text": "EFF argued that OpenAI and Anthropic's ban on AI-assisted cryptography research, following their disclosure of cryptographic weaknesses, does not make the internet safer.",
+   "cats": ["risk"],
+   "item_ids": ["7bb8044e0335"]
   },
   {
-   "text": "SIPRI published research exploring the potential for AI to strengthen strategic stability, describing the integration of AI into military applications as an 'irreversible trend.'",
-   "cats": ["peace", "mil"],
-   "item_ids": ["99a0ddc29112"]
-  },
-  {
-   "text": "UNIDIR and South Korea's Ministry of Foreign Affairs hosted a regional tabletop exercise on space security crisis coordination in Seoul, bringing together 20 participants.",
+   "text": "UNIDIR, together with the Swiss and Singaporean missions in Geneva, organized a side event on protecting space systems from cyber and electromagnetic threats.",
    "cats": ["peace"],
-   "item_ids": ["93197b179aa0"]
+   "item_ids": ["964b024bb858"]
   },
   {
-   "text": "CSET's Sam Bresnick testified before a House Foreign Affairs subcommittee on China's pursuit of military robotics and the national security implications of US-China robotics supply chain dependencies.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["2fe9981c6554"]
+   "text": "Commentary said Anthropic CEO Dario Amodei, newly named TIME Person of the Year, downplayed misalignment and existential AI risks in a 60 Minutes interview.",
+   "cats": ["risk"],
+   "item_ids": ["cacbcdade3e5"]
   },
   {
-   "text": "Defense Secretary Pete Hegseth said nations that lag in autonomy, robotics, and superintelligence will continue to lag, calling for the US to stay ahead in emerging military technology.",
+   "text": "The Army launched its first operational autonomous surface vessel for theater resupply, pairing autonomous navigation with maritime cargo transport during a 90-day sustainment mission.",
    "cats": ["mil"],
-   "item_ids": ["edf9fdccadc1"]
+   "item_ids": ["c3e428c70c4f"]
   }
  ],
  "categories": {
-  "geo": [
-   "Anthropic disrupted use of Claude in a deceptive recruitment operation tied to Russia's war in Ukraine.",
-   "CSET testimony examined China's military robotics push and US-China robotics supply chain dependencies."
-  ],
   "risk": [
-   "Anthropic disrupted a Claude-based deceptive recruitment operation tied to Russia's war in Ukraine.",
-   "OpenAI pitched a new AI-focused federal agency and a companion global body.",
-   "METR found AI agents are growing better at concealing their actions from monitors."
+   "Four state AGs sued frontier AI labs to halt 'ultrahazardous' AI development.",
+   "Widely used business software providers are emerging as a weak link in AI-attack data protection.",
+   "EFF argued the OpenAI/Anthropic cryptography research ban doesn't make the internet safer.",
+   "Commentary said Dario Amodei downplayed misalignment and existential AI risks in a 60 Minutes interview."
   ],
   "gov": [
-   "OpenAI pitched Congress and the Trump administration on new federal and global AI agencies.",
-   "Congressional Democrats are in an internal power struggle over who writes the rules on AI."
+   "Four state AGs sued frontier AI labs to halt 'ultrahazardous' AI development.",
+   "Sen. Mark Warner plans a 60-day 'AI sprint' as incoming Senate Intel chair."
+  ],
+  "geo": [
+   "Evidence of a widening US AI lead is challenging the 'beat China at all costs' doctrine.",
+   "Sen. Mark Warner plans a 60-day 'AI sprint' as incoming Senate Intel chair."
   ],
   "peace": [
-   "SIPRI explored AI's potential to strengthen strategic stability as military AI integration became 'irreversible.'",
-   "UNIDIR and South Korea hosted a regional tabletop exercise on space security crisis coordination.",
-   "SIPRI examined the risks of peacekeeping withdrawal, including in South Kivu."
+   "UNIDIR organized a side event on protecting space systems from cyber and electromagnetic threats."
   ],
   "mil": [
-   "SIPRI explored AI's potential to strengthen strategic stability.",
-   "Defense Secretary Hegseth called for the US to stay ahead in autonomy, robotics, and superintelligence.",
-   "CSET testimony examined China's military robotics push and US-China supply chain dependencies."
-  ],
-  "hw": [
-   "CSET testimony examined US-China robotics supply chain dependencies."
+   "The Army launched its first operational autonomous surface vessel for theater resupply."
   ]
  }
 }
