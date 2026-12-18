@@ -1,69 +1,67 @@
 {
- "generated_at": "2026-12-17T06:05:00+00:00",
+ "generated_at": "2026-12-18T06:10:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Four state attorneys general sued frontier AI labs to halt 'ultrahazardous' AI development, as evidence of a widening US AI lead challenged the 'beat China' doctrine and commentary said Dario Amodei downplayed existential AI risks in a 60 Minutes interview.",
+ "headline": "Commerce Secretary Lutnick faced a contentious Senate hearing over Nvidia chip smuggling to China as AG Blanche distanced himself from an Alice Huang indictment claim, while Anthropic released AI-identified biological targets and OpenAI's model raised exposure fears.",
  "points": [
   {
-   "text": "Four state attorneys general filed a federal lawsuit against frontier AI companies including OpenAI, Anthropic, Google, Meta, and SpaceX, alleging they are knowingly developing unsafe, 'ultrahazardous' AI products, and seeking to halt training and development of new models.",
-   "cats": ["risk", "gov"],
-   "item_ids": ["37c91c7c0763", "c08d0e268cda"]
+   "text": "Commerce Secretary Howard Lutnick faced a contentious Senate hearing, with senators pressing him over allegations he delayed action to curb suspected Nvidia chip smuggling to China; Axios said Congress is now angrier at Lutnick than at Jensen Huang.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["0990c11b460b", "ccb575476894", "cdc41b42f54c"]
   },
   {
-   "text": "Evidence of a widening US lead in AI is reportedly challenging the long-held 'beat China' doctrine that acceleration at all costs is necessary.",
-   "cats": ["geo"],
-   "item_ids": ["684af6a7351d"]
+   "text": "Attorney General Todd Blanche distanced himself from Lutnick's Senate testimony regarding an indictment for Alice Huang, the suspected Chinese spy with whom Nvidia's CEO had an affair.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["378eae40228e"]
   },
   {
-   "text": "Sen. Mark Warner plans a 60-day 'AI sprint' after becoming the new Senate Intelligence Committee chair next year.",
-   "cats": ["gov", "geo"],
-   "item_ids": ["81bb6e04b1cb"]
-  },
-  {
-   "text": "New research shared with Axios found that widely used business software providers are emerging as a weak link in the effort to protect sensitive data from AI-driven attacks.",
+   "text": "Anthropic released an index of hundreds of AI-identified biological sequences and offered $100 million in funding for researchers to follow up, though Wired reported not everyone is comfortable with AI systems setting biology research priorities.",
    "cats": ["risk"],
-   "item_ids": ["73aee07def04"]
+   "item_ids": ["c3ecf16d0de9", "813c7fa8e92e"]
   },
   {
-   "text": "EFF argued that OpenAI and Anthropic's ban on AI-assisted cryptography research, following their disclosure of cryptographic weaknesses, does not make the internet safer.",
+   "text": "OpenAI's latest model has shown an apparent ability to reconstruct shredded documents, read lips, and deduce passcodes from hand movements, prompting warnings about a new 'age of exposure.'",
    "cats": ["risk"],
-   "item_ids": ["7bb8044e0335"]
+   "item_ids": ["6c89798fcb07", "314173d4f39d"]
   },
   {
-   "text": "UNIDIR, together with the Swiss and Singaporean missions in Geneva, organized a side event on protecting space systems from cyber and electromagnetic threats.",
+   "text": "Signal Foundation president Meredith Whittaker warned that AI could end private messaging within two years.",
+   "cats": ["risk"],
+   "item_ids": ["0fefa541990c"]
+  },
+  {
+   "text": "SIPRI published a report on information manipulation, interference, and warfare, drawing lessons from Georgia and Ukraine.",
    "cats": ["peace"],
-   "item_ids": ["964b024bb858"]
+   "item_ids": ["c81e0d390360"]
   },
   {
-   "text": "Commentary said Anthropic CEO Dario Amodei, newly named TIME Person of the Year, downplayed misalignment and existential AI risks in a 60 Minutes interview.",
-   "cats": ["risk"],
-   "item_ids": ["cacbcdade3e5"]
+   "text": "A poll found voters want the next US president to back an AI slowdown, with 38% saying they would consider crossing party lines over a candidate's AI policy.",
+   "cats": ["gov"],
+   "item_ids": ["3613cc98cdb0"]
   },
   {
-   "text": "The Army launched its first operational autonomous surface vessel for theater resupply, pairing autonomous navigation with maritime cargo transport during a 90-day sustainment mission.",
-   "cats": ["mil"],
-   "item_ids": ["c3e428c70c4f"]
+   "text": "A separate poll found 52% of Americans are 'seriously concerned' about AI and want regulation.",
+   "cats": ["gov", "risk"],
+   "item_ids": ["4a80931aed6a"]
   }
  ],
  "categories": {
-  "risk": [
-   "Four state AGs sued frontier AI labs to halt 'ultrahazardous' AI development.",
-   "Widely used business software providers are emerging as a weak link in AI-attack data protection.",
-   "EFF argued the OpenAI/Anthropic cryptography research ban doesn't make the internet safer.",
-   "Commentary said Dario Amodei downplayed misalignment and existential AI risks in a 60 Minutes interview."
+  "geo": [
+   "Lutnick faced a contentious Senate hearing over delayed action on Nvidia chip smuggling to China.",
+   "AG Blanche distanced himself from Lutnick's testimony on an Alice Huang indictment."
   ],
   "gov": [
-   "Four state AGs sued frontier AI labs to halt 'ultrahazardous' AI development.",
-   "Sen. Mark Warner plans a 60-day 'AI sprint' as incoming Senate Intel chair."
+   "Lutnick faced a contentious Senate hearing; Congress is reportedly now angrier at him than at Huang.",
+   "AG Blanche distanced himself from Lutnick's testimony on an Alice Huang indictment.",
+   "Polls found voters want the next president to back an AI slowdown, and most Americans want AI regulation."
   ],
-  "geo": [
-   "Evidence of a widening US AI lead is challenging the 'beat China at all costs' doctrine.",
-   "Sen. Mark Warner plans a 60-day 'AI sprint' as incoming Senate Intel chair."
+  "risk": [
+   "Anthropic released AI-identified biological targets with $100M in funding, raising dual-use concerns.",
+   "OpenAI's latest model can reportedly reconstruct shredded documents and read lips, raising exposure fears.",
+   "Signal's Meredith Whittaker warned AI could end private messaging within two years.",
+   "A poll found 52% of Americans are seriously concerned about AI and want regulation."
   ],
   "peace": [
-   "UNIDIR organized a side event on protecting space systems from cyber and electromagnetic threats."
-  ],
-  "mil": [
-   "The Army launched its first operational autonomous surface vessel for theater resupply."
+   "SIPRI published a report on information manipulation and warfare, drawing lessons from Georgia and Ukraine."
   ]
  }
 }
