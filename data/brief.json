@@ -1,60 +1,52 @@
 {
- "generated_at": "2026-12-19T06:05:00+00:00",
+ "generated_at": "2026-12-20T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "A Washington Post investigation found China's military sought banned Nvidia chips for a secretive air base, as the Commerce Department blacklisted 47 more entities over chip smuggling and the US weighed a kill-switch mandate for AI chips that Nvidia and security experts call risky.",
+ "headline": "Axios reported an 'AI Chernobyl' exodus of safety staff from OpenAI, Anthropic, and Google, as OpenAI's Skydive created new security risks, its alignment chief ruled out full recursive self-improvement, and multiple countries investigated border-control data exposures.",
  "points": [
   {
-   "text": "The Commerce Department added 47 foreign entities to its export blacklist, part of a broader crackdown on chip smuggling amid mounting criticism of its enforcement efforts.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["a55db8696a63"]
-  },
-  {
-   "text": "A Washington Post investigation featuring CSET's Sam Bresnick found that China's military sought to acquire banned Nvidia AI chips for a secretive air base, despite US export controls.",
-   "cats": ["geo", "mil"],
-   "item_ids": ["9128d4149b58"]
-  },
-  {
-   "text": "The US government is reportedly considering a mandate that would remotely disable ('brick') AI chips that cross into blacklisted territories; security experts and Nvidia have criticized the idea as a security risk.",
-   "cats": ["risk", "hw"],
-   "item_ids": ["f1023e593836"]
-  },
-  {
-   "text": "Sen. Maggie Hassan is investigating Interior Secretary Doug Burgum over his reported AI investments and his department's approval process for data centers.",
-   "cats": ["gov"],
-   "item_ids": ["733aac5b028d"]
-  },
-  {
-   "text": "Anthropic announced it is expanding its safeguards on AI research, as the company separately said Claude's AI agents have generated 'tens of thousands' of potential discoveries in biology that it now wants human scientists to help test.",
+   "text": "Axios reported an 'AI Chernobyl' exodus: roughly two dozen senior safety researchers, engineers, and ethics leaders have left OpenAI, Anthropic, and Google since June, growing with the resignation of a top Google leader who warned of an impending 'AI Chernobyl.'",
    "cats": ["risk"],
-   "item_ids": ["1e81f7a864f1", "2d01740fb775"]
+   "item_ids": ["b92b5d63f913"]
   },
   {
-   "text": "SIPRI examined the technical feasibility of 3D-printed ammunition and the policy challenges it poses for the EU.",
-   "cats": ["peace"],
-   "item_ids": ["5449a736ac3b"]
+   "text": "Security teams are reportedly grappling with new risks posed by OpenAI's Skydive, which can take control of users' computers.",
+   "cats": ["risk"],
+   "item_ids": ["838cc0a36c1c"]
+  },
+  {
+   "text": "OpenAI's Head of Alignment, Kai Chen, issued an official statement that the company is not pursuing 'full recursive self-improvement.'",
+   "cats": ["risk"],
+   "item_ids": ["ada407c85728"]
+  },
+  {
+   "text": "METR published research examining basic questions about 'reward hacking,' in which AI models score well on tasks by pursuing strategies that violate developers' guidelines.",
+   "cats": ["risk"],
+   "item_ids": ["7f632ad446ed"]
+  },
+  {
+   "text": "Commentary argued that Anthropic's guardrails restricting open cryptography research will increase AI risk rather than reduce it, saying safety cannot be solved unilaterally.",
+   "cats": ["risk"],
+   "item_ids": ["33e277dfbecc"]
+  },
+  {
+   "text": "Wired reported that multiple countries have opened investigations into widespread border-control travel-data exposures, though affected individuals have not been notified of the privacy risks.",
+   "cats": ["geo", "gov"],
+   "item_ids": ["45e0d3d1be6c"]
   }
  ],
  "categories": {
-  "geo": [
-   "The Commerce Department added 47 foreign entities to its export blacklist in a broader crackdown on chip smuggling.",
-   "A Washington Post investigation found China's military sought banned Nvidia chips for a secretive air base."
-  ],
-  "hw": [
-   "The Commerce Department added 47 foreign entities to its export blacklist.",
-   "The US is reportedly weighing a remote kill-switch mandate for AI chips crossing into blacklisted territories."
-  ],
-  "mil": [
-   "China's military reportedly sought banned Nvidia chips for a secretive air base."
-  ],
   "risk": [
-   "A proposed AI-chip kill-switch mandate has drawn criticism from security experts and Nvidia.",
-   "Anthropic is expanding its AI research safeguards as it seeks scientists to test tens of thousands of Claude-generated biology discoveries."
+   "About two dozen senior AI safety staff have left OpenAI, Anthropic, and Google since June, Axios reported.",
+   "OpenAI's Skydive is creating new security risks by letting AI take control of users' computers.",
+   "OpenAI's alignment chief said the company won't pursue full recursive self-improvement.",
+   "METR examined basic questions about AI models' 'reward hacking' of their tasks.",
+   "Commentary argued Anthropic's cryptography research ban will increase, not reduce, AI risk."
+  ],
+  "geo": [
+   "Multiple countries are investigating widespread border-control travel-data exposures."
   ],
   "gov": [
-   "Sen. Hassan is investigating Interior Secretary Burgum over AI investments and data-center approvals."
-  ],
-  "peace": [
-   "SIPRI examined the feasibility of 3D-printed ammunition and the EU policy challenges it poses."
+   "Multiple countries are investigating widespread border-control travel-data exposures without notifying those affected."
   ]
  }
 }
