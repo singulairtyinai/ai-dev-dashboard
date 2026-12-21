@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T01:00:41+00:00",
+ "updated": "2026-12-21T02:18:24+00:00",
  "items": [
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "published": "2026-12-21T02:03:04+00:00",
+   "preview": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+   "id": "305e0e084d57",
+   "source": "the-verge-ai",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
   {
    "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
    "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
@@ -655,6 +665,36 @@
    "countries": []
   },
   {
+   "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+   "url": "https://arxiv.org/abs/2612.30020v1",
+   "published": "2026-12-18T04:27:02+00:00",
+   "preview": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the…",
+   "id": "7e72d13ecbc7",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream",
+   "url": "https://arxiv.org/abs/2612.29956v1",
+   "published": "2026-12-18T03:18:03+00:00",
+   "preview": "We evaluate whole-book prediction and exact recall in Omega-1B, which retains 2 KiB of history per stream. Between 2 billion and 10 billion continuation targets, pooled loss fell from 2.71052 to 2.33277 bits per byte…",
+   "id": "670d740bc55a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+   "url": "https://arxiv.org/abs/2612.29911v1",
+   "published": "2026-12-18T02:35:37+00:00",
+   "preview": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments,…",
+   "id": "aac4ef3d46db",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
    "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
    "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
    "published": "2026-12-18T02:26:21+00:00",
@@ -677,6 +717,26 @@
    ]
   },
   {
+   "title": "Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs",
+   "url": "https://arxiv.org/abs/2612.29874v1",
+   "published": "2026-12-18T01:57:24+00:00",
+   "preview": "Large language models (LLMs) vary widely in capability, cost, and latency, spanning local open-weight models and commercial APIs whose prices differ by two orders of magnitude. Frontier models earn their price on hard…",
+   "id": "92fcc09232db",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+   "url": "https://arxiv.org/abs/2612.29871v1",
+   "published": "2026-12-18T01:54:19+00:00",
+   "preview": "Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length…",
+   "id": "6bb97c6892cf",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
    "title": "New Poll: Americans Are Seriously Concerned About AI Taking Over and Demand Regulation",
    "url": "https://blog.controlai.org/p/new-poll-americans-are-seriously",
    "published": "2026-12-18T01:42:47+00:00",
@@ -687,6 +747,56 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+   "url": "https://arxiv.org/abs/2612.29853v1",
+   "published": "2026-12-18T01:23:18+00:00",
+   "preview": "Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this…",
+   "id": "4cae4b2b6a6e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "ForgeLM: a solver-grounded language model for steel frame design",
+   "url": "https://arxiv.org/abs/2612.29850v1",
+   "published": "2026-12-18T01:17:53+00:00",
+   "preview": "Language-model design agents can return a structural design that fails the code check with no sign that it does. Borrowing the world-model idea from model-based reinforcement learning, we fine-tune an 8B language model…",
+   "id": "8811e2684d37",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
+   "url": "https://arxiv.org/abs/2612.29847v1",
+   "published": "2026-12-18T01:15:48+00:00",
+   "preview": "The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading…",
+   "id": "39ed5790866d",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.29826v1",
+   "published": "2026-12-18T00:40:55+00:00",
+   "preview": "Vision-language models (VLMs) have well-documented limitations in counting, often exhibiting inconsistency between their individual and collective count estimates. For instance, when presented with synthetic scenes…",
+   "id": "7af8d98280b6",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+   "url": "https://arxiv.org/abs/2612.29806v1",
+   "published": "2026-12-18T00:11:33+00:00",
+   "preview": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback…",
+   "id": "18b1ae78ad20",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
   },
   {
    "title": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
@@ -769,6 +879,16 @@
    "countries": []
   },
   {
+   "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+   "url": "https://arxiv.org/abs/2612.29776v1",
+   "published": "2026-12-17T23:29:32+00:00",
+   "preview": "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design…",
+   "id": "539e0e935f56",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "published": "2026-12-17T22:51:03+00:00",
@@ -776,6 +896,46 @@
    "id": "59f1bf3e6f68",
    "source": "hugging-face-blog",
    "fetched": "2026-12-18T00:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+   "url": "https://arxiv.org/abs/2612.29747v1",
+   "published": "2026-12-17T22:29:33+00:00",
+   "preview": "Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in…",
+   "id": "92df65e6119b",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+   "url": "https://arxiv.org/abs/2612.29739v1",
+   "published": "2026-12-17T22:20:43+00:00",
+   "preview": "The growing adoption of open-weight large language models (LLMs) from public repositories introduces a supply-chain security risk. A checkpoint may preserve its expected capabilities while concealing dormant,…",
+   "id": "542c7369f2ac",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Defense Against Latent Adversarial Behaviors In Open-Weight LLMs",
+   "url": "https://arxiv.org/abs/2612.29727v1",
+   "published": "2026-12-17T22:06:26+00:00",
+   "preview": "Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets.…",
+   "id": "3db7f1f946ae",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+   "url": "https://arxiv.org/abs/2612.29724v1",
+   "published": "2026-12-17T22:03:50+00:00",
+   "preview": "Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes…",
+   "id": "c84e0ab4f8c6",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-21T02:18:24+00:00",
    "countries": []
   },
   {
@@ -2567,46 +2727,6 @@
    ]
   },
   {
-   "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
-   "url": "https://arxiv.org/abs/2612.27110v1",
-   "published": "2026-12-16T18:16:10+00:00",
-   "preview": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost.…",
-   "id": "f87782a35a40",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
-   "countries": []
-  },
-  {
-   "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-   "url": "https://arxiv.org/abs/2612.27098v1",
-   "published": "2026-12-16T18:10:35+00:00",
-   "preview": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either…",
-   "id": "7683b495d99a",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
-   "countries": []
-  },
-  {
-   "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
-   "url": "https://arxiv.org/abs/2612.27083v1",
-   "published": "2026-12-16T18:03:42+00:00",
-   "preview": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones…",
-   "id": "8fce83661fa6",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
-   "countries": []
-  },
-  {
-   "title": "Are we aligned yet?",
-   "url": "https://arxiv.org/abs/2612.27075v1",
-   "published": "2026-12-16T18:00:29+00:00",
-   "preview": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These…",
-   "id": "bc85359b2b70",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
-   "countries": []
-  },
-  {
    "title": "AISN #88: CAIS 2026 Year in Review",
    "url": "https://newsletter.safe.ai/p/aisn-88-cais-2026-year-in-review",
    "published": "2026-12-16T17:40:32+00:00",
@@ -2614,36 +2734,6 @@
    "id": "728708f2a6b4",
    "source": "ai-safety-newsletter-cais",
    "fetched": "2026-12-16T18:18:15+00:00",
-   "countries": []
-  },
-  {
-   "title": "Fast Weight External Memory",
-   "url": "https://arxiv.org/abs/2612.27029v1",
-   "published": "2026-12-16T17:37:31+00:00",
-   "preview": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained…",
-   "id": "96d2923f922c",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
-   "countries": []
-  },
-  {
-   "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
-   "url": "https://arxiv.org/abs/2612.27016v1",
-   "published": "2026-12-16T17:30:59+00:00",
-   "preview": "Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this…",
-   "id": "2b468da1c361",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
-   "countries": []
-  },
-  {
-   "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
-   "url": "https://arxiv.org/abs/2612.27012v1",
-   "published": "2026-12-16T17:29:03+00:00",
-   "preview": "Summarizing what a student understands is at the heart of nearly every task in education, yet reliably automating this process has remained a grand challenge. Large language models offer a new opportunity: they can…",
-   "id": "765c8194e9b3",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T06:18:18+00:00",
    "countries": []
   },
   {
@@ -2910,26 +3000,6 @@
    ]
   },
   {
-   "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
-   "url": "https://arxiv.org/abs/2612.26341v1",
-   "published": "2026-12-16T10:49:10+00:00",
-   "preview": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level values into scalar…",
-   "id": "931312186181",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
-   "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.26329v1",
-   "published": "2026-12-16T10:43:35+00:00",
-   "preview": "Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few positive examples.…",
-   "id": "1cde3e38760a",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
    "title": "Exclusive: The hidden weak link in AI encryption upgrades",
    "url": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
    "published": "2026-12-16T10:20:19+00:00",
@@ -2963,56 +3033,6 @@
    "countries": []
   },
   {
-   "title": "Bloc-Conditional Event States: Measuring Cross-Coverage Divergence for Threat-Intelligence Analysis",
-   "url": "https://arxiv.org/abs/2612.26263v1",
-   "published": "2026-12-16T09:58:04+00:00",
-   "preview": "We propose a content-level measurement of cross-bloc framing divergence in news coverage of contested events, built on the event-state (rho_e) formalism of Bottino et al. (2026). For a given event, outlets are…",
-   "id": "f925dc5c7dcc",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
-   "title": "Tree Score Model",
-   "url": "https://arxiv.org/abs/2612.26248v1",
-   "published": "2026-12-16T09:51:45+00:00",
-   "preview": "Tree structures provide a natural representation of music notation, particularly regarding rhythmic aspects, as they capture hierarchical organization and relationship with metre. In this paper, we propose a…",
-   "id": "2c307d4ac6e2",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
-   "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
-   "url": "https://arxiv.org/abs/2612.26234v1",
-   "published": "2026-12-16T09:42:06+00:00",
-   "preview": "In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with…",
-   "id": "f412a50d9f92",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
-   "title": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
-   "url": "https://arxiv.org/abs/2612.26203v1",
-   "published": "2026-12-16T09:19:17+00:00",
-   "preview": "The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progress in well-resourced industry labs. We…",
-   "id": "6a84d411fb1b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
-   "title": "Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More",
-   "url": "https://arxiv.org/abs/2612.26198v1",
-   "published": "2026-12-16T09:14:41+00:00",
-   "preview": "RDF Knowledge Graphs get more and more important, but querying them with SPARQL can get quite difficult. Thus the second Text2Sparql challenge evaluates systems to translate natural language questions into valid SPARQL…",
-   "id": "9dabf3eb5281",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
-   "countries": []
-  },
-  {
    "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
    "url": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
    "published": "2026-12-16T09:00:06+00:00",
@@ -3020,16 +3040,6 @@
    "id": "6e399e5a4603",
    "source": "war-on-the-rocks",
    "fetched": "2026-12-16T10:18:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.26162v1",
-   "published": "2026-12-16T08:47:27+00:00",
-   "preview": "Tree-based speculative decoding accelerates autoregressive large language models by verifying branching multi-token continuations in parallel. However, in long-horizon generation with large contexts and extended…",
-   "id": "ffef5a1d3530",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-17T04:18:20+00:00",
    "countries": []
   },
   {
@@ -4320,16 +4330,6 @@
    "preview": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
    "id": "438868b7a10a",
    "source": "wired-ai",
-   "fetched": "2026-12-12T14:54:01+00:00",
-   "countries": []
-  },
-  {
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "published": "2026-12-12T12:00:00+00:00",
-   "preview": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…",
-   "id": "c4d283eb6713",
-   "source": "the-verge-ai",
    "fetched": "2026-12-12T14:54:01+00:00",
    "countries": []
   },
