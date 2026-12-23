@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:18:28+00:00",
+ "updated": "2026-12-23T02:18:18+00:00",
  "items": [
   {
    "title": "Guardsmen Deployed for 'Safe, Beautiful D.C.' Enjoy Holiday Meals",
@@ -276,6 +276,106 @@
    "countries": []
   },
   {
+   "title": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+   "url": "https://arxiv.org/abs/2612.36143v1",
+   "published": "2026-12-22T02:29:01+00:00",
+   "preview": "Effective medical consultation requires clinicians to elicit key information across multiple turns. Both clinicians and medical large language models (LLMs) can repeat questions, overlook relevant evidence, or reach a…",
+   "id": "ea08ed895a2a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+   "url": "https://arxiv.org/abs/2612.36133v1",
+   "published": "2026-12-22T02:15:08+00:00",
+   "preview": "NILES is a language that represents an implemented circuit as aligned token sequences, analogous to SMILES for molecular graphs. Each sequence is a traversal with branch delimiters for fan-out and paired markers for…",
+   "id": "fadf2257d48c",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+   "url": "https://arxiv.org/abs/2612.36131v1",
+   "published": "2026-12-22T02:11:26+00:00",
+   "preview": "Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text…",
+   "id": "b4b40f35a684",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+   "url": "https://arxiv.org/abs/2612.36128v1",
+   "published": "2026-12-22T02:07:33+00:00",
+   "preview": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that…",
+   "id": "5c8fe9edf98e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+   "url": "https://arxiv.org/abs/2612.36113v1",
+   "published": "2026-12-22T01:51:47+00:00",
+   "preview": "Speech systems are increasingly expected to act on speech, not just transcribe it, yet most speech benchmarks target recognition, emotion, or quality rather than the decision the system must make. We present…",
+   "id": "747a94f03a6a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
+   "url": "https://arxiv.org/abs/2612.36112v1",
+   "published": "2026-12-22T01:48:42+00:00",
+   "preview": "Rank-R1 trains Setwise LLM rerankers with Group Relative Policy Optimization (GRPO) so that they reason before selecting the most relevant document. Its authors report that GRPO training matches supervised fine-tuning…",
+   "id": "24bc214a3667",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+   "url": "https://arxiv.org/abs/2612.36110v1",
+   "published": "2026-12-22T01:47:19+00:00",
+   "preview": "Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference efficiency, with…",
+   "id": "df449417384f",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "The Winner Effect in LLM Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.36104v1",
+   "published": "2026-12-22T01:44:01+00:00",
+   "preview": "Winning begets winning: individuals with a history of victories are more likely to win again, in part because others defer to them. As large language models (LLMs) have become cheap and easy to call, multi-agent systems…",
+   "id": "c3ec1a79694c",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
+   "url": "https://arxiv.org/abs/2612.36090v1",
+   "published": "2026-12-22T01:23:49+00:00",
+   "preview": "Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the model changes…",
+   "id": "f4e2a3bae063",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression",
+   "url": "https://arxiv.org/abs/2612.36074v1",
+   "published": "2026-12-22T01:05:51+00:00",
+   "preview": "Query-aware key-value (KV) cache compression evicts prefix tokens using direct attention from a trailing observation window, and often discards downstream bridge evidence that shares weak direct attention with the…",
+   "id": "38a084786a44",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
    "title": "Piloting a speed limit on AI self-improvement",
    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
    "published": "2026-12-22T00:18:23+00:00",
@@ -308,6 +408,16 @@
    "countries": []
   },
   {
+   "title": "SelfBlock: Self-Block Diffusion for Sequence Modeling",
+   "url": "https://arxiv.org/abs/2612.36030v1",
+   "published": "2026-12-21T23:55:39+00:00",
+   "preview": "Block diffusion denoises tokens in parallel within each block and generates blocks in sequence. Many existing block diffusion language models condition noisy blocks on a clean prefix through dual-stream training and…",
+   "id": "473d7733f26e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
    "published": "2026-12-21T23:05:26+00:00",
@@ -317,6 +427,49 @@
    "fetched": "2026-12-21T23:05:21+00:00",
    "countries": [
     "United States"
+   ]
+  },
+  {
+   "title": "GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching",
+   "url": "https://arxiv.org/abs/2612.35943v1",
+   "published": "2026-12-21T22:21:29+00:00",
+   "preview": "Online batch selection reduces LLM training cost by replacing a candidate batch with a smaller informative subset. Existing selection methods often rely on held-out validation data, while their objectives may lack…",
+   "id": "5b72551fc5cf",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+   "url": "https://arxiv.org/abs/2612.35937v1",
+   "published": "2026-12-21T22:17:37+00:00",
+   "preview": "Social bots have been used to spread misinformation and manipulate online discussion, and bots powered by large language models (LLMs) post human-like content that static classifiers can fail to detect. A dynamic,…",
+   "id": "dcdc8c9a2d0a",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers",
+   "url": "https://arxiv.org/abs/2612.35918v1",
+   "published": "2026-12-21T22:01:20+00:00",
+   "preview": "Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot. Across seven models and six development…",
+   "id": "4c67d0f4329d",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": []
+  },
+  {
+   "title": "Villanova2: Building Competitive Open LLMs for Five European Languages",
+   "url": "https://arxiv.org/abs/2612.35911v1",
+   "published": "2026-12-21T21:57:47+00:00",
+   "preview": "We present Villanova2, a fully open-source family of language models for English, French, German, Italian and Spanish. The family has two models, both trained from scratch: Villanova2-2B, a dense Transformer with 2.4B…",
+   "id": "fd3ef5ac1907",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-23T02:18:18+00:00",
+   "countries": [
+    "France",
+    "Germany"
    ]
   },
   {
@@ -1271,16 +1424,6 @@
    "countries": []
   },
   {
-   "title": "MedRoAM: Improving Rollout Robustness and Intervention Sensitivity in Medical Language World Models",
-   "url": "https://arxiv.org/abs/2612.34548v1",
-   "published": "2026-12-21T11:17:00+00:00",
-   "preview": "Medical language world models (LWMs) use large language model (LLM) backbones to predict how a patient's state evolves given the clinical history and an intervention. Despite their promise, medical LWMs remain at an…",
-   "id": "0edd3a955dc5",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T08:18:12+00:00",
-   "countries": []
-  },
-  {
    "title": "Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection",
    "url": "https://arxiv.org/abs/2612.34533v1",
    "published": "2026-12-21T11:08:35+00:00",
@@ -1446,36 +1589,6 @@
    ]
   },
   {
-   "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
-   "url": "https://arxiv.org/abs/2612.34262v1",
-   "published": "2026-12-21T08:13:36+00:00",
-   "preview": "Multimodal deep search agents are increasingly post-trained on complex synthetic tasks designed to demand iterative retrieval and multi-step reasoning across visual and textual web evidence. Existing synthesis methods…",
-   "id": "e5e669f54b74",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
-   "url": "https://arxiv.org/abs/2612.34253v1",
-   "published": "2026-12-21T08:10:05+00:00",
-   "preview": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a…",
-   "id": "802d18a0051d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs",
-   "url": "https://arxiv.org/abs/2612.34248v1",
-   "published": "2026-12-21T08:06:39+00:00",
-   "preview": "For enterprises to adopt Generative UI, generated interfaces must consistently adhere to their design systems. Yet large language models incur high inference costs, while pre-designing UIs for all user scenarios is…",
-   "id": "ecca5eb3f08c",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
    "title": "SoK: How Smart Pointers Go Wrong - Risks to Spatial Memory Safety in Rust",
    "url": "https://arxiv.org/abs/2612.34246v1",
    "published": "2026-12-21T08:04:49+00:00",
@@ -1483,16 +1596,6 @@
    "id": "98a7c454d499",
    "source": "arxiv-cs-cr",
    "fetched": "2026-12-22T06:18:30+00:00",
-   "countries": []
-  },
-  {
-   "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
-   "url": "https://arxiv.org/abs/2612.34239v1",
-   "published": "2026-12-21T07:59:06+00:00",
-   "preview": "Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this with Progressive Fold Compression~(\\pfc): we distill Qwen3-4B into…",
-   "id": "d6e6052f2729",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
    "countries": []
   },
   {
@@ -1506,66 +1609,6 @@
    "countries": []
   },
   {
-   "title": "Beyond Corrective Content: Social Hypergraphs for Misinformation Intervention",
-   "url": "https://arxiv.org/abs/2612.34220v1",
-   "published": "2026-12-21T07:47:14+00:00",
-   "preview": "By the time misinformation is detected, users may already believe, discuss, or spread it. Post-exposure intervention therefore requires deciding which audiences to target, what corrections to deliver, and how to adapt…",
-   "id": "d1b871f1cfd1",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation",
-   "url": "https://arxiv.org/abs/2612.34195v1",
-   "published": "2026-12-21T07:28:23+00:00",
-   "preview": "Hierarchical Text Classification (HTC) provides an interpretable, human-aligned framework for organizing large-scale data into structured taxonomies. While recent LLM-based zero-shot approaches offer flexibility,…",
-   "id": "a5bf3f6dd776",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.34169v1",
-   "published": "2026-12-21T07:02:18+00:00",
-   "preview": "Long-term memory for LLM agents requires imposing structure on an ever-growing history, but several recent memory architectures pay for that structure with per-message LLM calls: A-Mem generates a structured note and…",
-   "id": "a400787a6bb4",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "SpanBench: When Does Bidirectional Generation Help? Masked Diffusion for Multi-Span Infilling and Local Editing",
-   "url": "https://arxiv.org/abs/2612.34167v1",
-   "published": "2026-12-21T07:00:35+00:00",
-   "preview": "Masked diffusion lets Dream-Coder fill several gaps at once, but the editor must choose their lengths in advance. We compare Dream-Coder with Qwen2.5-Coder 7B, the autoregressive model used to initialize it. SpanBench…",
-   "id": "3d76685c6199",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "How Many Tags Does Flat NER Need? Minimum Alphabets, Capacity, and Redundancy",
-   "url": "https://arxiv.org/abs/2612.34150v1",
-   "published": "2026-12-21T06:49:14+00:00",
-   "preview": "Sequence labeling for flat named entity recognition (NER) uses tag sets of several sizes: with $N$ entity types, IO has $N+1$ tags, BIO $2N+1$, BIOES $4N+1$, and other schemes fall in between. We ask which of these…",
-   "id": "f39efae5111e",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
-   "url": "https://arxiv.org/abs/2612.34146v1",
-   "published": "2026-12-21T06:46:12+00:00",
-   "preview": "Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce this cost; adapting…",
-   "id": "95d83a159698",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
    "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
    "url": "https://arxiv.org/abs/2612.34134v1",
    "published": "2026-12-21T06:40:19+00:00",
@@ -1573,36 +1616,6 @@
    "id": "177cc3719e5d",
    "source": "arxiv-cs-cr",
    "fetched": "2026-12-22T06:18:30+00:00",
-   "countries": []
-  },
-  {
-   "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models",
-   "url": "https://arxiv.org/abs/2612.34128v1",
-   "published": "2026-12-21T06:34:56+00:00",
-   "preview": "Data decisions shape every stage of large language model (LLM) development, from pretraining corpora to the external context retrieved during inference. This survey organizes data-centric LLM research around three…",
-   "id": "1f7eaeaef3da",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "A Multimodal LLM-as-Judge System with Calibrated Ensembling for the Analogy Evaluation Challenge",
-   "url": "https://arxiv.org/abs/2612.34127v1",
-   "published": "2026-12-21T06:34:18+00:00",
-   "preview": "This paper describes our submission to the Analogy Evaluation Challenge, a shared task extending the Long-Form Analogy Evaluation Challenge \\citep[GenChal at INLG;][]{bhavya2024long} to multimodal analogies that pair…",
-   "id": "7e1259f35284",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
-   "url": "https://arxiv.org/abs/2612.34105v1",
-   "published": "2026-12-21T06:19:29+00:00",
-   "preview": "Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that…",
-   "id": "7432c45477ad",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
    "countries": []
   },
   {
@@ -1633,16 +1646,6 @@
    "id": "161319e6b534",
    "source": "openai-news",
    "fetched": "2026-12-21T14:18:28+00:00",
-   "countries": []
-  },
-  {
-   "title": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
-   "url": "https://arxiv.org/abs/2612.34081v1",
-   "published": "2026-12-21T05:55:00+00:00",
-   "preview": "A critical challenge in continual learning after post-training is forgetting the post-trained capabilities. We introduce catalyzed finetuning, a simple continual learning method for post-trained models. We first…",
-   "id": "b458da5fbea5",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-22T06:49:38+00:00",
    "countries": []
   },
   {
