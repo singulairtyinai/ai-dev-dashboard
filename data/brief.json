@@ -1,67 +1,63 @@
 {
- "generated_at": "2026-12-22T06:05:00+00:00",
+ "generated_at": "2026-12-23T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Congress sent three chip export control bills to Trump's desk after the Nvidia scandal, as Anthropic introduced new models alongside a pilot speed limit on AI self-improvement and OpenAI and Anthropic floated selling access to unreleased frontier models.",
+ "headline": "UNIDIR reported States Parties reached consensus on strengthening the Biological Weapons Convention, as Axios found Anthropic's 'pace the frontier' pledge isn't actually slowing it down and METR published independent assessments of Anthropic's misalignment and monitoring risks.",
  "points": [
   {
-   "text": "Congress sent three chip export control bills to President Trump's desk, with the House voting 331-0, uniting lawmakers in the wake of the Nvidia chip-smuggling scandal to crack down on China's access to advanced AI chips.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["28eb4f6f5d50", "73718ec6f837", "15c463d157b8"]
-  },
-  {
-   "text": "Anthropic introduced two new models, Claude Opus 5.6 and Sonnet 5.6, alongside controversial restrictions on AI research, an update to Claude's constitution, and what it called a pilot 'speed limit' on AI self-improvement.",
-   "cats": ["risk", "gov"],
-   "item_ids": ["60c0e7ed2f24", "ab58cf1a1316", "02568edd5c6a"]
-  },
-  {
-   "text": "Axios reported that OpenAI and Anthropic have floated selling access to unreleased frontier AI models with powerful new capabilities to potential partners, in proposals some businesses see as coercive.",
-   "cats": ["gov", "risk"],
-   "item_ids": ["4698bd3e557c"]
-  },
-  {
-   "text": "The Pentagon's chief superintelligence officer, Cameron Stanley, discussed the Defense Department's push to put AI tools in the hands of warfighters, in an interview with War on the Rocks.",
-   "cats": ["mil"],
-   "item_ids": ["b18b4d1c40a7"]
-  },
-  {
-   "text": "UNIDIR held two workshops with Angola's national arms control authority to support the country's ratification of the Arms Trade Treaty.",
+   "text": "UNIDIR reported that States Parties to the Biological Weapons Convention reached consensus on a final report with recommendations, including draft decisions, to strengthen the treaty.",
    "cats": ["peace"],
-   "item_ids": ["376db9f8a220"]
+   "item_ids": ["49e1c7707287"]
   },
   {
-   "text": "Huawei's new Atlas 950 AI system, paired with a custom AI model, represents China's latest attempt to catch up to Nvidia in the AI arms race.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["8b23142fb230"]
+   "text": "Axios reported that Anthropic's pledge to 'pace the frontier' and slow AI development isn't actually slowing the company down, according to a dozen people close to the industry.",
+   "cats": ["risk", "geo"],
+   "item_ids": ["180d2decbbc4"]
   },
   {
-   "text": "MIT Technology Review reported that biologists are bracing for a reckoning following Anthropic's release of more than 250 unproven scientific conjectures.",
+   "text": "President Trump's AI task force called on federal agencies to use existing laws to address AI dangers, even as pressure mounts on Washington to pass new AI legislation.",
+   "cats": ["gov"],
+   "item_ids": ["1be0420bdc2f"]
+  },
+  {
+   "text": "METR published independent assessments of Anthropic's agent control and monitoring systems and of plausible worst-case misalignment in Anthropic's models, alongside a review of evidence regarding Amazon's Ergo model.",
    "cats": ["risk"],
-   "item_ids": ["5d589a2e6ed1"]
+   "item_ids": ["921f33a44e66", "1615cc3e5fc3", "db1f4c85f82d"]
+  },
+  {
+   "text": "Mathematicians are reportedly pressing OpenAI and Anthropic to show their work after the companies claimed to have solved some of the biggest open problems in mathematics.",
+   "cats": ["risk"],
+   "item_ids": ["17308d4c212a"]
+  },
+  {
+   "text": "Breaking Defense's 2026 review found that AI systems moved from niche experiments to omnipresence, with the US military using AI in real-world combat operations, including in strikes on Iran.",
+   "cats": ["mil", "geo"],
+   "item_ids": ["e1fd93dedcc1"]
+  },
+  {
+   "text": "Wired reported that Claude is improving at writing patches for software vulnerabilities, but said defenders remain overwhelmed by the overall volume of flaws.",
+   "cats": ["risk"],
+   "item_ids": ["670cdb9d59b9"]
   }
  ],
  "categories": {
-  "geo": [
-   "Congress sent three chip export control bills to Trump's desk after the Nvidia scandal, with the House voting 331-0.",
-   "Huawei's Atlas 950 represents China's latest attempt to catch up to Nvidia in the AI arms race."
-  ],
-  "hw": [
-   "Congress sent three chip export control bills to Trump's desk, with the House voting 331-0.",
-   "Huawei's Atlas 950 represents China's latest attempt to catch up to Nvidia."
+  "peace": [
+   "States Parties reached consensus on recommendations to strengthen the Biological Weapons Convention."
   ],
   "risk": [
-   "Anthropic introduced new models alongside research restrictions, a constitution update, and a pilot self-improvement speed limit.",
-   "OpenAI and Anthropic floated selling access to unreleased frontier models, seen by some as coercive.",
-   "Biologists are reportedly bracing for a reckoning after Anthropic's release of 250+ unproven scientific conjectures."
+   "Anthropic's 'pace the frontier' pledge isn't actually slowing the company down, insiders told Axios.",
+   "METR published independent assessments of Anthropic's agent control, monitoring, and misalignment risk.",
+   "Mathematicians are pressing OpenAI and Anthropic to show their work on claimed math breakthroughs.",
+   "Claude is improving at patching vulnerabilities, but defenders remain overwhelmed by flaws."
+  ],
+  "geo": [
+   "Anthropic's AI-pacing pledge isn't actually slowing development, insiders say.",
+   "The US military used AI in real combat operations in 2026, including strikes on Iran."
   ],
   "gov": [
-   "Anthropic introduced new models alongside research restrictions, a constitution update, and a pilot self-improvement speed limit.",
-   "OpenAI and Anthropic floated selling access to unreleased frontier models, seen by some as coercive."
+   "Trump's AI task force called on agencies to use existing laws to address AI dangers."
   ],
   "mil": [
-   "The Pentagon's chief superintelligence officer discussed AI tools for warfighters."
-  ],
-  "peace": [
-   "UNIDIR supported Angola's ratification of the Arms Trade Treaty."
+   "The US military used AI in real combat operations in 2026, including strikes on Iran."
   ]
  }
 }
