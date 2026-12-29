@@ -1,6 +1,6 @@
 {
  "belfer-center-tech-public-purpose": {
-  "checked_at": "2026-12-29T14:18:21+00:00",
+  "checked_at": "2026-12-29T16:18:30+00:00",
   "hash": "93db3baec8d04870fa54a8729b00477f5d4137c6",
   "known": [
    "Analyzing the Landscape of Solutions to Social Media’s Harms",
@@ -17,7 +17,7 @@
   "added": []
  },
  "oecd-ai-policy-observatory": {
-  "checked_at": "2026-12-29T14:18:22+00:00",
+  "checked_at": "2026-12-29T16:18:30+00:00",
   "hash": "ce94d614d4baea66a83bb1f08c67895388d4449e",
   "known": [
    "AI & Health AI can help health systems overcome their most urgent challenges.",
@@ -59,7 +59,7 @@
   ]
  },
  "iapp-ai-governance": {
-  "checked_at": "2026-12-29T14:18:23+00:00",
+  "checked_at": "2026-12-29T16:18:31+00:00",
   "hash": "d031d35207c2f8e1bd43e9106af9d7ad087ceca6",
   "known": [
    "A discussion on digital risk",
@@ -95,7 +95,7 @@
   ]
  },
  "nist-caisi-formerly-aisi": {
-  "checked_at": "2026-12-29T14:18:23+00:00",
+  "checked_at": "2026-12-29T16:18:31+00:00",
   "hash": "e80e4f048c7eb0716028ea9aa42dc35409bf4c1c",
   "known": [
    "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
@@ -109,7 +109,7 @@
   ]
  },
  "nato-ccdcoe": {
-  "checked_at": "2026-12-29T14:18:25+00:00",
+  "checked_at": "2026-12-29T16:18:33+00:00",
   "hash": "633c7035773a652a6fbd867a42b59c5305758ff3",
   "known": [
    "CCDCOE contributes to military communications experimentation at DiBaX 2026",
@@ -126,7 +126,7 @@
   ]
  },
  "cnas-defense": {
-  "checked_at": "2026-12-29T14:18:24+00:00",
+  "checked_at": "2026-12-29T16:18:32+00:00",
   "hash": "ef04c9d1ac6a363c9ea7f315dbea7aad08ce7cbb",
   "known": [
    "17 Wildcard Possibilities That Could Define 2027",
@@ -163,8 +163,8 @@
   ]
  },
  "hugging-face-papers": {
-  "checked_at": "2026-12-29T14:18:25+00:00",
-  "hash": "51289ea4c8b139680ed2069c32491940b1eabc54",
+  "checked_at": "2026-12-29T16:18:34+00:00",
+  "hash": "96cc125ba6644fec42caff5bdceff749b6b6a161",
   "known": [
    "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
    "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
@@ -172,8 +172,12 @@
    "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
    "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
    "Code2World2Action: Code-Guided World Action Models",
+   "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+   "Contextual Person Search with Extended Identity",
    "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
    "FileMem: Remembering Personal Files at the Right Level of Detail",
+   "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "HKBU Knowledge Computation Lab",
    "Improving Generalist Policies via Contrastive Flow at Test-Time",
    "Institut Polytechnique de Paris",
    "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
@@ -183,6 +187,7 @@
    "Massachusetts Institute of Technology",
    "Max Planck Institute for Intelligent Systems",
    "National Taiwan University",
+   "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
    "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
    "Real-Time Computer Use Agents with Asymmetric Self-Play",
    "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
@@ -190,25 +195,42 @@
    "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
    "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
    "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
    "University of Illinois at Urbana-Champaign",
    "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
    "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
    "by AK and the research community"
   ],
-  "changed_at": "2026-12-29T14:18:25+00:00",
+  "changed_at": "2026-12-29T16:18:34+00:00",
   "added": [
    {
-    "text": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+    "text": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
     "url": "https://huggingface.co/papers"
    },
    {
-    "text": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+    "text": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "url": "https://huggingface.co/papers"
+   },
+   {
+    "text": "HKBU Knowledge Computation Lab",
+    "url": "https://huggingface.co/HKBU-KnowComp"
+   },
+   {
+    "text": "Contextual Person Search with Extended Identity",
     "url": "https://huggingface.co/papers"
    }
   ]
  },
  "unesco-ai": {
-  "checked_at": "2026-12-29T14:18:28+00:00",
+  "checked_at": "2026-12-29T16:18:38+00:00",
   "hash": "803c44f7b299707b52b8f77739e759fb8b2a8e1a",
   "known": [
    "AI and human rights for youth",
@@ -237,7 +259,7 @@
   ]
  },
  "unoosa": {
-  "checked_at": "2026-12-29T14:18:29+00:00",
+  "checked_at": "2026-12-29T16:18:39+00:00",
   "hash": "d1d0ef56cbf1f5980efc2844274adb32498ed3af",
   "known": [
    "A/81/20 - Report of the Committee on the Peaceful Uses of Outer Space, Sixty-ninth session (10-18 June 2026)",
@@ -269,7 +291,7 @@
   ]
  },
  "secure-world-foundation": {
-  "checked_at": "2026-12-29T14:18:28+00:00",
+  "checked_at": "2026-12-29T16:18:38+00:00",
   "hash": "bc2e88fdd3f6d9a78b1a5c8226f363abf2c41971",
   "known": [
    "04 NOV 8th Summit for Space Sustainability Brasília, Brazil",
@@ -294,7 +316,7 @@
   ]
  },
  "lmarena": {
-  "checked_at": "2026-12-29T14:18:27+00:00",
+  "checked_at": "2026-12-29T16:18:36+00:00",
   "hash": "aaee9890f6532e4d7d71eaee15c586e1983d66db",
   "known": [
    "About Us Learn how we're shaping the future of AI.",
