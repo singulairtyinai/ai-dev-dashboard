@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:18:39+00:00",
+ "updated": "2026-12-29T02:18:25+00:00",
  "items": [
   {
    "title": "What Is a Token Factory? How It Works, Costs and Limits",
@@ -489,6 +489,68 @@
    "countries": []
   },
   {
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+   "url": "https://arxiv.org/abs/2612.41976v1",
+   "published": "2026-12-25T09:11:00+00:00",
+   "preview": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but…",
+   "id": "858e2e3c5153",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Partition-and-Merge Attention: Sequence-Axis Obfuscation for Private LLM Inference",
+   "url": "https://arxiv.org/abs/2612.41973v1",
+   "published": "2026-12-25T09:06:40+00:00",
+   "preview": "Large language models are widely deployed as cloud services, making the protection of users' sensitive inputs increasingly important. Cryptographic methods provide strong privacy guarantees, but their high cost limits…",
+   "id": "77ba4afabbbc",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "A Semi-Free-Start Collision for 45-Round SHA-256",
+   "url": "https://arxiv.org/abs/2612.41972v1",
+   "published": "2026-12-25T09:05:41+00:00",
+   "preview": "We exhibit a practical, bit-exact semi-free-start (SFS) collision for the SHA-256 compression function reduced to its first 45 rounds, using the unmodified NIST FIPS 180-4 round function, message schedule, round…",
+   "id": "d176eee97c64",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+   "url": "https://arxiv.org/abs/2612.41959v1",
+   "published": "2026-12-25T08:51:49+00:00",
+   "preview": "Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in parallel. However, they remain slow in practice because inference requires many…",
+   "id": "3c457bcab110",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
+   "url": "https://arxiv.org/abs/2612.41951v1",
+   "published": "2026-12-25T08:43:03+00:00",
+   "preview": "A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence. We evaluate various Japanese-capable large language…",
+   "id": "d7dd00584361",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+   "url": "https://arxiv.org/abs/2612.41943v1",
+   "published": "2026-12-25T08:36:43+00:00",
+   "preview": "Reinforcement learning (RL) has substantially advanced the mathematical reasoning capabilities of Large Language Models (LLMs). However, how the domain composition of training data shapes target-capability amplification…",
+   "id": "911512403542",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
    "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
    "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
    "published": "2026-12-25T08:30:44+00:00",
@@ -496,6 +558,248 @@
    "id": "3e9b096ebddd",
    "source": "war-on-the-rocks",
    "fetched": "2026-12-25T10:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+   "url": "https://arxiv.org/abs/2612.41898v1",
+   "published": "2026-12-25T07:49:57+00:00",
+   "preview": "In depression counselling, clients often reveal their difficulties gradually. A language model may select an appropriate reply without recognising that the client's core concern is still unclear. We developed MindLoom,…",
+   "id": "245076bc0d5d",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "url": "https://arxiv.org/abs/2612.41896v1",
+   "published": "2026-12-25T07:47:03+00:00",
+   "preview": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores…",
+   "id": "2c8f37316738",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "EAR -- Explain and Rank: a criteria-based Reinforcement Learning pipeline for GEC Feedback Comment Generation",
+   "url": "https://arxiv.org/abs/2612.41895v1",
+   "published": "2026-12-25T07:46:52+00:00",
+   "preview": "We propose EAR -- a reinforcement learning~(RL) pipeline for generating Grammatical Error Explanations (GEE). By developing a multi-criteria, prompt-based ranking reward, we implement a multistage RL process, comprising…",
+   "id": "c6fa27daaece",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding",
+   "url": "https://arxiv.org/abs/2612.41870v1",
+   "published": "2026-12-25T07:19:30+00:00",
+   "preview": "Low-rank adaptation (LoRA and QLoRA) trains a rank-$r$ update $Δ= (α/r) B A$ over group-quantized weights $W_0 \\in \\mathcal{Q}_{b,G}$, yet deployment forces a trade-off: an unmerged floating-point sidecar adds…",
+   "id": "4abb5588910f",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
+   "url": "https://arxiv.org/abs/2612.41846v1",
+   "published": "2026-12-25T06:47:55+00:00",
+   "preview": "Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections. Automatic factuality verifiers differ substantially in accuracy, latency,…",
+   "id": "0439a43be5d6",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "ContextAuth: Continuous Authentication for Cross-Application Task-Level Semantic Context Abstraction",
+   "url": "https://arxiv.org/abs/2612.41845v1",
+   "published": "2026-12-25T06:47:40+00:00",
+   "preview": "Behavioral continuous authentication on smartphones is strongly conditioned on the task being performed. Existing context-aware systems commonly rely on application identity, yet modern \"super apps\" encompass…",
+   "id": "bc484d36c209",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+   "url": "https://arxiv.org/abs/2612.41841v1",
+   "published": "2026-12-25T06:40:14+00:00",
+   "preview": "Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's…",
+   "id": "22d1a9ea5ccc",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model",
+   "url": "https://arxiv.org/abs/2612.41835v1",
+   "published": "2026-12-25T06:35:46+00:00",
+   "preview": "AI agents with different permissions can share one local model server. A llama.cpp server that serves requests in parallel computes one token for every active request in each step. With a mixture-of-experts model, a…",
+   "id": "95f1ca55e12b",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
+   "url": "https://arxiv.org/abs/2612.41829v1",
+   "published": "2026-12-25T06:28:08+00:00",
+   "preview": "AI is increasingly used in areas of human judgment, from hiring to qualitative coding. We compared five human raters and 22 AI models across 143,800 individual ratings on 170 interview excerpts about creating…",
+   "id": "cf2f291c3217",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
+   "url": "https://arxiv.org/abs/2612.41825v1",
+   "published": "2026-12-25T06:18:56+00:00",
+   "preview": "Stateless LLM agent protocols orchestrate data transfers across tools run by distinct organizations, exposing three escalating security regimes: (I) containing an untrusted or prompt-injected relay when peers act…",
+   "id": "dfb8ee484677",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+   "url": "https://arxiv.org/abs/2612.41824v1",
+   "published": "2026-12-25T06:17:58+00:00",
+   "preview": "Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete…",
+   "id": "d579b0832f13",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+   "url": "https://arxiv.org/abs/2612.41823v1",
+   "published": "2026-12-25T06:16:37+00:00",
+   "preview": "Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly…",
+   "id": "babc3c177822",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+   "url": "https://arxiv.org/abs/2612.41789v1",
+   "published": "2026-12-25T05:30:14+00:00",
+   "preview": "Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously. Using the Efron-Stein interaction decomposition,…",
+   "id": "c0074939c3c9",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "ScalePSI: Maliciously Secure Authenticated Circuit-PSI with Hidden Intersection Cardinality",
+   "url": "https://arxiv.org/abs/2612.41783v1",
+   "published": "2026-12-25T05:21:45+00:00",
+   "preview": "Circuit private set intersection (Circuit-PSI) lets two parties evaluate an arbitrary function over their set intersection while keeping matching items secret. Existing dedicated maliciously secure Circuit-PSI…",
+   "id": "e8cacccd3f86",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Reconfigurable Keccak Implementation in 65nm for Post-Quantum Applications",
+   "url": "https://arxiv.org/abs/2612.41766v1",
+   "published": "2026-12-25T04:47:51+00:00",
+   "preview": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for…",
+   "id": "9b449b6c7fba",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "ALERTA: Alert-to-Response LLM Engine for Role-Aligned Threat Analysis",
+   "url": "https://arxiv.org/abs/2612.41762v1",
+   "published": "2026-12-25T04:40:06+00:00",
+   "preview": "The growing volume and complexity of security alerts make timely incident response increasingly challenging. Security operations teams must correlate alerts with heterogeneous cyber threat intelligence to assess threats…",
+   "id": "22ada9e06c53",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Authorized Yet Leaky: Inferring Private Activity from Task Handoffs",
+   "url": "https://arxiv.org/abs/2612.41757v1",
+   "published": "2026-12-25T04:35:29+00:00",
+   "preview": "A security team often keeps its exchanges with vendors confidential until it publishes an advisory. We show that a contractor who receives only authorized public bulletins can still learn that a vendor has replied about…",
+   "id": "6ffa93d19ad7",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+   "url": "https://arxiv.org/abs/2612.41743v1",
+   "published": "2026-12-25T04:14:35+00:00",
+   "preview": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its…",
+   "id": "09d1418937dd",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection",
+   "url": "https://arxiv.org/abs/2612.41728v1",
+   "published": "2026-12-25T03:57:26+00:00",
+   "preview": "An explanation attached to an IoT intrusion alert can disclose which device produced the traffic, and shrinking the payload does not prevent it. With random forest recipients on N-BaIoT, a 16-byte release of the…",
+   "id": "a6339d6c6963",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.41719v1",
+   "published": "2026-12-25T03:36:36+00:00",
+   "preview": "Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In…",
+   "id": "4ad3397390f1",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization",
+   "url": "https://arxiv.org/abs/2612.41698v1",
+   "published": "2026-12-25T03:16:39+00:00",
+   "preview": "Audio deepfake detectors achieve strong results on standard benchmarks such as ASVspoof 2019, yet degrade substantially on data from unseen sources, recording conditions, and generation methods. This cross-dataset…",
+   "id": "48b97436e572",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+   "url": "https://arxiv.org/abs/2612.41615v1",
+   "published": "2026-12-25T00:34:35+00:00",
+   "preview": "Coding agents hand work to subagents, but it is unclear whether delegation adds security risk and which controls survive it. In a simulated repository we compared a single agent with a main agent that must delegate, on…",
+   "id": "8b2c13cf2b38",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "Safexten: Generating Zero-Knowledge Proofs for Browser Extension Safety",
+   "url": "https://arxiv.org/abs/2612.41586v1",
+   "published": "2026-12-24T23:19:55+00:00",
+   "preview": "Current methods for ensuring that browser extensions adhere to security and privacy policies primarily rely on the trust in the hosting software store such as Google's Chrome Store or Firefox's add-on site. However,…",
+   "id": "0485afe4e3bf",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
+   "countries": []
+  },
+  {
+   "title": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference",
+   "url": "https://arxiv.org/abs/2612.41579v1",
+   "published": "2026-12-24T23:04:22+00:00",
+   "preview": "Large language models (LLMs) are increasingly used as agents that complete tasks by interacting with external tools, applications, and resources. These interactions can expose agents to malicious instructions that steer…",
+   "id": "5783f06ad503",
+   "source": "arxiv-cs-cr",
+   "fetched": "2026-12-29T02:18:25+00:00",
    "countries": []
   },
   {
@@ -1485,16 +1789,6 @@
    "countries": []
   },
   {
-   "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.39883v1",
-   "published": "2026-12-23T19:36:08+00:00",
-   "preview": "Organizations increasingly let AI agents act for them and negotiate with agents of other organizations, and they guard actions such as refunds with an LLM judge that checks them against their policy and records. Unlike…",
-   "id": "fd05866cf6ff",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-25T04:18:28+00:00",
-   "countries": []
-  },
-  {
    "title": "Hawaii National Guard Concludes Operation Ho'opauahi 2026",
    "url": "https://www.war.gov/News/News-Stories/Article/Article/4685402/hawaii-national-guard-concludes-operation-hoopauahi-2026/",
    "published": "2026-12-23T19:00:28+00:00",
@@ -1505,16 +1799,6 @@
    "countries": [
     "United States"
    ]
-  },
-  {
-   "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.39801v1",
-   "published": "2026-12-23T19:00:04+00:00",
-   "preview": "LLM-based multi-agent systems (MAS) are vulnerable to attacks through inter-agent interactions. Supervised monitors trained on agents' internal activations are effective detectors, but cannot be deployed without…",
-   "id": "d634e4c43bbe",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-25T04:18:28+00:00",
-   "countries": []
   },
   {
    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
@@ -1564,16 +1848,6 @@
    "id": "82f067c86d64",
    "source": "arxiv-cs-ai",
    "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-   "url": "https://arxiv.org/abs/2612.39747v1",
-   "published": "2026-12-23T18:54:28+00:00",
-   "preview": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection…",
-   "id": "ffdf96e6b601",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
    "countries": []
   },
   {
@@ -1659,16 +1933,6 @@
    ]
   },
   {
-   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-   "url": "https://arxiv.org/abs/2612.39682v1",
-   "published": "2026-12-23T18:28:40+00:00",
-   "preview": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the…",
-   "id": "4bb3a82b105a",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
    "title": "Learning Efficient Linguistic Protocols for Agent Communication",
    "url": "https://arxiv.org/abs/2612.39676v1",
    "published": "2026-12-23T18:26:43+00:00",
@@ -1676,86 +1940,6 @@
    "id": "2020c59aad54",
    "source": "arxiv-cs-cl",
    "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
-   "url": "https://arxiv.org/abs/2612.39660v1",
-   "published": "2026-12-23T18:17:13+00:00",
-   "preview": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV…",
-   "id": "8d8ff5101fc3",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-   "url": "https://arxiv.org/abs/2612.39625v1",
-   "published": "2026-12-23T17:59:36+00:00",
-   "preview": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while…",
-   "id": "1d90665a6ece",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Polyphase Looped Language Models",
-   "url": "https://arxiv.org/abs/2612.39608v1",
-   "published": "2026-12-23T17:50:21+00:00",
-   "preview": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They…",
-   "id": "7385351bfe3b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
-   "url": "https://arxiv.org/abs/2612.39602v1",
-   "published": "2026-12-23T17:46:12+00:00",
-   "preview": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit…",
-   "id": "5ae08165c932",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
-   "url": "https://arxiv.org/abs/2612.39601v1",
-   "published": "2026-12-23T17:45:10+00:00",
-   "preview": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence…",
-   "id": "8e9cd4eb1fa4",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Positional Inference for Stronger Attacks on Language Models",
-   "url": "https://arxiv.org/abs/2612.39591v1",
-   "published": "2026-12-23T17:38:46+00:00",
-   "preview": "Optimization-based adversarial attacks on large language models (LLMs) perform coordinate descent over a fixed set of token positions. While seminal works focus exclusively on suffix-based attacks, recent studies…",
-   "id": "2035c6382581",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
-   "url": "https://arxiv.org/abs/2612.39586v1",
-   "published": "2026-12-23T17:37:18+00:00",
-   "preview": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle…",
-   "id": "26ecd42481fe",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques",
-   "url": "https://arxiv.org/abs/2612.39540v1",
-   "published": "2026-12-23T17:15:49+00:00",
-   "preview": "Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection. Securing PSU against a malicious sender in the standard one-way setting remains notoriously…",
-   "id": "4d0c31a01f7a",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
    "countries": []
   },
   {
@@ -1779,16 +1963,6 @@
    "countries": []
   },
   {
-   "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
-   "url": "https://arxiv.org/abs/2612.39463v1",
-   "published": "2026-12-23T16:32:02+00:00",
-   "preview": "Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated or ungated. We coded 127 public workflows across 21 variables covering approval…",
-   "id": "d6fb655d8c7b",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
    "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
    "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
    "published": "2026-12-23T16:12:15+00:00",
@@ -1809,16 +1983,6 @@
    "countries": []
   },
   {
-   "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2612.39410v1",
-   "published": "2026-12-23T16:04:14+00:00",
-   "preview": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG…",
-   "id": "95884d350dcf",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
    "title": "The 2026 Transformer gift guide",
    "url": "https://www.transformernews.ai/p/the-2026-transformer-ai-policy-gift-guide",
    "published": "2026-12-23T16:01:58+00:00",
@@ -1829,56 +1993,6 @@
    "countries": []
   },
   {
-   "title": "Toward autonomous curation of large-scale thermoelectric plot data",
-   "url": "https://arxiv.org/abs/2612.39387v1",
-   "published": "2026-12-23T15:50:14+00:00",
-   "preview": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is…",
-   "id": "60bd87f6e0a2",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model",
-   "url": "https://arxiv.org/abs/2612.39360v1",
-   "published": "2026-12-23T15:36:44+00:00",
-   "preview": "We describe Inthanon OCR, a vision-language model with 853M parameters that reads Thai documents, Thai handwriting and marked regions of a page. It is the open parser OvisOCR3, fine-tuned on public, synthetic and…",
-   "id": "4cf2d6fff94f",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
-   "url": "https://arxiv.org/abs/2612.39351v1",
-   "published": "2026-12-23T15:31:12+00:00",
-   "preview": "Burmese Named Entity Recognition (NER) remains challenging due to limited annotated resources, ambiguous word boundaries, lack of capitalization, and fine-grained semantic distinctions. We introduce myFineNER, a…",
-   "id": "6521a77c0492",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "Beyond the Handshake: Unsupervised C2 Detection in TLS 1.3",
-   "url": "https://arxiv.org/abs/2612.39344v1",
-   "published": "2026-12-23T15:27:13+00:00",
-   "preview": "The increasing adoption of TLS 1.3 severely limits the plaintext information available for network inspection, making the detection of Command and Control (C2) communications particularly challenging. C2 denotes the…",
-   "id": "a97af8c0299f",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography",
-   "url": "https://arxiv.org/abs/2612.39335v1",
-   "published": "2026-12-23T15:22:49+00:00",
-   "preview": "We study the circuit size needed to distinguish a uniform list of $n$ strings of $m$ bits each from one with a planted $k$-XOR or $k$-SUM solution. We choose $k$ positions uniformly at random and sample the list…",
-   "id": "829659753d2b",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
    "title": "Claude is refusing to do a ton of math now",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "published": "2026-12-23T15:13:22+00:00",
@@ -1886,56 +2000,6 @@
    "id": "5998c93a595b",
    "source": "the-verge-ai",
    "fetched": "2026-12-23T16:18:43+00:00",
-   "countries": []
-  },
-  {
-   "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
-   "url": "https://arxiv.org/abs/2612.39258v1",
-   "published": "2026-12-23T14:55:23+00:00",
-   "preview": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no…",
-   "id": "1da6482b9864",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval",
-   "url": "https://arxiv.org/abs/2612.39255v1",
-   "published": "2026-12-23T14:53:04+00:00",
-   "preview": "Visual document retrieval aims to efficiently identify fine-grained query-relevant evidence from long and visually rich documents. Multi-vector retrieval models are effective at localizing such evidence through…",
-   "id": "26182b5fcefa",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "Does Reasoning Really Make LLMs Safer? A Capability-Dependent Study under Adversarial Inference",
-   "url": "https://arxiv.org/abs/2612.39218v1",
-   "published": "2026-12-23T14:40:42+00:00",
-   "preview": "Explicit reasoning is increasingly promoted as a test-time safety mechanism, on the intuition that a model that \"thinks before answering\" will catch and refuse harmful requests. We show this intuition is wrong as often…",
-   "id": "f09e206e5f6a",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs",
-   "url": "https://arxiv.org/abs/2612.39187v1",
-   "published": "2026-12-23T14:23:05+00:00",
-   "preview": "Cross-lingual consistency is widely treated as a desirable property in large language models (LLMs), yet many answers objectively differ across languages (e.g., proverbially, a cat has nine lives in English but seven in…",
-   "id": "936ecd77715b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
-   "url": "https://arxiv.org/abs/2612.39179v1",
-   "published": "2026-12-23T14:19:59+00:00",
-   "preview": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a…",
-   "id": "868736791162",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
    "countries": []
   },
   {
@@ -1962,46 +2026,6 @@
    ]
   },
   {
-   "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
-   "url": "https://arxiv.org/abs/2612.39085v1",
-   "published": "2026-12-23T13:28:24+00:00",
-   "preview": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a…",
-   "id": "62a748aadc2a",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
-   "url": "https://arxiv.org/abs/2612.39062v1",
-   "published": "2026-12-23T13:13:09+00:00",
-   "preview": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents…",
-   "id": "daf338d5af7c",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "SBox: System Call Interposition for User-Space Sandboxing",
-   "url": "https://arxiv.org/abs/2612.39046v1",
-   "published": "2026-12-23T13:03:59+00:00",
-   "preview": "User-space sandboxes such as gVisor isolate untrusted code in multi-tenant clouds to support workloads from serverless functions to AI agents. Sandboxes rely on a system call interception layer which must be fast,…",
-   "id": "63d3c2a48956",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
-   "title": "Continuous Authentication via Keystroke Biometrics with TempCharBERT",
-   "url": "https://arxiv.org/abs/2612.39024v1",
-   "published": "2026-12-23T12:46:25+00:00",
-   "preview": "TempCharBERT combines a pre-trained language model with keystroke timing to verify users from natural free text, making it a strong candidate for continuous authentication. Deploying it requires both an evaluation…",
-   "id": "dea85723b293",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
-   "countries": []
-  },
-  {
    "title": "Meta is glasslighting me on smart glasses privacy",
    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
    "published": "2026-12-23T12:30:00+00:00",
@@ -2009,16 +2033,6 @@
    "id": "6ec7e19a8311",
    "source": "the-verge-ai",
    "fetched": "2026-12-23T14:18:38+00:00",
-   "countries": []
-  },
-  {
-   "title": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
-   "url": "https://arxiv.org/abs/2612.38960v1",
-   "published": "2026-12-23T12:13:20+00:00",
-   "preview": "Wallet applications commonly rely on RPC services to access blockchains without directly participating in the peer-to-peer network. This access model introduces privacy risks: existing work exploits traffic timing to…",
-   "id": "2cdaa6540fe8",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
    "countries": []
   },
   {
@@ -2041,16 +2055,6 @@
    "id": "544dbd742c34",
    "source": "the-verge-ai",
    "fetched": "2026-12-23T12:18:37+00:00",
-   "countries": []
-  },
-  {
-   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-   "url": "https://arxiv.org/abs/2612.38874v1",
-   "published": "2026-12-23T11:27:41+00:00",
-   "preview": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher…",
-   "id": "6935538f6ad2",
-   "source": "arxiv-cs-cr",
-   "fetched": "2026-12-24T06:18:41+00:00",
    "countries": []
   },
   {
