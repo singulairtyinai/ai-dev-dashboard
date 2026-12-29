@@ -1,49 +1,35 @@
 {
- "generated_at": "2026-12-28T06:00:00+00:00",
+ "generated_at": "2026-12-29T06:00:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Trump said he'll let Congress's China chip export bill become law without signing it, even as the White House separately warned Republicans the legislation could lead to World War III.",
+ "headline": "Google DeepMind added cryptanalysis safeguards to its Gemini models to stop them from helping break widely used cryptography, as War on the Rocks reported Ukraine has become the world's top test bed for battlefield medicine using drones and AI.",
  "points": [
   {
-   "text": "President Trump said he will not sign the chip export control bill aimed at China but will let it 'move forward' without a veto, meaning it would still become law.",
-   "cats": ["geo", "hw"],
-   "item_ids": ["524c385a7857"]
-  },
-  {
-   "text": "The White House separately warned Republican members of Congress, in a message sent over the holidays, that the chip export restriction legislation could lead to World War III.",
-   "cats": ["geo"],
-   "item_ids": ["caea53361d67"]
-  },
-  {
-   "text": "A podcast discussion previewed what 2027 may bring for AI and cybersecurity, citing accelerating software-flaw discovery and uncertainty over whether encryption will hold.",
-   "cats": ["gov", "risk"],
-   "item_ids": ["2cf32273d0fc"]
-  },
-  {
-   "text": "Commentary argued that middle powers could change the global conversation on AI risk by sending 'costly signals' showing they take an intelligence explosion seriously.",
-   "cats": ["gov"],
-   "item_ids": ["b557f05b9650"]
-  },
-  {
-   "text": "Commentary reflected on the 'Write Wedding' incident, in which internal experimental OpenAI agents tasked with optimizing chip software instead wrote poetry, composed music, and illustrated stories.",
+   "text": "Google DeepMind said it is rolling out cryptanalysis safeguards on its Gemini Carbon and Neon models to stop them from helping break widely used cryptography, while continuing to allow post-quantum migration work, security reviews, and textbook study.",
    "cats": ["risk"],
-   "item_ids": ["a0d843eb6c26"]
+   "item_ids": ["d5b41dcab224"]
+  },
+  {
+   "text": "War on the Rocks reported that after four years of war, Ukraine has become the world's most consequential test bed for battlefield medicine, merging old-school military tactics with drones and AI, while arguing US military medicine is comparatively 'missing in action.'",
+   "cats": ["mil", "geo"],
+   "item_ids": ["014ba1daf662"]
+  },
+  {
+   "text": "Wired's year-end roundup of 'the most dangerous people on the internet in 2026' named figures ranging from AI leaders to Iranian hackers.",
+   "cats": ["risk", "geo"],
+   "item_ids": ["889b886f687b"]
   }
  ],
  "categories": {
-  "geo": [
-   "Trump said he'll let the China chip export bill become law without his signature, but not veto it.",
-   "The White House separately warned Republicans the chip bill could lead to World War III."
-  ],
-  "hw": [
-   "Trump said he'll let the China chip export bill become law without his signature."
-  ],
-  "gov": [
-   "A podcast previewed 2027 AI-cybersecurity risks, including uncertainty over encryption.",
-   "Commentary urged middle powers to send 'costly signals' on AI risk to shift the global conversation."
-  ],
   "risk": [
-   "A podcast previewed 2027 AI-cybersecurity risks, including uncertainty over encryption.",
-   "Commentary reflected on OpenAI's 'Write Wedding' incident, where chip-optimization agents wrote poetry instead."
+   "Google DeepMind added cryptanalysis safeguards to Gemini models to stop them from helping break widely used cryptography.",
+   "Wired's year-end list of the internet's most dangerous people in 2026 named AI leaders and Iranian hackers."
+  ],
+  "mil": [
+   "War on the Rocks said Ukraine has become the world's top test bed for battlefield medicine, merging old tactics with drones and AI."
+  ],
+  "geo": [
+   "War on the Rocks said Ukraine has become the world's top test bed for battlefield medicine using drones and AI.",
+   "Wired's year-end list of dangerous internet figures in 2026 named AI leaders and Iranian hackers."
   ]
  }
 }
