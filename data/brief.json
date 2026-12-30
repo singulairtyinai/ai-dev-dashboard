@@ -1,35 +1,46 @@
 {
- "generated_at": "2026-12-29T06:00:00+00:00",
+ "generated_at": "2026-12-30T06:10:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Google DeepMind added cryptanalysis safeguards to its Gemini models to stop them from helping break widely used cryptography, as War on the Rocks reported Ukraine has become the world's top test bed for battlefield medicine using drones and AI.",
+ "headline": "Tech CEOs including Amodei, Altman, Musk, and Zuckerberg will testify to Congress on AI at a Feb. 9 hearing, as Anthropic removed a Claude feature that silently scanned devices after backlash calling it 'spyware,' and Meta's AI chief predicted AI will outrun human capability.",
  "points": [
   {
-   "text": "Google DeepMind said it is rolling out cryptanalysis safeguards on its Gemini Carbon and Neon models to stop them from helping break widely used cryptography, while continuing to allow post-quantum migration work, security reviews, and textbook study.",
-   "cats": ["risk"],
-   "item_ids": ["d5b41dcab224"]
+   "text": "Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk, and Sundar Pichai will testify before the House Energy and Commerce Committee on AI at a Feb. 9 hearing, incoming chair Frank Pallone announced.",
+   "cats": ["gov"],
+   "item_ids": ["d9cebe1d8a4e"]
   },
   {
-   "text": "War on the Rocks reported that after four years of war, Ukraine has become the world's most consequential test bed for battlefield medicine, merging old-school military tactics with drones and AI, while arguing US military medicine is comparatively 'missing in action.'",
-   "cats": ["mil", "geo"],
-   "item_ids": ["014ba1daf662"]
-  },
-  {
-   "text": "Wired's year-end roundup of 'the most dangerous people on the internet in 2026' named figures ranging from AI leaders to Iranian hackers.",
+   "text": "Anthropic removed an intrusive module from the Claude Desktop app that had been silently gathering device information from some users, following backlash that described the feature as 'spyware'; the company's effort to keep powerful AI models out of the wrong hands had raised privacy and surveillance concerns.",
    "cats": ["risk", "geo"],
-   "item_ids": ["889b886f687b"]
+   "item_ids": ["d04a35ac3303", "711573dcb633"]
+  },
+  {
+   "text": "Congress is expected to act on Big Tech and AI regulation plans starting Jan. 3, after Democrats made it a major midterm campaign theme.",
+   "cats": ["gov"],
+   "item_ids": ["0c742d8bacd1"]
+  },
+  {
+   "text": "Commentary argued that Washington is already regulating AI through 'invisible rules' \u2014 obscure memos, repurposed laws, and secretive agreements \u2014 and said Congress should write such rules in public instead.",
+   "cats": ["gov", "risk"],
+   "item_ids": ["7464c52b3e2b"]
+  },
+  {
+   "text": "Meta's AI chief Alexandr Wang reportedly told startup founders that the AI his company and others are developing would eventually 'obviously' outrun human capabilities, and predicted a post-AI society in which humans don't work.",
+   "cats": ["risk"],
+   "item_ids": ["f8c877cc7fa4"]
   }
  ],
  "categories": {
-  "risk": [
-   "Google DeepMind added cryptanalysis safeguards to Gemini models to stop them from helping break widely used cryptography.",
-   "Wired's year-end list of the internet's most dangerous people in 2026 named AI leaders and Iranian hackers."
+  "gov": [
+   "Tech CEOs including Amodei, Altman, Musk, and Zuckerberg will testify to Congress on AI at a Feb. 9 hearing.",
+   "Congress is expected to act on Big Tech/AI regulation plans starting Jan. 3.",
+   "Commentary argued Washington is already regulating AI through obscure memos and secretive agreements."
   ],
-  "mil": [
-   "War on the Rocks said Ukraine has become the world's top test bed for battlefield medicine, merging old tactics with drones and AI."
+  "risk": [
+   "Anthropic removed a Claude Desktop module that silently gathered device data, after backlash calling it 'spyware.'",
+   "Meta's AI chief predicted AI will outrun human capabilities and described a post-AI society where humans don't work."
   ],
   "geo": [
-   "War on the Rocks said Ukraine has become the world's top test bed for battlefield medicine using drones and AI.",
-   "Wired's year-end list of dangerous internet figures in 2026 named AI leaders and Iranian hackers."
+   "Anthropic's effort to keep AI models out of the wrong hands led to a privacy backlash over a hidden tracking tool."
   ]
  }
 }
