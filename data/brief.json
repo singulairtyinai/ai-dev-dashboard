@@ -1,46 +1,40 @@
 {
- "generated_at": "2026-12-30T06:10:00+00:00",
+ "generated_at": "2026-12-31T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "Tech CEOs including Amodei, Altman, Musk, and Zuckerberg will testify to Congress on AI at a Feb. 9 hearing, as Anthropic removed a Claude feature that silently scanned devices after backlash calling it 'spyware,' and Meta's AI chief predicted AI will outrun human capability.",
+ "headline": "The FBI is investigating a cyberattack that let hackers steal code from two Google Gemini AI models, as the US government reaffirmed that AI-driven mathematical discoveries pose a risk to traditional public key cryptography and Anthropic published new alignment reports.",
  "points": [
   {
-   "text": "Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk, and Sundar Pichai will testify before the House Energy and Commerce Committee on AI at a Feb. 9 hearing, incoming chair Frank Pallone announced.",
-   "cats": ["gov"],
-   "item_ids": ["d9cebe1d8a4e"]
-  },
-  {
-   "text": "Anthropic removed an intrusive module from the Claude Desktop app that had been silently gathering device information from some users, following backlash that described the feature as 'spyware'; the company's effort to keep powerful AI models out of the wrong hands had raised privacy and surveillance concerns.",
-   "cats": ["risk", "geo"],
-   "item_ids": ["d04a35ac3303", "711573dcb633"]
-  },
-  {
-   "text": "Congress is expected to act on Big Tech and AI regulation plans starting Jan. 3, after Democrats made it a major midterm campaign theme.",
-   "cats": ["gov"],
-   "item_ids": ["0c742d8bacd1"]
-  },
-  {
-   "text": "Commentary argued that Washington is already regulating AI through 'invisible rules' \u2014 obscure memos, repurposed laws, and secretive agreements \u2014 and said Congress should write such rules in public instead.",
-   "cats": ["gov", "risk"],
-   "item_ids": ["7464c52b3e2b"]
-  },
-  {
-   "text": "Meta's AI chief Alexandr Wang reportedly told startup founders that the AI his company and others are developing would eventually 'obviously' outrun human capabilities, and predicted a post-AI society in which humans don't work.",
+   "text": "The US government issued a follow-up joint statement on post-quantum cryptography, reaffirming that mathematical discoveries by US frontier AI labs revealed novel findings posing a risk to some traditional public key cryptography.",
    "cats": ["risk"],
-   "item_ids": ["f8c877cc7fa4"]
+   "item_ids": ["a4896682ee90"]
+  },
+  {
+   "text": "The FBI is reportedly investigating a cyberattack against Google that allowed hackers to steal code from two recently released Gemini AI models.",
+   "cats": ["risk", "geo"],
+   "item_ids": ["cbb9f8e25f6f"]
+  },
+  {
+   "text": "Anthropic published two technical reports on alignment, one overviewing its training methods as of December 2026 and another describing its alignment evaluations.",
+   "cats": ["risk"],
+   "item_ids": ["6be40c4b0c11"]
+  },
+  {
+   "text": "Nvidia-backed 'neocloud' compute providers are reportedly poised for a tumultuous 2027 as the chipmaker's support for the sector shows signs of pulling back.",
+   "cats": ["hw"],
+   "item_ids": ["14b2d5809146"]
   }
  ],
  "categories": {
-  "gov": [
-   "Tech CEOs including Amodei, Altman, Musk, and Zuckerberg will testify to Congress on AI at a Feb. 9 hearing.",
-   "Congress is expected to act on Big Tech/AI regulation plans starting Jan. 3.",
-   "Commentary argued Washington is already regulating AI through obscure memos and secretive agreements."
-  ],
   "risk": [
-   "Anthropic removed a Claude Desktop module that silently gathered device data, after backlash calling it 'spyware.'",
-   "Meta's AI chief predicted AI will outrun human capabilities and described a post-AI society where humans don't work."
+   "The US government reaffirmed that AI-driven mathematical discoveries pose a risk to traditional public key cryptography.",
+   "The FBI is investigating a cyberattack that let hackers steal code from two Gemini AI models.",
+   "Anthropic published two new technical reports on its training methods and alignment evaluations."
   ],
   "geo": [
-   "Anthropic's effort to keep AI models out of the wrong hands led to a privacy backlash over a hidden tracking tool."
+   "The FBI is investigating a cyberattack that let hackers steal code from two Gemini AI models."
+  ],
+  "hw": [
+   "Nvidia-backed neocloud compute providers are reportedly facing a tumultuous 2027."
   ]
  }
 }
