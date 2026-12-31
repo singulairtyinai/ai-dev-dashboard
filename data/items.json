@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:06:50+00:00",
+ "updated": "2026-12-31T02:18:34+00:00",
  "items": [
   {
    "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
@@ -178,6 +178,156 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+   "url": "https://arxiv.org/abs/2612.47735v1",
+   "published": "2026-12-30T04:33:03+00:00",
+   "preview": "While large multimodal models excel at open-ended generation and reasoning, using them for frequent structured decision making remains inefficient due to autoregressive decoding. Building a unified multimodal decision…",
+   "id": "7526b472c502",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+   "url": "https://arxiv.org/abs/2612.47719v1",
+   "published": "2026-12-30T04:15:13+00:00",
+   "preview": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have…",
+   "id": "669f2e3ef5de",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+   "url": "https://arxiv.org/abs/2612.47715v1",
+   "published": "2026-12-30T04:11:52+00:00",
+   "preview": "Industries often prefer quantised models to the full-precision ones in production due to their hardware, energy and latency costs. They also maintain the original performance of the model, which is traditionally…",
+   "id": "51c3ef84828c",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+   "url": "https://arxiv.org/abs/2612.47707v1",
+   "published": "2026-12-30T04:01:35+00:00",
+   "preview": "Multilingual rule following is often treated as a resource problem: as language-resource availability falls, rules are expected to weaken broadly. We show that this account is incomplete. We evaluate matched directives…",
+   "id": "387c54658a18",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+   "url": "https://arxiv.org/abs/2612.47696v1",
+   "published": "2026-12-30T03:53:52+00:00",
+   "preview": "How much can we tell about a language model's answer before it generates the first token? We fit a linear map, PEAR, from the hidden state at the end of a question to an embedding of a short answer. On TriviaQA we…",
+   "id": "7e21563732e5",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+   "url": "https://arxiv.org/abs/2612.47694v1",
+   "published": "2026-12-30T03:53:10+00:00",
+   "preview": "Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for…",
+   "id": "04e45513039f",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+   "url": "https://arxiv.org/abs/2612.47668v1",
+   "published": "2026-12-30T03:31:33+00:00",
+   "preview": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat…",
+   "id": "d14e48f31889",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Block Recurrent Full-Bandwidth Transformer",
+   "url": "https://arxiv.org/abs/2612.47666v1",
+   "published": "2026-12-30T03:29:35+00:00",
+   "preview": "Full-Bandwidth Transformer (FBT) feeds each position's final hidden state back into the next position, improving generation quality at practically no cost when decoding token by token. But this same recurrence makes…",
+   "id": "f4f16af0b0e6",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+   "url": "https://arxiv.org/abs/2612.47643v1",
+   "published": "2026-12-30T03:09:29+00:00",
+   "preview": "Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already…",
+   "id": "9355e002c2de",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+   "url": "https://arxiv.org/abs/2612.47637v1",
+   "published": "2026-12-30T03:05:32+00:00",
+   "preview": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates, causing silent…",
+   "id": "0faef63d896c",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+   "url": "https://arxiv.org/abs/2612.47634v1",
+   "published": "2026-12-30T03:03:43+00:00",
+   "preview": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text…",
+   "id": "5b44b234452e",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Measuring and modelling the production and propagation of information in the public information environment",
+   "url": "https://arxiv.org/abs/2612.47615v1",
+   "published": "2026-12-30T02:48:20+00:00",
+   "preview": "The dissemination of information on online social media platforms has become a critical aspect of modern communication. However, 'information' is a loaded term, having different meanings for different audiences. While…",
+   "id": "32c4c9ef64b3",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+   "url": "https://arxiv.org/abs/2612.47611v1",
+   "published": "2026-12-30T02:39:57+00:00",
+   "preview": "When generation pauses mid-draft, many chat APIs and agent harnesses close the assistant turn and open a new exchange, yet recent studies pull in opposite directions: closing the turn breaks syntax and continuity on…",
+   "id": "6ab452fdcf2f",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
+   "url": "https://arxiv.org/abs/2612.47585v1",
+   "published": "2026-12-30T02:07:16+00:00",
+   "preview": "Pruning experts reduces the memory footprint of mixture-of-experts language models but can sharply reduce arithmetic accuracy. We study where to allocate a fixed recovery budget. Training one vector per retained expert…",
+   "id": "f5ad47163984",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
+  },
+  {
+   "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+   "url": "https://arxiv.org/abs/2612.47551v1",
+   "published": "2026-12-30T01:26:04+00:00",
+   "preview": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible…",
+   "id": "dcbf1fee7541",
+   "source": "arxiv-cs-cl",
+   "fetched": "2026-12-31T02:18:34+00:00",
+   "countries": []
   },
   {
    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -1551,76 +1701,6 @@
    "countries": []
   },
   {
-   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-   "url": "https://arxiv.org/abs/2612.45380v1",
-   "published": "2026-12-28T18:58:01+00:00",
-   "preview": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks…",
-   "id": "3561cb1df91f",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.45354v1",
-   "published": "2026-12-28T18:48:13+00:00",
-   "preview": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes…",
-   "id": "9c00ffe0d40e",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-   "url": "https://arxiv.org/abs/2612.45348v1",
-   "published": "2026-12-28T18:46:40+00:00",
-   "preview": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is…",
-   "id": "a882f3d9401b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
-   "url": "https://arxiv.org/abs/2612.45342v1",
-   "published": "2026-12-28T18:43:22+00:00",
-   "preview": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data…",
-   "id": "5e2e764049c3",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
-   "url": "https://arxiv.org/abs/2612.45337v1",
-   "published": "2026-12-28T18:37:24+00:00",
-   "preview": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds.…",
-   "id": "b3a0cdfdb153",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
-   "url": "https://arxiv.org/abs/2612.45291v1",
-   "published": "2026-12-28T18:14:40+00:00",
-   "preview": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and…",
-   "id": "143f09daed36",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
-   "url": "https://arxiv.org/abs/2612.45263v1",
-   "published": "2026-12-28T17:58:45+00:00",
-   "preview": "Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a…",
-   "id": "94002eb33dfa",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
    "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio",
    "url": "https://www.war.gov/News/News-Stories/Article/Article/4686162/coast-guard-rescues-two-teenagers-from-disabled-vessel-in-ohio/",
    "published": "2026-12-28T17:49:43+00:00",
@@ -1633,26 +1713,6 @@
    ]
   },
   {
-   "title": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
-   "url": "https://arxiv.org/abs/2612.45229v1",
-   "published": "2026-12-28T17:43:13+00:00",
-   "preview": "Detecting hate speech is necessary for understanding social attitudes and extremification, countering misinformation and terrorist content, and informing policy and model construction. Proper detection requires both…",
-   "id": "d87335d1c6c8",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
-   "url": "https://arxiv.org/abs/2612.45210v1",
-   "published": "2026-12-28T17:36:06+00:00",
-   "preview": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in…",
-   "id": "288921cb490d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
    "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
    "published": "2026-12-28T17:31:10+00:00",
@@ -1660,26 +1720,6 @@
    "id": "13f2e27d1ad9",
    "source": "eff-updates",
    "fetched": "2026-12-28T18:18:35+00:00",
-   "countries": []
-  },
-  {
-   "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
-   "url": "https://arxiv.org/abs/2612.45180v1",
-   "published": "2026-12-28T17:19:47+00:00",
-   "preview": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation. We introduce sparse…",
-   "id": "e29c3bcd12d2",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
-  },
-  {
-   "title": "Opinion as Prior: Supervised VA Prediction for DimASQP",
-   "url": "https://arxiv.org/abs/2612.45164v1",
-   "published": "2026-12-28T17:12:36+00:00",
-   "preview": "Aspect-based sentiment analysis increasingly represents sentiment as continuous Valence-Arousal (VA) values rather than discrete polarity. In Dimensional Aspect Sentiment Quad Prediction (DimASQP), this raises the…",
-   "id": "8a9baa57c3c7",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
    "countries": []
   },
   {
@@ -1693,16 +1733,6 @@
    "countries": [
     "United States"
    ]
-  },
-  {
-   "title": "When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition",
-   "url": "https://arxiv.org/abs/2612.45150v1",
-   "published": "2026-12-28T16:59:53+00:00",
-   "preview": "Hybrid speech recognizers carry a transducer head and an auxiliary CTC head on one encoder. The head is often chosen by greedy accuracy. This case study shows one system where that choice changes once a language model…",
-   "id": "9f426804206b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T10:18:25+00:00",
-   "countries": []
   },
   {
    "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
@@ -1821,26 +1851,6 @@
    "countries": []
   },
   {
-   "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
-   "url": "https://arxiv.org/abs/2612.44674v1",
-   "published": "2026-12-28T11:27:08+00:00",
-   "preview": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek,…",
-   "id": "ee9ffec1954d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T08:18:12+00:00",
-   "countries": []
-  },
-  {
-   "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
-   "url": "https://arxiv.org/abs/2612.44650v1",
-   "published": "2026-12-28T11:05:53+00:00",
-   "preview": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of…",
-   "id": "83b7b1272467",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T08:18:12+00:00",
-   "countries": []
-  },
-  {
    "title": "Math Drama Is Officially the Sexiest Drama",
    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
    "published": "2026-12-28T11:00:00+00:00",
@@ -1848,16 +1858,6 @@
    "id": "dc2af5aa0493",
    "source": "wired-ai",
    "fetched": "2026-12-28T12:18:23+00:00",
-   "countries": []
-  },
-  {
-   "title": "Gradient-Guided Fine-Tuning",
-   "url": "https://arxiv.org/abs/2612.44613v1",
-   "published": "2026-12-28T10:32:26+00:00",
-   "preview": "Supervised fine-tuning (SFT) trains language models to reproduce reference responses token by token, although different reasoning trajectories can support the same correct answer. We introduce Gradient-guided…",
-   "id": "48b1316194d7",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-29T08:18:12+00:00",
    "countries": []
   },
   {
@@ -16037,16 +16037,6 @@
    "countries": [
     "United States"
    ]
-  },
-  {
-   "title": "Judge Rules DOD Unlawfully Retaliated Against Anthropic",
-   "url": "https://www.eff.org/deeplinks/2026/09/judge-rules-dod-unlawfully-retaliated-against-anthropic",
-   "published": "2026-09-02T01:13:50+00:00",
-   "preview": "A federal judge has sided with Anthropic on its claims that the Department of Defense illegally retaliated against Anthropic’s protected speech by labeling the AI company a “supply chain risk.” The judge found that…",
-   "id": "8e9f32e869c0",
-   "source": "eff-updates",
-   "fetched": "2026-09-26T13:31:18+00:00",
-   "countries": []
   },
   {
    "title": "On the Loose",
