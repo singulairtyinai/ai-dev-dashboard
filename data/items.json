@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:18:17+00:00",
+ "updated": "2027-01-01T07:10:52+00:00",
  "items": [
   {
    "title": "Virginia is the 5th state this month to declare a cyber emergency",
@@ -106,6 +106,26 @@
    "countries": []
   },
   {
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "url": "https://arxiv.org/abs/2612.51096v1",
+   "published": "2026-12-31T18:32:32+00:00",
+   "preview": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized…",
+   "id": "cd7db7699e77",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
+   "countries": []
+  },
+  {
+   "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+   "url": "https://arxiv.org/abs/2612.51095v1",
+   "published": "2026-12-31T18:32:10+00:00",
+   "preview": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as…",
+   "id": "86d21e83d47f",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
+   "countries": []
+  },
+  {
    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
    "url": "https://arxiv.org/abs/2612.51092v1",
    "published": "2026-12-31T18:31:18+00:00",
@@ -123,6 +143,26 @@
    "id": "71f6978d8547",
    "source": "arxiv-cs-ai",
    "fetched": "2027-01-01T06:18:17+00:00",
+   "countries": []
+  },
+  {
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "url": "https://arxiv.org/abs/2612.51079v1",
+   "published": "2026-12-31T18:25:58+00:00",
+   "preview": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four…",
+   "id": "8b3be4a29893",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
+   "countries": []
+  },
+  {
+   "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+   "url": "https://arxiv.org/abs/2612.51073v1",
+   "published": "2026-12-31T18:23:48+00:00",
+   "preview": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into…",
+   "id": "362fe49642e2",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
    "countries": []
   },
   {
@@ -199,6 +239,16 @@
    ]
   },
   {
+   "title": "When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation",
+   "url": "https://arxiv.org/abs/2612.51008v1",
+   "published": "2026-12-31T17:55:43+00:00",
+   "preview": "Dense multilingual retrievers often prefer documents in the language of the query, and corrections for this bias are often tested on translated collections, where every language holds a copy of the answer. We ask how…",
+   "id": "4b20fd960e06",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
+   "countries": []
+  },
+  {
    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
    "url": "https://arxiv.org/abs/2612.51004v1",
    "published": "2026-12-31T17:53:49+00:00",
@@ -256,6 +306,36 @@
    "id": "4d3296633d9f",
    "source": "arxiv-cs-cr",
    "fetched": "2027-01-01T06:18:17+00:00",
+   "countries": []
+  },
+  {
+   "title": "Allowable Heating Ratio: A Measurable Criterion for the Reentry Corridor of Reusable Spacecraft",
+   "url": "https://arxiv.org/abs/2612.50978v1",
+   "published": "2026-12-31T17:41:18+00:00",
+   "preview": "A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary. The corridor is usually drawn for new tiles. A tile that has flown has spent part of its…",
+   "id": "c19eb838316b",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
+   "countries": []
+  },
+  {
+   "title": "Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents",
+   "url": "https://arxiv.org/abs/2612.50973v1",
+   "published": "2026-12-31T17:38:41+00:00",
+   "preview": "Self-evolving agents update themselves from experience, but doing so presupposes a signal (e.g., a reward, test, or evaluator) that already states what the agent should improve. This signal is harder to obtain when an…",
+   "id": "295343a75bb8",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
+   "countries": []
+  },
+  {
+   "title": "Decision Boundaries and Selective Risk in Reasoning Verification",
+   "url": "https://arxiv.org/abs/2612.50972v1",
+   "published": "2026-12-31T17:38:21+00:00",
+   "preview": "A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails. Moving the…",
+   "id": "c1008df2f079",
+   "source": "arxiv-cs-cl",
+   "fetched": "2027-01-01T07:10:52+00:00",
    "countries": []
   },
   {
@@ -1226,16 +1306,6 @@
    "countries": []
   },
   {
-   "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
-   "url": "https://arxiv.org/abs/2612.48948v1",
-   "published": "2026-12-30T17:37:30+00:00",
-   "preview": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled…",
-   "id": "dfc052e4c648",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T08:18:14+00:00",
-   "countries": []
-  },
-  {
    "title": "Twin Brothers Celebrate Milestone Promotion With Shared Commitment to Service",
    "url": "https://www.war.gov/News/News-Stories/Article/Article/4687538/twin-brothers-celebrate-milestone-promotion-with-shared-commitment-to-service/",
    "published": "2026-12-30T17:31:10+00:00",
@@ -1246,36 +1316,6 @@
    "countries": [
     "United States"
    ]
-  },
-  {
-   "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-   "url": "https://arxiv.org/abs/2612.48898v1",
-   "published": "2026-12-30T17:15:18+00:00",
-   "preview": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of…",
-   "id": "8faec6eb5c3a",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": []
-  },
-  {
-   "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
-   "url": "https://arxiv.org/abs/2612.48894v1",
-   "published": "2026-12-30T17:14:03+00:00",
-   "preview": "Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the source. Asking…",
-   "id": "cee34bc81a7e",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": []
-  },
-  {
-   "title": "ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language",
-   "url": "https://arxiv.org/abs/2612.48866v1",
-   "published": "2026-12-30T16:59:19+00:00",
-   "preview": "Vision-language systems for emotion are typically built and evaluated on the assumption that an image evokes the same feelings in every culture. However, the same painting can be received positively by all of its…",
-   "id": "5a8557a9ca0d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": []
   },
   {
    "title": "T-7A Red Hawk Links Simulators, Jets With Shared Software",
@@ -1300,26 +1340,6 @@
    "countries": []
   },
   {
-   "title": "Beyond Prompt Activations: Steering Language Models with Completion Trajectories",
-   "url": "https://arxiv.org/abs/2612.48826v1",
-   "published": "2026-12-30T16:44:22+00:00",
-   "preview": "Supervised activation steering controls a language model post hoc by adding to its hidden states a concept direction learned from labeled training data. While standard methods learn from input prompts labeled by whether…",
-   "id": "248c615d087b",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": []
-  },
-  {
-   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-   "url": "https://arxiv.org/abs/2612.48821v1",
-   "published": "2026-12-30T16:41:39+00:00",
-   "preview": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action…",
-   "id": "83a29799860d",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": []
-  },
-  {
    "title": "Anthropic and Alignment",
    "url": "https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/",
    "published": "2026-12-30T16:41:18+00:00",
@@ -1328,29 +1348,6 @@
    "source": "don-t-worry-about-the-vase-zvi",
    "fetched": "2026-12-30T18:18:33+00:00",
    "countries": []
-  },
-  {
-   "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
-   "url": "https://arxiv.org/abs/2612.48820v1",
-   "published": "2026-12-30T16:40:34+00:00",
-   "preview": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents…",
-   "id": "41e9af3e7175",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": []
-  },
-  {
-   "title": "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data",
-   "url": "https://arxiv.org/abs/2612.48813v1",
-   "published": "2026-12-30T16:38:46+00:00",
-   "preview": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this…",
-   "id": "bf9fcb41a356",
-   "source": "arxiv-cs-cl",
-   "fetched": "2026-12-31T04:18:23+00:00",
-   "countries": [
-    "India",
-    "Singapore"
-   ]
   },
   {
    "title": "Cardinality-Preserving Continual Release of Private Synthetic Longitudinal Data",
