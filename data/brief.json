@@ -1,40 +1,61 @@
 {
- "generated_at": "2026-12-31T06:05:00+00:00",
+ "generated_at": "2027-01-02T06:05:00+00:00",
  "model": "Claude (Pro plan)",
- "headline": "The FBI is investigating a cyberattack that let hackers steal code from two Google Gemini AI models, as the US government reaffirmed that AI-driven mathematical discoveries pose a risk to traditional public key cryptography and Anthropic published new alignment reports.",
+ "headline": "Virginia declared a cyber emergency, the 5th state this month, as House Democrats unveiled 25 priority bills touching Iran and AI, Anthropic released a new Claude Constitution, and the company admitted sending chat and location data to a third party for two years.",
  "points": [
   {
-   "text": "The US government issued a follow-up joint statement on post-quantum cryptography, reaffirming that mathematical discoveries by US frontier AI labs revealed novel findings posing a risk to some traditional public key cryptography.",
+   "text": "House Democrats unveiled a list of 25 priority bills and resolutions \u2014 covering issues including Iran, AI, and insulin pricing \u2014 that will get priority status when the 120th Congress convenes.",
+   "cats": ["gov", "geo"],
+   "item_ids": ["24fcea2774a4"]
+  },
+  {
+   "text": "Virginia declared a cyber emergency after a series of attacks on state agencies, becoming the fifth state this month to invoke emergency powers as AI supercharges hacking worldwide.",
+   "cats": ["geo", "risk"],
+   "item_ids": ["95608bd5e2ae"]
+  },
+  {
+   "text": "Anthropic released version 2 of the Claude Constitution, one of the company's most important governance documents.",
    "cats": ["risk"],
-   "item_ids": ["a4896682ee90"]
+   "item_ids": ["47e4a72fbbca"]
   },
   {
-   "text": "The FBI is reportedly investigating a cyberattack against Google that allowed hackers to steal code from two recently released Gemini AI models.",
-   "cats": ["risk", "geo"],
-   "item_ids": ["cbb9f8e25f6f"]
-  },
-  {
-   "text": "Anthropic published two technical reports on alignment, one overviewing its training methods as of December 2026 and another describing its alignment evaluations.",
+   "text": "Anthropic said it had 'unintentionally' sent Claude chat titles and location data to a third-party fraud-prevention platform, Sift, for more than two years.",
    "cats": ["risk"],
-   "item_ids": ["6be40c4b0c11"]
+   "item_ids": ["953292800cf8"]
   },
   {
-   "text": "Nvidia-backed 'neocloud' compute providers are reportedly poised for a tumultuous 2027 as the chipmaker's support for the sector shows signs of pulling back.",
-   "cats": ["hw"],
-   "item_ids": ["14b2d5809146"]
+   "text": "AI voice recorder maker Plaud disclosed a data breach in which a hacker may have accessed users' private recordings, transcriptions, and AI summaries.",
+   "cats": ["risk"],
+   "item_ids": ["51d23a277cd2"]
+  },
+  {
+   "text": "New state laws took effect in 2027 addressing AI and social media, including rules on algorithmic harms, rising energy costs, and undisclosed AI deepfakes.",
+   "cats": ["gov"],
+   "item_ids": ["c6fd94d5401c"]
+  },
+  {
+   "text": "IEEE Spectrum noted that the US and China, the world's two largest economies, remain locked in a 'trillion-dollar dead heat' in R&D spending.",
+   "cats": ["geo", "hw"],
+   "item_ids": ["2c030d42b5d9"]
   }
  ],
  "categories": {
-  "risk": [
-   "The US government reaffirmed that AI-driven mathematical discoveries pose a risk to traditional public key cryptography.",
-   "The FBI is investigating a cyberattack that let hackers steal code from two Gemini AI models.",
-   "Anthropic published two new technical reports on its training methods and alignment evaluations."
+  "gov": [
+   "House Democrats unveiled 25 priority bills for the new Congress, covering Iran, AI, and insulin pricing.",
+   "New state laws took effect in 2027 addressing AI deepfakes, algorithmic harms, and energy costs."
   ],
   "geo": [
-   "The FBI is investigating a cyberattack that let hackers steal code from two Gemini AI models."
+   "Virginia declared a cyber emergency, the 5th state this month, amid AI-supercharged hacking.",
+   "House Democrats' priority bill list includes Iran and AI policy.",
+   "IEEE Spectrum noted the US and China remain in a 'trillion-dollar dead heat' in R&D spending."
+  ],
+  "risk": [
+   "Anthropic released version 2 of the Claude Constitution.",
+   "Anthropic said it unintentionally sent Claude chat and location data to a third party for two-plus years.",
+   "Plaud disclosed a data breach that may have exposed users' private recordings and AI summaries."
   ],
   "hw": [
-   "Nvidia-backed neocloud compute providers are reportedly facing a tumultuous 2027."
+   "IEEE Spectrum noted the US and China remain in a 'trillion-dollar dead heat' in R&D spending."
   ]
  }
 }
